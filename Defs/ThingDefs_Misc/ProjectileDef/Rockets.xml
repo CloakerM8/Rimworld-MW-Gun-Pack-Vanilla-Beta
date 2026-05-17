@@ -1,0 +1,98 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+<!--  RPG -->
+<ThingDef ParentName="BaseBullet">
+        <defName>RPG_Rocket</defName>
+        <label>RPG-7 Rocket</label>
+
+        <graphicData>
+            <texPath>Things/Weapons/Projectile/RPG7Rocket</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+			<shaderType>TransparentPostLight</shaderType>
+		</graphicData>
+		<thingClass>Projectile_Explosive</thingClass>
+		<projectile>
+			<damageDef>GOG_AT_Rocket</damageDef>
+			<damageAmountBase>170</damageAmountBase>
+			<explosionRadius>2.00</explosionRadius>
+			<speed>60</speed>
+		</projectile>
+	</ThingDef>
+
+<!--  Strela -->
+<ThingDef ParentName="BaseBullet">
+        <defName>Strela_Shell</defName>
+        <label>Strela Shell</label>
+
+        <graphicData>
+            <texPath>Things/Weapons/Projectile/GustavShell</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+			<shaderType>TransparentPostLight</shaderType>
+		</graphicData>
+		<thingClass>Projectile_Explosive</thingClass>
+		<projectile>
+			<damageDef>GOG_AT_Rocket</damageDef>
+			<damageAmountBase>150</damageAmountBase>
+			<explosionRadius>2.00</explosionRadius>
+			<speed>40</speed>
+		</projectile>
+	</ThingDef>
+<!--  PILA -->
+<ThingDef ParentName="BaseBullet">
+        <defName>PILA_Missile</defName>
+        <label>PILA Missile</label>
+
+        <graphicData>
+            <texPath>Things/Weapons/Projectile/IGLARocket</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+			<shaderType>TransparentPostLight</shaderType>
+		</graphicData>
+		<thingClass>Projectile_Explosive</thingClass>
+		<projectile>
+			<damageDef>GOG_AA_Rocket</damageDef>
+			<damageAmountBase>400</damageAmountBase>
+			<explosionRadius>1.00</explosionRadius>
+			<speed>40</speed>
+		</projectile>
+	</ThingDef>
+<!--  JOKR -->
+<ThingDef ParentName="BaseBullet">
+        <defName>JOKR_Missile</defName>
+        <label>JOKR Missile</label>
+
+        <graphicData>
+            <texPath>Things/Weapons/Projectile/JavilenMissile</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+			<shaderType>TransparentPostLight</shaderType>
+		</graphicData>
+		<thingClass>Projectile_Explosive</thingClass>
+		<projectile>
+			<damageDef>GOG_TopAttack_Rocket</damageDef>
+			<damageAmountBase>300</damageAmountBase>
+			<explosionRadius>3.00</explosionRadius>
+			<speed>60</speed>
+		</projectile>
+	</ThingDef>
+	<!-- GL -->
+<ThingDef ParentName="BaseBullet">
+  <defName>GOG_40mm_HE</defName>
+  <label>40mm HE grenade</label>
+  <graphicData>
+    <texPath>Things/Weapons/Projectile/UBGLShell</texPath>
+    <graphicClass>Graphic_Single</graphicClass>
+    <shaderType>TransparentPostLight</shaderType>
+  </graphicData>
+  <thingClass>Projectile_Explosive</thingClass>
+  <projectile>
+    <speed>60</speed>
+    <damageDef>Bomb</damageDef>
+    <damageAmountBase>75</damageAmountBase>
+    <explosionRadius>1.5</explosionRadius>
+    <explosionDelay>0</explosionDelay>
+    <applyDamageToExplosionCellsNeighbors>true</applyDamageToExplosionCellsNeighbors>
+  </projectile>
+</ThingDef>
+	
+	
+	
+	</Defs>

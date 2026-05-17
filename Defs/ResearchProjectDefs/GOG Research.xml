@@ -1,0 +1,434 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <ResearchTabDef>
+    <defName>MWP_ResearchTab</defName>
+    <label>Modern Warfare Pack</label>
+  </ResearchTabDef>
+
+ 
+
+    <!-- Modern Era (1991 - 2025 COD MW Series + BO6)-->
+	
+
+<!-- Modernisation (MW Bench) -->
+<ResearchProjectDef>
+  <defName>GOG_Research_Modernisation</defName>
+  <label>Modernisation</label>
+  <description>Unlocks access to Modern Weapons. Defined by the creation of lightweight, select-fire weapons capable of effective combat at both close and medium ranges. These rifles unified the roles of submachine guns and traditional rifles, giving soldiers a single, adaptable weapon suited for nearly any battlefield condition.</description>
+  <baseCost>500</baseCost>
+  <techLevel>Industrial</techLevel>
+  <tab>MWP_ResearchTab</tab>
+  <prerequisites>
+    <li>PrecisionRifling</li>
+  </prerequisites>
+  <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
+  <requiredResearchFacilities>
+    <li>MultiAnalyzer</li>
+  </requiredResearchFacilities>
+  <researchViewX>0.00</researchViewX>
+  <researchViewY>2.60</researchViewY>
+</ResearchProjectDef>
+
+<!-- Polymer Construction (AK-74M,G36,TAR-21) -->
+<ResearchProjectDef>
+  <defName>GOG_Research_Polymer</defName>
+  <label>Polymer Construction</label>
+  <description>Unlock access to weapons that are made of Plastic Polymer. Since the late 20th century, firearms makers have increasingly used high-strength polymers to replace metal parts. These materials reduce weight, resist corrosion, and simplify production, marking a major shift in modern weapon design.</description>
+  <baseCost>1500</baseCost>
+  <techLevel>Industrial</techLevel>
+  <tab>MWP_ResearchTab</tab>
+  <prerequisites>
+    <li>GOG_Research_Modernisation</li>
+  </prerequisites>
+  <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
+  <requiredResearchFacilities>
+    <li>MultiAnalyzer</li>
+  </requiredResearchFacilities>
+  <researchViewX>1.50</researchViewX>
+  <researchViewY>2.60</researchViewY>
+</ResearchProjectDef>
+
+<!-- Bullpup Optimalism (L85A2,F2000,QBZ45) -->
+<ResearchProjectDef>
+  <defName>GOG_Research_Bullpup</defName>
+  <label>Bullpup Fascination</label>
+  <description>Unlock access to modern Bullpup weapons. From the late 20th century onward, many militaries adopted bullpup designs, moving the action and magazine behind the trigger. This configuration allowed rifles to remain compact without sacrificing barrel length, sparking widespread fascination and experimentation in small arms development. Note: A Bullpup is not called so because it packs a punch.</description>
+  <baseCost>1500</baseCost>
+  <techLevel>Industrial</techLevel>
+  <tab>MWP_ResearchTab</tab>
+  <prerequisites>
+    <li>GOG_Research_Modernisation</li>
+  </prerequisites>
+  <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
+  <requiredResearchFacilities>
+    <li>MultiAnalyzer</li>
+  </requiredResearchFacilities>
+  <researchViewX>1.50</researchViewX>
+  <researchViewY>1.40</researchViewY>
+</ResearchProjectDef>
+
+<!-- Picatinny Rails (M4A1,AUGA3,M249) -->
+<ResearchProjectDef>
+  <defName>GOG_Research_PicRails</defName>
+  <label>Picatinny Rails</label>
+  <description>Unlock access to weapons and attachment research. Developed in the 1990s, Picatinny rails standardized accessory mounting on small arms. By providing a uniform platform for scopes, sights, and tactical equipment, they transformed modular weapon design and simplified the integration of new technologies.</description>
+  <baseCost>2000</baseCost>
+  <techLevel>Industrial</techLevel>
+  <tab>MWP_ResearchTab</tab>
+  <prerequisites>
+    <li>GOG_Research_Polymer</li>
+  </prerequisites>
+  <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
+  <requiredResearchFacilities>
+    <li>MultiAnalyzer</li>
+  </requiredResearchFacilities>
+  <researchViewX>3.00</researchViewX>
+  <researchViewY>2.60</researchViewY>
+</ResearchProjectDef>
+
+<!-- Infantry Support Weapons (M249,PKM,Negev) -->
+<ResearchProjectDef>
+  <defName>GOG_Research_ISW</defName>
+  <label>Infantry Support Weapons</label>
+  <description>Unlock access to Light and Medium Machine Guns. Machine guns became essential for infantry squads, providing sustained fire to suppress enemies and control the battlefield. Their development transformed small-unit tactics and the role of infantry in modern warfare.</description>
+  <baseCost>1500</baseCost>
+  <techLevel>Industrial</techLevel>
+  <tab>MWP_ResearchTab</tab>
+  <prerequisites>
+    <li>GOG_Research_Modernisation</li>
+  </prerequisites>
+  <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
+  <requiredResearchFacilities>
+    <li>MultiAnalyzer</li>
+  </requiredResearchFacilities>
+  <researchViewX>2.00</researchViewX>
+  <researchViewY>5.30</researchViewY>
+</ResearchProjectDef>
+
+<!-- High-Velocity Micro-Cartridges (MP7,Scorpion Evo,APC9) -->
+<ResearchProjectDef>
+  <defName>GOG_Research_HVMC</defName>
+  <label>High-Velocity Micro-Cartridges</label>
+  <description>Unlock access to modern SMGs and PDW. With the rise of personal defense weapons, designers developed compact, high-velocity cartridges capable of penetrating modern body armor while remaining controllable in lightweight firearms. These rounds balanced size, speed, and effectiveness, redefining close-range defensive armament for rear-echelon and specialist troops.</description>
+  <baseCost>1500</baseCost>
+  <techLevel>Industrial</techLevel>
+  <tab>MWP_ResearchTab</tab>
+  <prerequisites>
+    <li>GOG_Research_Modernisation</li>
+  </prerequisites>
+  <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
+  <requiredResearchFacilities>
+    <li>MultiAnalyzer</li>
+  </requiredResearchFacilities>
+  <researchViewX>1.50</researchViewX>
+  <researchViewY>1.90</researchViewY>
+</ResearchProjectDef>
+
+<!-- M4 Replacement Program (ACR,SCAR,ARX) -->
+<ResearchProjectDef>
+  <defName>GOG_Research_M4Replacement</defName>
+  <label>M4 Replacement Program</label>
+  <description>Unlock access to NATO Assault Rifles made during the 00's. By the early 21st century, militaries began seeking a successor to the M16 and M4, aiming for rifles with improved modularity, ergonomics, and performance. The program drove innovation in materials, calibers, and accessory integration, reflecting the evolving demands of modern combat.</description>
+  <baseCost>1500</baseCost>
+  <techLevel>Industrial</techLevel>
+  <tab>MWP_ResearchTab</tab>
+  <prerequisites>
+    <li>GOG_Research_PicRails</li>
+  </prerequisites>
+  <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
+  <requiredResearchFacilities>
+    <li>MultiAnalyzer</li>
+  </requiredResearchFacilities>
+  <researchViewX>4.50</researchViewX>
+  <researchViewY>3.20</researchViewY>
+</ResearchProjectDef>
+
+<!-- AK Replacement Program (AN94,AK-105,Malyuk) -->
+<ResearchProjectDef>
+  <defName>GOG_Research_AKReplacement</defName>
+  <label>AK Replacement Program</label>
+  <description>Unlock access to Post-Soviet Assault Rifles made during the 00's. In the Post-Soviet era, militaries began seeking replacements for the AK, aiming to develop entirely new service rifles for modern combat. The program explored alternative calibers, modular designs, improved ergonomics, and advanced recoil management. Its goal was to equip infantry with versatile, controllable weapons capable of meeting the evolving demands of contemporary warfare, reflecting a shift toward more adaptable and specialized small arms.</description>
+  <baseCost>1500</baseCost>
+  <techLevel>Industrial</techLevel>
+  <tab>MWP_ResearchTab</tab>
+  <prerequisites>
+    <li>GOG_Research_PicRails</li>
+  </prerequisites>
+  <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
+  <requiredResearchFacilities>
+    <li>MultiAnalyzer</li>
+  </requiredResearchFacilities>
+  <researchViewX>4.50</researchViewX>
+  <researchViewY>1.60</researchViewY>
+</ResearchProjectDef>
+
+<!-- Anti-Material Snipers (Barrett,Lynx,Intervention) -->
+<ResearchProjectDef>
+  <defName>GOG_Research_AntiMaterial</defName>
+  <label>Anti-Material Snipers</label>
+  <description>Unlock access to Anti-Material Sniper Rifles. Originally developed to engage equipment and fortified positions at extreme range, anti-material rifles use large-caliber, high-energy cartridges to defeat vehicles, structures, and hardened targets. Their adoption expanded the role of precision shooters beyond personnel, allowing infantry units to counter light armor and battlefield infrastructure with accurate, long-range fire.</description>
+  <baseCost>1500</baseCost>
+  <techLevel>Industrial</techLevel>
+  <tab>MWP_ResearchTab</tab>
+  <prerequisites>
+    <li>GOG_Research_ModRecoilSys</li>
+    <li>GOG_Research_VariScopes</li>
+  </prerequisites>
+  <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
+  <requiredResearchFacilities>
+    <li>MultiAnalyzer</li>
+  </requiredResearchFacilities>
+  <researchViewX>4.50</researchViewX>
+  <researchViewY>4.00</researchViewY>
+</ResearchProjectDef>
+
+<!-- Mag Fed Shotguns (Saiga-12,Origin-12,AA-12) -->
+<ResearchProjectDef>
+  <defName>GOG_Research_MagShotguns</defName>
+  <label>Mag Fed Shotguns</label>
+  <description>Unlock access to Modern Mag Fed Shotguns. As designers sought to increase the firepower of shotguns, detachable magazines were introduced to replace traditional tubular feeds. This shift allowed for faster reloading and higher sustained rates of fire, reflecting efforts to adapt shotguns to modern combat and law enforcement roles while trading simplicity for capacity and speed.</description>
+  <baseCost>1500</baseCost>
+  <techLevel>Industrial</techLevel>
+  <tab>MWP_ResearchTab</tab>
+  <prerequisites>
+    <li>GOG_Research_Modernisation</li>
+  </prerequisites>
+  <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
+  <requiredResearchFacilities>
+    <li>MultiAnalyzer</li>
+  </requiredResearchFacilities>
+  <researchViewX>1.50</researchViewX>
+  <researchViewY>3.80</researchViewY>
+</ResearchProjectDef>
+
+<!-- Rifle to MG Conversions (AUG HBAR,RPK-74M,MG36) -->
+<ResearchProjectDef>
+  <defName>GOG_Research_RifleLMG</defName>
+  <label>Rifle to MG Conversions</label>
+  <description>Unlock access to Rifle-based LMGs and IAR Variants. Rifle-caliber light machine guns emerged from attempts to provide sustained automatic fire using platforms closely related to standard service rifles. Featuring longer barrels, heavier construction, and support equipment, these weapons were intended to extend squad firepower while maintaining commonality with existing rifle systems, reflecting a design philosophy that prioritized mobility and parts sharing over traditional machine-gun layouts.</description>
+  <baseCost>1500</baseCost>
+  <techLevel>Industrial</techLevel>
+  <tab>MWP_ResearchTab</tab>
+  <prerequisites>
+    <li>GOG_Research_ISW</li>
+  </prerequisites>
+  <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
+  <requiredResearchFacilities>
+    <li>MultiAnalyzer</li>
+  </requiredResearchFacilities>
+  <researchViewX>3.00</researchViewX>
+  <researchViewY>5.30</researchViewY>
+</ResearchProjectDef>
+
+<!-- Modern Recoilless Systems (M3A1,Panzerfaust3,SMAW) -->
+<ResearchProjectDef>
+  <defName>GOG_Research_ModRecoilSys</defName>
+  <label>Modern Recoilless Systems</label>
+  <description>Unlock access to Modern Recoilless Launchers. Later generations of recoilless launchers refined earlier concepts through improved materials, sealed launch tubes, and advanced warheads. Modern designs emphasized ease of use, reduced training requirements, and adaptability, with some systems incorporating programmable or guided munitions. These launchers became standardized infantry tools for engaging armor, structures, and hardened targets in contemporary combat environments.</description>
+  <baseCost>2000</baseCost>
+  <techLevel>Industrial</techLevel>
+  <tab>MWP_ResearchTab</tab>
+  <prerequisites>
+    <li>GOG_Research_Modernisation</li>
+  </prerequisites>
+  <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
+  <requiredResearchFacilities>
+    <li>MultiAnalyzer</li>
+  </requiredResearchFacilities>
+  <researchViewX>1.50</researchViewX>
+  <researchViewY>0.80</researchViewY>
+</ResearchProjectDef>
+
+<!-- Fire and Forget (Javelin,NLAW,Verba) -->
+<ResearchProjectDef>
+  <defName>GOG_Research_FireForget</defName>
+  <label>Fire and Forget Systems</label>
+  <description>Unlock access to SAM and Top-Attack Launchers. Advances in guidance technology produced infantry launchers that could lock onto targets before firing and guide themselves after launch. This reduced operator exposure while improving accuracy against moving or protected targets, emphasizing survivability and precision in modern combat.</description>
+  <baseCost>2500</baseCost>
+  <techLevel>Industrial</techLevel>
+  <tab>MWP_ResearchTab</tab>
+  <prerequisites>
+    <li>GOG_Research_ModRecoilSys</li>
+  </prerequisites>
+  <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
+  <requiredResearchFacilities>
+    <li>MultiAnalyzer</li>
+  </requiredResearchFacilities>
+  <researchViewX>2.50</researchViewX>
+  <researchViewY>0.30</researchViewY>
+</ResearchProjectDef>
+
+<!-- Futurism (MCX Spear,AK-12,MSBS Grom)  -->
+<ResearchProjectDef>
+    <defName>GOG_Research_Futurism</defName>
+    <label>Futurism</label>
+    <description>Unlock access to modern weaponry of the 2020's. Modern armed forces have pursued comprehensive upgrades to standard infantry equipment, introducing new service rifles designed around modularity, improved ergonomics, and compatibility with contemporary optics and accessories. These modernization efforts reflect an emphasis on adaptability, soldier effectiveness, and integration with evolving battlefield technologies.</description>
+    <baseCost>3000</baseCost>
+    <techLevel>Industrial</techLevel>
+    <tab>MWP_ResearchTab</tab>
+    <prerequisites>
+      <li>GOG_Research_PicRails</li>
+    </prerequisites>
+    <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
+    <requiredResearchFacilities>
+            <li>MultiAnalyzer</li>
+        </requiredResearchFacilities>
+  <researchViewX>6.50</researchViewX>
+  <researchViewY>2.60</researchViewY>
+
+  </ResearchProjectDef>
+
+	<!-- ACOG Scopes (ACOGs)  -->
+	<ResearchProjectDef>
+    <defName>GOG_Research_ACOGs</defName>
+    <label>ACOGs Scopes</label>
+    <description>Unlock access to weapons with ACOG scopes. Compact fixed-power combat optics gained prominence by providing infantry with rapid target acquisition and enhanced accuracy at medium ranges. Designed for durability and simplicity, these optics bridged the gap between iron sights and more complex magnified systems, shaping modern infantry marksmanship.</description>
+    <baseCost>1500</baseCost>
+    <techLevel>Industrial</techLevel>
+    <tab>MWP_ResearchTab</tab>
+    <prerequisites>
+      <li>GOG_Research_PicRails</li>
+    </prerequisites>
+    <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
+    <requiredResearchFacilities>
+            <li>MultiAnalyzer</li>
+        </requiredResearchFacilities>
+  <researchViewX>3.50</researchViewX>
+  <researchViewY>3.70</researchViewY>
+  </ResearchProjectDef>
+
+	<!-- Automatic Pistols (X19,Sykov Full Auto,KAP40)  -->
+	<ResearchProjectDef>
+    <defName>GOG_Research_AutoPistol</defName>
+    <label>Automatic Pistols</label>
+    <description>Unlock access to Automatic Pistols and Pistol-like PDWs. Fully automatic handguns emerged as attempts to increase close-range firepower in compact sidearms. These designs reflected continued experimentation with rate of fire and portability in personal defense weapons.</description>
+    <baseCost>1500</baseCost>
+    <techLevel>Industrial</techLevel>
+    <tab>MWP_ResearchTab</tab>
+    <prerequisites>
+    <li>GOG_Research_Modernisation</li>
+    </prerequisites>
+    <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
+    <requiredResearchFacilities>
+            <li>MultiAnalyzer</li>
+        </requiredResearchFacilities>
+  <researchViewX>1.50</researchViewX>
+  <researchViewY>3.20</researchViewY>
+  </ResearchProjectDef>
+
+	<!-- Dragons Breath (Dragons Breath)  -->
+	<ResearchProjectDef>
+    <defName>GOG_Research_DBR</defName>
+    <label>Dragon Breath Round</label>
+    <description>Unlock access to Dragon Breath and Incendiary variants of weapons. Specialized incendiary shotgun ammunition was developed to project burning material upon firing, creating intense visual and thermal effects. Originally explored for signaling, deterrence, and niche tactical roles, Dragon’s Breath rounds became a distinctive example of experimental ammunition pushing the boundaries of conventional shotgun use.</description>
+    <baseCost>2500</baseCost>
+    <techLevel>Industrial</techLevel>
+    <tab>MWP_ResearchTab</tab>
+    <prerequisites>
+    <li>GOG_Research_Holographics</li>
+    </prerequisites>
+    <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
+    <requiredResearchFacilities>
+            <li>MultiAnalyzer</li>
+        </requiredResearchFacilities>
+  <researchViewX>4.50</researchViewX>
+  <researchViewY>4.80</researchViewY>
+  </ResearchProjectDef>
+
+	<!-- Variable Scopes (Snipers)  -->
+	<ResearchProjectDef>
+    <defName>GOG_Research_VariScopes</defName>
+    <label>Variable Scopes</label>
+    <description>Unlock access to Modern Sniper Scopes. Advances in optical engineering led to scopes with adjustable magnification, allowing shooters to adapt to changing engagement distances. These optics provided greater flexibility than fixed-power designs and became a standard feature of modern marksmanship and sniper equipment.</description>
+    <baseCost>2000</baseCost>
+    <techLevel>Industrial</techLevel>
+    <tab>MWP_ResearchTab</tab>
+    <prerequisites>
+    <li>GOG_Research_ACOGs</li>
+    </prerequisites>
+    <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
+    <requiredResearchFacilities>
+            <li>MultiAnalyzer</li>
+        </requiredResearchFacilities>
+  <researchViewX>6.00</researchViewX>
+  <researchViewY>3.50</researchViewY>
+  </ResearchProjectDef>
+
+	<!-- Holographic Sights (Reflex/Holo Sights)  -->
+	<ResearchProjectDef>
+    <defName>GOG_Research_Holographics</defName>
+    <label>Holographic Sights</label>
+    <description>Unlock access to Holographic and Relfex sights. The development of holographic projection technology enabled weapon sights that displayed an illuminated reticle within a wide field of view. Designed for rapid target acquisition and use with both eyes open, these sights became closely associated with modern close-quarters and urban combat environments.</description>
+    <baseCost>1000</baseCost>
+    <techLevel>Industrial</techLevel>
+    <tab>MWP_ResearchTab</tab>
+    <prerequisites>
+    <li>GOG_Research_PicRails</li>
+    </prerequisites>
+    <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
+    <requiredResearchFacilities>
+            <li>MultiAnalyzer</li>
+        </requiredResearchFacilities>
+            <researchViewX>3.00</researchViewX>
+            <researchViewY>4.60</researchViewY>
+  </ResearchProjectDef>
+
+	<!-- Quick Detached Suppressors (Suppressors)  -->
+	<ResearchProjectDef>
+    <defName>GOG_Research_QuickSup</defName>
+    <label>Quick Detached Suppressors</label>
+    <description>Unlock access to Suppressed weapons and variants. The adoption of standardized mounting systems allowed sound suppressors to be attached and removed rapidly without tools. This development supported flexible mission planning, enabling infantry to transition between suppressed and unsuppressed fire while maintaining reliability and alignment.</description>
+    <baseCost>1500</baseCost>
+    <techLevel>Industrial</techLevel>
+    <tab>MWP_ResearchTab</tab>
+    <prerequisites>
+    <li>GOG_Research_Holographics</li>
+    </prerequisites>
+    <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
+    <requiredResearchFacilities>
+            <li>MultiAnalyzer</li>
+        </requiredResearchFacilities>
+  <researchViewX>4.00</researchViewX>
+  <researchViewY>5.40</researchViewY>
+  </ResearchProjectDef>
+
+	<!-- Thermal Scopes (Thermals)  -->
+	<ResearchProjectDef>
+    <defName>GOG_Research_THMScopes</defName>
+    <label>Thermal Scopes</label>
+    <description>Unlocks access to Thermal Scope variants of weapons. Infrared imaging technology enabled optics that detect heat signatures instead of visible light. These scopes made it possible to identify targets through darkness, smoke, and foliage, reshaping observation and engagement in modern combat environments.</description>
+    <baseCost>1500</baseCost>
+    <techLevel>Industrial</techLevel>
+    <tab>MWP_ResearchTab</tab>
+    <prerequisites>
+    <li>GOG_Research_VariScopes</li>
+    </prerequisites>
+    <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
+    <requiredResearchFacilities>
+            <li>MultiAnalyzer</li>
+        </requiredResearchFacilities>
+  <researchViewX>5.50</researchViewX>
+  <researchViewY>3.90</researchViewY>
+  </ResearchProjectDef>
+
+  	<!-- Range Finders (Range Finders)  -->
+	<ResearchProjectDef>
+    <defName>GOG_Research_RangeFinders</defName>
+    <label>Range Finders</label>
+    <description>Unlocks access to Range Finder variants of weapons.</description>
+    <baseCost>2000</baseCost>
+    <techLevel>Industrial</techLevel>
+    <tab>MWP_ResearchTab</tab>
+    <prerequisites>
+    <li>GOG_Research_VariScopes</li>
+    </prerequisites>
+    <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
+    <requiredResearchFacilities>
+            <li>MultiAnalyzer</li>
+        </requiredResearchFacilities>
+  <researchViewX>5.50</researchViewX>
+  <researchViewY>4.60</researchViewY>
+  </ResearchProjectDef>
+
+</Defs>

@@ -1,0 +1,4771 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+                                                                                           <!-- MW2 2022 -->
+                                                                           <!-- G3A4, Lachmann 762 -->
+   <ThingDef ParentName="GOGWeaponGun">
+    <defName>MW2_Gun_Lachmann762_BR</defName>
+    <label>Lachmann 762 (G3A4)</label>
+    <description>A battle rifle configured for service use with a robust, utilitarian layout. Built around a full-power cartridge and a proven operating system, it emphasizes structural simplicity, consistent handling, and sustained performance in conventional infantry roles.</description>
+    <graphicData>
+      <texPath>Things/Weapons/Lachmann 762</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+	  <drawSize>1.1</drawSize>
+    </graphicData>
+    <soundInteract>MWP_Interact_Lachmann762</soundInteract>
+	<techLevel>Industrial</techLevel>
+	  <thingCategories>
+    <li>MWP_ThingCategory_BR_STK</li>
+  </thingCategories>
+    <statBases>
+      <WorkToMake>47500</WorkToMake>
+      <Mass>5.0</Mass>
+      <AccuracyTouch>0.2</AccuracyTouch>
+      <AccuracyShort>0.5</AccuracyShort>
+      <AccuracyMedium>0.75</AccuracyMedium>
+      <AccuracyLong>0.65</AccuracyLong>
+      <RangedWeapon_Cooldown>0.8</RangedWeapon_Cooldown>
+    </statBases>
+<recipeMaker>
+    <researchPrerequisites>
+	<li>GOG_Research_Modernisation</li>
+</researchPrerequisites>
+  <skillRequirements>
+    <Crafting>6</Crafting>
+  </skillRequirements>
+  <recipeUsers Inherit="False">
+    <li>TableMachining</li>
+  </recipeUsers>
+</recipeMaker>
+<smeltable>true</smeltable>
+<costList>
+    <Steel>40</Steel>
+    <ComponentIndustrial>6</ComponentIndustrial>
+    <WoodLog>50</WoodLog>
+  </costList>
+
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+		<hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>GOG_762x51_Bullet</defaultProjectile>
+        <warmupTime>1.2</warmupTime>
+        <range>34</range>
+        <burstShotCount>3</burstShotCount>
+        <ticksBetweenBurstShots>5</ticksBetweenBurstShots>
+        <soundCast>MWP_Shot_Lachmann762</soundCast>
+        <muzzleFlashScale>8</muzzleFlashScale>
+      </li>
+    </verbs>
+
+    <tools>
+      <li>
+        <label>stock</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>6</power>
+        <cooldownTime>1.2</cooldownTime>
+      </li>
+      <li>
+        <label>barrel</label>
+        <capacities>
+          <li>Poke</li>
+        </capacities>
+        <power>7</power>
+        <cooldownTime>1.3</cooldownTime>
+      </li>
+    </tools>
+          <equippedStatOffsets>
+  <MoveSpeed>-0.05</MoveSpeed>
+</equippedStatOffsets>
+	<modExtensions>
+			<li Class="MuzzleFlash.MuzzleFlashProps" MayRequire="IssacZhuang.MuzzleFlash">
+				<def>MF_StandardMuzzleFalshTwo</def>
+				<drawSize>(0.6,0.6)</drawSize>
+				<offsets>
+					<li>(0.5,0.064)</li>
+				</offsets>
+			</li>
+		</modExtensions>
+
+    <weaponTags>
+      <li>Gun</li>
+      <li>IndustrialGunAdvanced</li>
+	  <li>IndustrialGun</li>
+	  <li>MWPBR</li>
+	  <li>MWP</li>
+    <li>MWPDEU</li>
+    <li>MWPNEUTRAL</li>
+    <li>MWPINSURGENT</li>
+    </weaponTags>
+
+  </ThingDef>
+  <!-- Lachmann 762 INF -->
+  <ThingDef ParentName="GOGWeaponGun">
+    <defName>MW2_Gun_Lachmann762_INF_BR</defName>
+    <label>Lachmann 762 INF (G3A4)</label>
+    <description>A battle rifle configured for service use with a robust, utilitarian layout. Built around a full-power cartridge and a proven operating system, it emphasizes structural simplicity, consistent handling, and sustained performance in conventional infantry roles. INF stands for Infantry. This variant represents the standardise weapon used by a soldier. It's good in build and good at medium to long range.</description>
+    <graphicData>
+      <texPath>Things/Weapons/Variants/INF/Lachmann 762 INF</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+	  <drawSize>1.2</drawSize>
+    </graphicData>
+    <soundInteract>MWP_Interact_Lachmann762</soundInteract>
+	<techLevel>Industrial</techLevel>
+	  <thingCategories>
+    <li>MWP_ThingCategory_BR_INF</li>
+  </thingCategories>
+    <statBases>
+      <WorkToMake>500</WorkToMake>
+      <Mass>5.0</Mass>
+      <AccuracyTouch>0.15</AccuracyTouch>
+      <AccuracyShort>0.5</AccuracyShort>
+      <AccuracyMedium>0.85</AccuracyMedium>
+      <AccuracyLong>0.85</AccuracyLong>
+      <RangedWeapon_Cooldown>0.8</RangedWeapon_Cooldown>
+    </statBases>
+<recipeMaker>
+    <researchPrerequisites>
+  <li>GOG_Research_ACOGs</li>
+</researchPrerequisites>
+  <skillRequirements>
+    <Crafting>6</Crafting>
+  </skillRequirements>
+  <recipeUsers Inherit="False">
+    <li>MWP_CraftingTable</li>
+    <li>TableMachining</li>
+  </recipeUsers>
+</recipeMaker>
+<smeltable>true</smeltable>
+<costList>
+    <Steel>5</Steel>
+    <MW2_Gun_Lachmann762_BR>1</MW2_Gun_Lachmann762_BR>
+    <ComponentIndustrial>1</ComponentIndustrial>
+  </costList>
+
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+		<hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>GOG_762x51_Bullet</defaultProjectile>
+        <warmupTime>1.2</warmupTime>
+        <range>39</range>
+        <burstShotCount>3</burstShotCount>
+        <ticksBetweenBurstShots>11</ticksBetweenBurstShots>
+        <soundCast>MWP_Shot_Lachmann762</soundCast>
+        <muzzleFlashScale>8</muzzleFlashScale>
+      </li>
+    </verbs>
+
+    <tools>
+      <li>
+        <label>stock</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>6</power>
+        <cooldownTime>1.2</cooldownTime>
+      </li>
+      <li>
+        <label>barrel</label>
+        <capacities>
+          <li>Poke</li>
+        </capacities>
+        <power>7</power>
+        <cooldownTime>1.3</cooldownTime>
+      </li>
+    </tools>
+              <equippedStatOffsets>
+  <MoveSpeed>-0.05</MoveSpeed>
+</equippedStatOffsets>
+	<modExtensions>
+			<li Class="MuzzleFlash.MuzzleFlashProps" MayRequire="IssacZhuang.MuzzleFlash">
+				<def>MF_StandardMuzzleFalshTwo</def>
+				<drawSize>(0.6,0.6)</drawSize>
+				<offsets>
+					<li>(0.5,0.064)</li>
+				</offsets>
+			</li>
+		</modExtensions>
+
+    <weaponTags>
+      <li>Gun</li>
+      <li>IndustrialGunAdvanced</li>
+	  <li>IndustrialGun</li>
+	  <li>MWPBR</li>
+	  <li>MWP</li>
+    <li>MWPDEU</li>
+    <li>MWPNEUTRAL</li>
+    <li>MWPINSURGENT</li>
+    </weaponTags>
+
+  </ThingDef>
+  <!-- Lachmann 762  CQC -->
+     <ThingDef ParentName="GOGWeaponGun">
+    <defName>MW2_Gun_Lachmann762_CQC_BR</defName>
+    <label>Lachmann 762 CQC (G3A4)</label>
+    <description>A battle rifle configured for service use with a robust, utilitarian layout. Built around a full-power cartridge and a proven operating system, it emphasizes structural simplicity, consistent handling, and sustained performance in conventional infantry roles. CQC stands for Close Quaters Combat. This variant is designed for upclose encounters like room clearing and urban warfare. Sacrifices long range for better short range accuracy.</description>
+    <graphicData>
+      <texPath>Things/Weapons/Variants/CQC/Lachmann 762 CQC</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+	  <drawSize>1.2</drawSize>
+    </graphicData>
+    <soundInteract>MWP_Interact_Lachmann762</soundInteract>
+	<techLevel>Industrial</techLevel>
+	  <thingCategories>
+    <li>MWP_ThingCategory_BR_CQC</li>
+  </thingCategories>
+    <statBases>
+      <WorkToMake>500</WorkToMake>
+      <Mass>5.0</Mass>
+      <AccuracyTouch>0.4</AccuracyTouch>
+      <AccuracyShort>0.6</AccuracyShort>
+      <AccuracyMedium>0.75</AccuracyMedium>
+      <AccuracyLong>0.55</AccuracyLong>
+      <RangedWeapon_Cooldown>0.8</RangedWeapon_Cooldown>
+    </statBases>
+<recipeMaker>
+    <researchPrerequisites>
+  <li>GOG_Research_Holographics</li>
+</researchPrerequisites>
+  <skillRequirements>
+    <Crafting>6</Crafting>
+  </skillRequirements>
+  <recipeUsers Inherit="False">
+    <li>MWP_CraftingTable</li>
+  </recipeUsers>
+</recipeMaker>
+<smeltable>true</smeltable>
+<costList>
+    <Steel>3</Steel>
+    <MW2_Gun_Lachmann762_BR>1</MW2_Gun_Lachmann762_BR>
+    <ComponentIndustrial>1</ComponentIndustrial>
+  </costList>
+
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+		<hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>GOG_762x51_Bullet</defaultProjectile>
+        <warmupTime>1.2</warmupTime>
+        <range>36</range>
+        <burstShotCount>3</burstShotCount>
+        <ticksBetweenBurstShots>11</ticksBetweenBurstShots>
+        <soundCast>MWP_Shot_Lachmann762</soundCast>
+        <muzzleFlashScale>8</muzzleFlashScale>
+      </li>
+    </verbs>
+
+    <tools>
+      <li>
+        <label>stock</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>6</power>
+        <cooldownTime>1.2</cooldownTime>
+      </li>
+      <li>
+        <label>barrel</label>
+        <capacities>
+          <li>Poke</li>
+        </capacities>
+        <power>7</power>
+        <cooldownTime>1.3</cooldownTime>
+      </li>
+    </tools>
+              <equippedStatOffsets>
+  <MoveSpeed>-0.05</MoveSpeed>
+</equippedStatOffsets>
+	<modExtensions>
+			<li Class="MuzzleFlash.MuzzleFlashProps" MayRequire="IssacZhuang.MuzzleFlash">
+				<def>MF_StandardMuzzleFalshTwo</def>
+				<drawSize>(0.6,0.6)</drawSize>
+				<offsets>
+					<li>(0.5,0.064)</li>
+				</offsets>
+			</li>
+		</modExtensions>
+
+    <weaponTags>
+      <li>Gun</li>
+      <li>IndustrialGunAdvanced</li>
+	  <li>IndustrialGun</li>
+	  <li>MWPBR</li>
+	  <li>MWP</li>
+    <li>MWPDEU</li>
+    <li>MWPNEUTRAL</li>
+    <li>MWPINSURGENT</li>
+    </weaponTags>
+    </ThingDef>
+  <!-- Lachmann 762  SF -->
+  <ThingDef ParentName="GOGWeaponGun">
+    <defName>MW2_Gun_Lachmann762_SF_BR</defName>
+    <label>Lachmann 762 SF (G3A4)</label>
+    <description>A battle rifle configured for service use with a robust, utilitarian layout. Built around a full-power cartridge and a proven operating system, it emphasizes structural simplicity, consistent handling, and sustained performance in conventional infantry roles. SF stands for Special Forces. This variant is equipped with a suppressor and more quality teched gear. Perfect for anyone who needs to be stealthy and efficient.</description>
+    <graphicData>
+      <texPath>Things/Weapons/Variants/SF/Lachmann 762 SF</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+	  <drawSize>1.2</drawSize>
+    </graphicData>
+    <soundInteract>MWP_Interact_Lachmann762</soundInteract>
+	<techLevel>Industrial</techLevel>
+	  <thingCategories>
+    <li>MWP_ThingCategory_BR_SF</li>
+  </thingCategories>
+    <statBases>
+      <WorkToMake>1000</WorkToMake>
+      <Mass>5.0</Mass>
+      <AccuracyTouch>0.3</AccuracyTouch>
+      <AccuracyShort>0.4</AccuracyShort>
+      <AccuracyMedium>0.75</AccuracyMedium>
+      <AccuracyLong>0.65</AccuracyLong>
+      <RangedWeapon_Cooldown>0.8</RangedWeapon_Cooldown>
+    </statBases>
+<recipeMaker>
+    <researchPrerequisites>
+  <li>GOG_Research_QuickSup</li>
+</researchPrerequisites>
+  <skillRequirements>
+    <Crafting>7</Crafting>
+  </skillRequirements>
+  <recipeUsers Inherit="False">
+    <li>MWP_CraftingTable</li>
+  </recipeUsers>
+</recipeMaker>
+<smeltable>true</smeltable>
+<costList>
+    <Steel>10</Steel>
+    <MW2_Gun_Lachmann762_BR>1</MW2_Gun_Lachmann762_BR>
+    <ComponentIndustrial>2</ComponentIndustrial>
+  </costList>
+
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+		<hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>GOG_762x51_Bullet</defaultProjectile>
+        <warmupTime>1.2</warmupTime>
+        <range>36</range>
+        <burstShotCount>3</burstShotCount>
+        <ticksBetweenBurstShots>11</ticksBetweenBurstShots>
+        <soundCast>MWP_Shot_Lachmann762Sup</soundCast>
+        <muzzleFlashScale>8</muzzleFlashScale>
+      </li>
+    </verbs>
+          <equippedStatOffsets>
+  <MoveSpeed>-0.05</MoveSpeed>
+</equippedStatOffsets>
+    <tools>
+      <li>
+        <label>stock</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>6</power>
+        <cooldownTime>1.2</cooldownTime>
+      </li>
+      <li>
+        <label>barrel</label>
+        <capacities>
+          <li>Poke</li>
+        </capacities>
+        <power>7</power>
+        <cooldownTime>1.3</cooldownTime>
+      </li>
+    </tools>
+
+    <weaponTags>
+      <li>Gun</li>
+      <li>IndustrialGunAdvanced</li>
+	  <li>IndustrialGun</li>
+	  <li>MWPBR</li>
+	  <li>MWP</li>
+    <li>MWPDEUStealth</li>
+    <li>MWPNEUTRALStealth</li>
+    <li>MWPINSURGENTStealth</li>
+    </weaponTags>
+
+  </ThingDef>
+  
+
+  <!-- Lachmann 762  THM -->
+  
+  <ThingDef ParentName="GOGWeaponGun">
+    <defName>MW2_Gun_Lachmann762_THM_BR</defName>
+    <label>Lachmann 762 THM (G3A4)</label>
+    <description>A battle rifle configured for service use with a robust, utilitarian layout. Built around a full-power cartridge and a proven operating system, it emphasizes structural simplicity, consistent handling, and sustained performance in conventional infantry roles.</description>
+    <graphicData>
+      <texPath>Things/Weapons/Variants/THM/Lachmann 762 THM</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+	  <drawSize>1.2</drawSize>
+    </graphicData>
+    <soundInteract>MWP_Interact_Lachmann762</soundInteract>
+	<techLevel>Industrial</techLevel>
+	  <thingCategories>
+    <li>MWP_ThingCategory_BR_THM</li>
+  </thingCategories>
+    <statBases>
+      <WorkToMake>1000</WorkToMake>
+      <Mass>5.1</Mass>
+      <AccuracyTouch>0.1</AccuracyTouch>
+      <AccuracyShort>0.4</AccuracyShort>
+      <AccuracyMedium>0.9</AccuracyMedium>
+      <AccuracyLong>0.75</AccuracyLong>
+      <RangedWeapon_Cooldown>0.8</RangedWeapon_Cooldown>
+    </statBases>
+<recipeMaker>
+    <researchPrerequisites>
+  <li>GOG_Research_THMScopes</li>
+</researchPrerequisites>
+  <skillRequirements>
+    <Crafting>8</Crafting>
+  </skillRequirements>
+  <recipeUsers Inherit="False">
+    <li>MWP_CraftingTable</li>
+  </recipeUsers>
+</recipeMaker>
+<smeltable>true</smeltable>
+<costList>
+    <Steel>10</Steel>
+    <MW2_Gun_Lachmann762_BR>1</MW2_Gun_Lachmann762_BR>
+    <ComponentIndustrial>3</ComponentIndustrial>
+  </costList>
+
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+		<hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>GOG_762x51_Bullet</defaultProjectile>
+        <warmupTime>1.2</warmupTime>
+        <range>37</range>
+        <burstShotCount>3</burstShotCount>
+        <ticksBetweenBurstShots>11</ticksBetweenBurstShots>
+        <soundCast>MWP_Shot_Lachmann762</soundCast>
+        <muzzleFlashScale>8</muzzleFlashScale>
+      </li>
+    </verbs>
+
+    <tools>
+      <li>
+        <label>stock</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>6</power>
+        <cooldownTime>1.2</cooldownTime>
+      </li>
+      <li>
+        <label>barrel</label>
+        <capacities>
+          <li>Poke</li>
+        </capacities>
+        <power>7</power>
+        <cooldownTime>1.3</cooldownTime>
+      </li>
+    </tools>
+              <equippedStatOffsets>
+  <MoveSpeed>-0.05</MoveSpeed>
+</equippedStatOffsets>
+	<modExtensions>
+			<li Class="MuzzleFlash.MuzzleFlashProps" MayRequire="IssacZhuang.MuzzleFlash">
+				<def>MF_StandardMuzzleFalshTwo</def>
+				<drawSize>(0.6,0.6)</drawSize>
+				<offsets>
+					<li>(0.5,0.064)</li>
+				</offsets>
+			</li>
+		</modExtensions>
+
+    <weaponTags>
+      <li>Gun</li>
+      <li>IndustrialGunAdvanced</li>
+	  <li>IndustrialGun</li>
+	  <li>MWPBR</li>
+	  <li>MWP</li>
+    <li>MWPDEU</li>
+    <li>MWPNEUTRAL</li>
+    </weaponTags>
+
+  </ThingDef>  
+	
+
+
+                                                                          <!-- M1A, SO-14 -->	
+
+
+
+<ThingDef ParentName="GOGWeaponGun">
+    <defName>MW2_Gun_SO14_BR</defName>
+    <label>SO-14 (M1A)</label>
+    <description>A compact variant of a traditional battle rifle platform, adapted for use in confined and urban environments. Its shortened configuration emphasizes maneuverability while retaining the platform’s characteristic power and suitability for close-to-mid range engagements.</description>
+    <graphicData>
+      <texPath>Things/Weapons/SO 14</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+	  <drawSize>1.2</drawSize>
+    </graphicData>
+    <soundInteract>MWP_Interact_S014</soundInteract>
+	<techLevel>Industrial</techLevel>
+	  <thingCategories>
+    <li>MWP_ThingCategory_BR_STK</li>
+  </thingCategories>
+    <statBases>
+      <WorkToMake>48000</WorkToMake>
+      <Mass>5.1</Mass>
+      <AccuracyTouch>0.3</AccuracyTouch>
+      <AccuracyShort>0.55</AccuracyShort>
+      <AccuracyMedium>0.8</AccuracyMedium>
+      <AccuracyLong>0.75</AccuracyLong>
+      <RangedWeapon_Cooldown>0.8</RangedWeapon_Cooldown>
+    </statBases>
+<recipeMaker>
+    <researchPrerequisites>
+	<li>GOG_Research_Polymer</li>
+</researchPrerequisites>
+  <skillRequirements>
+    <Crafting>7</Crafting>
+  </skillRequirements>
+  <recipeUsers Inherit="False">
+    <li>TableMachining</li>
+  </recipeUsers>
+</recipeMaker>
+<smeltable>true</smeltable>
+<costList>
+    <Steel>40</Steel>
+    <ComponentIndustrial>6</ComponentIndustrial>
+    <Chemfuel>40</Chemfuel>
+  </costList>
+
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+		<hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>GOG_762x51_Bullet</defaultProjectile>
+        <warmupTime>0.8</warmupTime>
+        <range>34</range>
+        <burstShotCount>2</burstShotCount>
+        <ticksBetweenBurstShots>5</ticksBetweenBurstShots>
+        <soundCast>MWP_Shot_SO14</soundCast>
+        <muzzleFlashScale>8</muzzleFlashScale>
+      </li>
+    </verbs>
+
+    <tools>
+      <li>
+        <label>stock</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>6</power>
+        <cooldownTime>1.2</cooldownTime>
+      </li>
+      <li>
+        <label>barrel</label>
+        <capacities>
+          <li>Poke</li>
+        </capacities>
+        <power>7</power>
+        <cooldownTime>1.3</cooldownTime>
+      </li>
+    </tools>
+	<modExtensions>
+			<li Class="MuzzleFlash.MuzzleFlashProps" MayRequire="IssacZhuang.MuzzleFlash">
+				<def>MF_StandardMuzzleFalshTwo</def>
+				<drawSize>(0.6,0.6)</drawSize>
+				<offsets>
+					<li>(0.5,0.064)</li>
+				</offsets>
+			</li>
+		</modExtensions>
+
+    <weaponTags>
+      <li>Gun</li>
+      <li>IndustrialGunAdvanced</li>
+	  <li>IndustrialGun</li>
+	  <li>MWPBR</li>
+	  <li>MWPUSA</li>
+    <li>MWPLE</li>
+    <li>MWPCIV</li>
+
+    </weaponTags>
+
+  </ThingDef>
+
+
+
+  <!-- SO-14 INF -->
+  <ThingDef ParentName="GOGWeaponGun">
+    <defName>MW2_Gun_SO14_INF_BR</defName>
+    <label>SO-14 INF (M1A)</label>
+    <description>A compact variant of a traditional battle rifle platform, adapted for use in confined and urban environments. Its shortened configuration emphasizes maneuverability while retaining the platform’s characteristic power and suitability for close-to-mid range engagements. INF stands for Infantry. This variant represents the standardise weapon used by a soldier. It's good in build and good at medium to long range.</description>
+    <graphicData>
+      <texPath>Things/Weapons/Variants/INF/SO 14 INF</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+	  <drawSize>1.2</drawSize>
+    </graphicData>
+    <soundInteract>MWP_Interact_S014</soundInteract>
+	<techLevel>Industrial</techLevel>
+	  <thingCategories>
+    <li>MWP_ThingCategory_BR_INF</li>
+  </thingCategories>
+    <statBases>
+      <WorkToMake>500</WorkToMake>
+      <Mass>5.1</Mass>
+      <AccuracyTouch>0.25</AccuracyTouch>
+      <AccuracyShort>0.55</AccuracyShort>
+      <AccuracyMedium>0.9</AccuracyMedium>
+      <AccuracyLong>0.85</AccuracyLong>
+      <RangedWeapon_Cooldown>0.8</RangedWeapon_Cooldown>
+    </statBases>
+<recipeMaker>
+    <researchPrerequisites>
+  <li>GOG_Research_ACOGs</li>
+</researchPrerequisites>
+  <skillRequirements>
+    <Crafting>7</Crafting>
+  </skillRequirements>
+  <recipeUsers Inherit="False">
+    <li>MWP_CraftingTable</li>
+    <li>TableMachining</li>
+  </recipeUsers>
+</recipeMaker>
+<smeltable>true</smeltable>
+<costList>
+    <Steel>5</Steel>
+    <MW2_Gun_SO14_BR>1</MW2_Gun_SO14_BR>
+    <ComponentIndustrial>1</ComponentIndustrial>
+  </costList>
+
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+		<hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>GOG_762x51_Bullet</defaultProjectile>
+        <warmupTime>0.8</warmupTime>
+        <range>3</range>
+        <burstShotCount>2</burstShotCount>
+        <ticksBetweenBurstShots>5</ticksBetweenBurstShots>
+        <soundCast>MWP_Shot_SO14</soundCast>
+        <muzzleFlashScale>8</muzzleFlashScale>
+      </li>
+    </verbs>
+
+    <tools>
+      <li>
+        <label>stock</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>6</power>
+        <cooldownTime>1.2</cooldownTime>
+      </li>
+      <li>
+        <label>barrel</label>
+        <capacities>
+          <li>Poke</li>
+        </capacities>
+        <power>7</power>
+        <cooldownTime>1.3</cooldownTime>
+      </li>
+    </tools>
+	<modExtensions>
+			<li Class="MuzzleFlash.MuzzleFlashProps" MayRequire="IssacZhuang.MuzzleFlash">
+				<def>MF_StandardMuzzleFalshTwo</def>
+				<drawSize>(0.6,0.6)</drawSize>
+				<offsets>
+					<li>(0.5,0.064)</li>
+				</offsets>
+			</li>
+		</modExtensions>
+
+    <weaponTags>
+      <li>Gun</li>
+      <li>IndustrialGunAdvanced</li>
+	  <li>IndustrialGun</li>
+	  <li>MWPBR</li>
+	  <li>MWPUSA</li>
+    <li>MWPLE</li>
+    <li>MWPCIV</li>
+
+    </weaponTags>
+
+  </ThingDef>
+  <!-- SO-14  CQC -->
+  <ThingDef ParentName="GOGWeaponGun">
+    <defName>MW2_Gun_SO14_CQC_BR</defName>
+    <label>SO-14 CQC (M1A)</label>
+    <description>A compact variant of a traditional battle rifle platform, adapted for use in confined and urban environments. Its shortened configuration emphasizes maneuverability while retaining the platform’s characteristic power and suitability for close-to-mid range engagements. CQC stands for Close Quaters Combat. This variant is designed for upclose encounters like room clearing and urban warfare. Sacrifices long range for better short range accuracy.</description>
+    <graphicData>
+      <texPath>Things/Weapons/Variants/CQC/SO 14 CQC</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+	  <drawSize>1.2</drawSize>
+    </graphicData>
+    <soundInteract>MWP_Interact_S014</soundInteract>
+	<techLevel>Industrial</techLevel>
+	  <thingCategories>
+    <li>MWP_ThingCategory_BR_CQC</li>
+  </thingCategories>
+    <statBases>
+      <WorkToMake>500</WorkToMake>
+      <Mass>5.1</Mass>
+      <AccuracyTouch>0.5</AccuracyTouch>
+      <AccuracyShort>0.65</AccuracyShort>
+      <AccuracyMedium>0.8</AccuracyMedium>
+      <AccuracyLong>0.65</AccuracyLong>
+      <RangedWeapon_Cooldown>0.8</RangedWeapon_Cooldown>
+    </statBases>
+<recipeMaker>
+    <researchPrerequisites>
+  <li>GOG_Research_Holographics</li>
+</researchPrerequisites>
+  <skillRequirements>
+    <Crafting>7</Crafting>
+  </skillRequirements>
+  <recipeUsers Inherit="False">
+    <li>MWP_CraftingTable</li>
+  </recipeUsers>
+</recipeMaker>
+<smeltable>true</smeltable>
+<costList>
+    <Steel>3</Steel>
+    <MW2_Gun_SO14_BR>1</MW2_Gun_SO14_BR>
+    <ComponentIndustrial>1</ComponentIndustrial>
+  </costList>
+
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+		<hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>GOG_762x51_Bullet</defaultProjectile>
+        <warmupTime>0.8</warmupTime>
+        <range>36</range>
+        <burstShotCount>2</burstShotCount>
+        <ticksBetweenBurstShots>14</ticksBetweenBurstShots>
+        <soundCast>MWP_Shot_SO14</soundCast>
+        <muzzleFlashScale>8</muzzleFlashScale>
+      </li>
+    </verbs>
+
+    <tools>
+      <li>
+        <label>stock</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>6</power>
+        <cooldownTime>1.2</cooldownTime>
+      </li>
+      <li>
+        <label>barrel</label>
+        <capacities>
+          <li>Poke</li>
+        </capacities>
+        <power>7</power>
+        <cooldownTime>1.3</cooldownTime>
+      </li>
+    </tools>
+	<modExtensions>
+			<li Class="MuzzleFlash.MuzzleFlashProps" MayRequire="IssacZhuang.MuzzleFlash">
+				<def>MF_StandardMuzzleFalshTwo</def>
+				<drawSize>(0.6,0.6)</drawSize>
+				<offsets>
+					<li>(0.5,0.064)</li>
+				</offsets>
+			</li>
+		</modExtensions>
+
+    <weaponTags>
+      <li>Gun</li>
+      <li>IndustrialGunAdvanced</li>
+	  <li>IndustrialGun</li>
+	  <li>MWPBR</li>
+	  <li>MWPUSA</li>
+    <li>MWPLE</li>
+    <li>MWPCIV</li>
+
+    </weaponTags>
+
+  </ThingDef>
+  <!-- SO-14  SF -->
+  <ThingDef ParentName="GOGWeaponGun">
+    <defName>MW2_Gun_SO14_SF_BR</defName>
+    <label>SO-14 SF (M1A)</label>
+    <description>A compact variant of a traditional battle rifle platform, adapted for use in confined and urban environments. Its shortened configuration emphasizes maneuverability while retaining the platform’s characteristic power and suitability for close-to-mid range engagements. SF stands for Special Forces. This variant is equipped with a suppressor and more quality teched gear. Perfect for anyone who needs to be stealthy and efficient.</description>
+    <graphicData>
+      <texPath>Things/Weapons/Variants/SF/SO 14 SF</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+	  <drawSize>1.2</drawSize>
+    </graphicData>
+    <soundInteract>MWP_Interact_S014</soundInteract>
+	<techLevel>Industrial</techLevel>
+	  <thingCategories>
+    <li>MWP_ThingCategory_BR_SF</li>
+  </thingCategories>
+    <statBases>
+      <WorkToMake>1000</WorkToMake>
+      <Mass>5.2</Mass>
+      <AccuracyTouch>0.5</AccuracyTouch>
+      <AccuracyShort>0.65</AccuracyShort>
+      <AccuracyMedium>0.75</AccuracyMedium>
+      <AccuracyLong>0.55</AccuracyLong>
+      <RangedWeapon_Cooldown>0.8</RangedWeapon_Cooldown>
+    </statBases>
+<recipeMaker>
+    <researchPrerequisites>
+  <li>GOG_Research_QuickSup</li>
+</researchPrerequisites>
+  <skillRequirements>
+    <Crafting>7</Crafting>
+  </skillRequirements>
+  <recipeUsers Inherit="False">
+    <li>MWP_CraftingTable</li>
+  </recipeUsers>
+</recipeMaker>
+<smeltable>true</smeltable>
+<costList>
+    <Steel>10</Steel>
+    <MW2_Gun_SO14_BR>1</MW2_Gun_SO14_BR>
+    <ComponentIndustrial>2</ComponentIndustrial>
+  </costList>
+
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+		<hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>GOG_762x51_Bullet</defaultProjectile>
+        <warmupTime>0.8</warmupTime>
+        <range>36</range>
+        <burstShotCount>2</burstShotCount>
+        <ticksBetweenBurstShots>14</ticksBetweenBurstShots>
+        <soundCast>MWP_Shot_SO14Sup</soundCast>
+        <muzzleFlashScale>8</muzzleFlashScale>
+      </li>
+    </verbs>
+
+    <tools>
+      <li>
+        <label>stock</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>6</power>
+        <cooldownTime>1.2</cooldownTime>
+      </li>
+      <li>
+        <label>barrel</label>
+        <capacities>
+          <li>Poke</li>
+        </capacities>
+        <power>7</power>
+        <cooldownTime>1.3</cooldownTime>
+      </li>
+    </tools>
+
+    <weaponTags>
+      <li>Gun</li>
+      <li>IndustrialGunAdvanced</li>
+	  <li>IndustrialGun</li>
+	  <li>MWPBR</li>
+	  <li>MWPUSAStealth</li>
+    <li>MWPLEStealth</li>
+    <li>MWPCIVStealth</li>
+
+    </weaponTags>
+
+  </ThingDef>
+
+  
+  <!-- SO-14  THM -->
+<ThingDef ParentName="GOGWeaponGun">
+    <defName>MW2_Gun_SO14_THM_BR</defName>
+    <label>SO-14 THM (M1A)</label>
+    <description>A compact variant of a traditional battle rifle platform, adapted for use in confined and urban environments. Its shortened configuration emphasizes maneuverability while retaining the platform’s characteristic power and suitability for close-to-mid range engagements.</description>
+    <graphicData>
+      <texPath>Things/Weapons/Variants/THM/SO 14 THM</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+	  <drawSize>1.2</drawSize>
+    </graphicData>
+    <soundInteract>MWP_Interact_S014</soundInteract>
+	<techLevel>Industrial</techLevel>
+	  <thingCategories>
+    <li>MWP_ThingCategory_BR_THM</li>
+  </thingCategories>
+    <statBases>
+      <WorkToMake>1000</WorkToMake>
+      <Mass>5.2</Mass>
+      <AccuracyTouch>0.1</AccuracyTouch>
+      <AccuracyShort>0.45</AccuracyShort>
+      <AccuracyMedium>0.9</AccuracyMedium>
+      <AccuracyLong>0.9</AccuracyLong>
+      <RangedWeapon_Cooldown>0.8</RangedWeapon_Cooldown>
+    </statBases>
+<recipeMaker>
+    <researchPrerequisites>
+  <li>GOG_Research_THMScopes</li>
+</researchPrerequisites>
+  <skillRequirements>
+    <Crafting>8</Crafting>
+  </skillRequirements>
+  <recipeUsers Inherit="False">
+    <li>MWP_CraftingTable</li>
+  </recipeUsers>
+</recipeMaker>
+<smeltable>true</smeltable>
+<costList>
+    <Steel>10</Steel>
+    <MW2_Gun_SO14_BR>1</MW2_Gun_SO14_BR>
+    <ComponentIndustrial>3</ComponentIndustrial>
+  </costList>
+
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+		<hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>GOG_762x51_Bullet</defaultProjectile>
+        <warmupTime>0.8</warmupTime>
+        <range>37</range>
+        <burstShotCount>2</burstShotCount>
+        <ticksBetweenBurstShots>14</ticksBetweenBurstShots>
+        <soundCast>MWP_Shot_SO14</soundCast>
+        <muzzleFlashScale>8</muzzleFlashScale>
+      </li>
+    </verbs>
+
+    <tools>
+      <li>
+        <label>stock</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>6</power>
+        <cooldownTime>1.2</cooldownTime>
+      </li>
+      <li>
+        <label>barrel</label>
+        <capacities>
+          <li>Poke</li>
+        </capacities>
+        <power>7</power>
+        <cooldownTime>1.3</cooldownTime>
+      </li>
+    </tools>
+	<modExtensions>
+			<li Class="MuzzleFlash.MuzzleFlashProps" MayRequire="IssacZhuang.MuzzleFlash">
+				<def>MF_StandardMuzzleFalshTwo</def>
+				<drawSize>(0.6,0.6)</drawSize>
+				<offsets>
+					<li>(0.5,0.064)</li>
+				</offsets>
+			</li>
+		</modExtensions>
+
+    <weaponTags>
+      <li>Gun</li>
+      <li>IndustrialGunAdvanced</li>
+	  <li>IndustrialGun</li>
+	  <li>MWPBR</li>
+	  <li>MWPUSA</li>
+    <li>MWPLE</li>
+    <li>MWPCIV</li>
+
+    </weaponTags>
+
+  </ThingDef>
+
+  
+
+  <!-- SO-14 SNP -->
+<ThingDef ParentName="GOGWeaponGun">
+    <defName>MW2_Gun_SO14_SNP_BR</defName>
+    <label>SO-14 SNP (M1A)</label>
+    <description>A compact variant of a traditional battle rifle platform, adapted for use in confined and urban environments. Its shortened configuration emphasizes maneuverability while retaining the platform’s characteristic power and suitability for close-to-mid range engagements.</description>
+    <graphicData>
+      <texPath>Things/Weapons/Variants/SNP/SO 14 SNP</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+	  <drawSize>1.2</drawSize>
+    </graphicData>
+    <soundInteract>MWP_Interact_S014</soundInteract>
+	<techLevel>Industrial</techLevel>
+	  <thingCategories>
+    <li>MWP_ThingCategory_BR_SNP</li>
+  </thingCategories>
+    <statBases>
+      <WorkToMake>1000</WorkToMake>
+      <Mass>5.2</Mass>
+      <AccuracyTouch>0.1</AccuracyTouch>
+      <AccuracyShort>0.25</AccuracyShort>
+      <AccuracyMedium>0.9</AccuracyMedium>
+      <AccuracyLong>0.9</AccuracyLong>
+      <RangedWeapon_Cooldown>0.8</RangedWeapon_Cooldown>
+    </statBases>
+<recipeMaker>
+    <researchPrerequisites>
+  <li>GOG_Research_VariScopes</li>
+</researchPrerequisites>
+  <skillRequirements>
+    <Crafting>7</Crafting>
+  </skillRequirements>
+  <recipeUsers Inherit="False">
+    <li>MWP_CraftingTable</li>
+  </recipeUsers>
+</recipeMaker>
+<smeltable>true</smeltable>
+<costList>
+    <Steel>10</Steel>
+    <MW2_Gun_SO14_BR>1</MW2_Gun_SO14_BR>
+    <ComponentIndustrial>1</ComponentIndustrial>
+  </costList>
+
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+		<hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>GOG_762x51_Bullet</defaultProjectile>
+        <warmupTime>1.0</warmupTime>
+        <range>42</range>
+        <burstShotCount>1</burstShotCount>
+        <ticksBetweenBurstShots>5</ticksBetweenBurstShots>
+        <soundCast>MWP_Shot_SO14</soundCast>
+        <muzzleFlashScale>8</muzzleFlashScale>
+      </li>
+    </verbs>
+
+    <tools>
+      <li>
+        <label>stock</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>6</power>
+        <cooldownTime>1.2</cooldownTime>
+      </li>
+      <li>
+        <label>barrel</label>
+        <capacities>
+          <li>Poke</li>
+        </capacities>
+        <power>7</power>
+        <cooldownTime>1.3</cooldownTime>
+      </li>
+    </tools>
+                  <equippedStatOffsets>
+  <MoveSpeed>-0.15</MoveSpeed>
+</equippedStatOffsets>
+	<modExtensions>
+			<li Class="MuzzleFlash.MuzzleFlashProps" MayRequire="IssacZhuang.MuzzleFlash">
+				<def>MF_StandardMuzzleFalshTwo</def>
+				<drawSize>(0.6,0.6)</drawSize>
+				<offsets>
+					<li>(0.5,0.064)</li>
+				</offsets>
+			</li>
+		</modExtensions>
+
+    <weaponTags>
+      <li>Gun</li>
+      <li>IndustrialGunAdvanced</li>
+	  <li>IndustrialGun</li>
+	  <li>MWPBR</li>
+	  <li>MWPUSA</li>
+    <li>MWPLE</li>
+    <li>MWPCIV</li>
+
+    </weaponTags>
+
+  </ThingDef>
+  <!-- SO-14  Wooden -->
+
+<ThingDef ParentName="GOGWeaponGun">
+    <defName>MW2_Gun_SO14_Wooden_BR</defName>
+    <label>SO-14 Wooden (M1A)</label>
+    <description>A compact variant of a traditional battle rifle platform, adapted for use in confined and urban environments. Its shortened configuration emphasizes maneuverability while retaining the platform’s characteristic power and suitability for close-to-mid range engagements.</description>
+    <graphicData>
+      <texPath>Things/Weapons/Variants/SPL/SO14_Wooden</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+	  <drawSize>1.2</drawSize>
+    </graphicData>
+    <soundInteract>MWP_Interact_S014</soundInteract>
+	<techLevel>Industrial</techLevel>
+	  <thingCategories>
+    <li>MWP_ThingCategory_BR_SPL</li>
+  </thingCategories>
+    <statBases>
+      <WorkToMake>48000</WorkToMake>
+      <Mass>5.1</Mass>
+      <AccuracyTouch>0.3</AccuracyTouch>
+      <AccuracyShort>0.55</AccuracyShort>
+      <AccuracyMedium>0.8</AccuracyMedium>
+      <AccuracyLong>0.75</AccuracyLong>
+      <RangedWeapon_Cooldown>0.8</RangedWeapon_Cooldown>
+    </statBases>
+<recipeMaker>
+    <researchPrerequisites>
+	<li>GOG_Research_Modernisation</li>
+</researchPrerequisites>
+  <skillRequirements>
+    <Crafting>7</Crafting>
+  </skillRequirements>
+  <recipeUsers Inherit="False">
+    <li>TableMachining</li>
+  </recipeUsers>
+</recipeMaker>
+<smeltable>true</smeltable>
+<costList>
+    <Steel>40</Steel>
+    <ComponentIndustrial>6</ComponentIndustrial>
+    <WoodLog>40</WoodLog>
+  </costList>
+
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+		<hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>GOG_762x51_Bullet</defaultProjectile>
+        <warmupTime>0.8</warmupTime>
+        <range>34</range>
+        <burstShotCount>2</burstShotCount>
+        <ticksBetweenBurstShots>5</ticksBetweenBurstShots>
+        <soundCast>MWP_Shot_SO14</soundCast>
+        <muzzleFlashScale>8</muzzleFlashScale>
+      </li>
+    </verbs>
+
+    <tools>
+      <li>
+        <label>stock</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>6</power>
+        <cooldownTime>1.2</cooldownTime>
+      </li>
+      <li>
+        <label>barrel</label>
+        <capacities>
+          <li>Poke</li>
+        </capacities>
+        <power>7</power>
+        <cooldownTime>1.3</cooldownTime>
+      </li>
+    </tools>
+	<modExtensions>
+			<li Class="MuzzleFlash.MuzzleFlashProps" MayRequire="IssacZhuang.MuzzleFlash">
+				<def>MF_StandardMuzzleFalshTwo</def>
+				<drawSize>(0.6,0.6)</drawSize>
+				<offsets>
+					<li>(0.5,0.064)</li>
+				</offsets>
+			</li>
+		</modExtensions>
+
+    <weaponTags>
+      <li>Gun</li>
+      <li>IndustrialGunAdvanced</li>
+	  <li>IndustrialGun</li>
+	  <li>MWPBR</li>
+	  <li>MWPUSA</li>
+    <li>MWPLE</li>
+    <li>MWPCIV</li>
+
+    </weaponTags>
+
+  </ThingDef>
+
+
+
+
+
+	
+                                                                          <!-- SCAR-H, TAQ-V -->	
+	
+  
+
+
+
+ <ThingDef ParentName="GOGWeaponGun">
+    <defName>MW2_Gun_TAQV_BR</defName>
+    <label>TAQ V (SCAR-H)</label>
+    <description>A modular heavy service rifle built around a robust operating system and reinforced construction. Its configurable layout supports consistent performance and adaptability across demanding infantry roles and varied combat environments.</description>
+    <graphicData>
+      <texPath>Things/Weapons/TAQ V</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+	  <drawSize>1</drawSize>
+    </graphicData>
+    <soundInteract>MWP_Interact_TAQV</soundInteract>
+	<techLevel>Industrial</techLevel>
+	  <thingCategories>
+    <li>MWP_ThingCategory_BR_STK</li>
+  </thingCategories>
+    <statBases>
+      <WorkToMake>51500</WorkToMake>
+      <Mass>5.2</Mass>
+      <AccuracyTouch>0.2</AccuracyTouch>
+      <AccuracyShort>0.5</AccuracyShort>
+      <AccuracyMedium>0.75</AccuracyMedium>
+      <AccuracyLong>0.65</AccuracyLong>
+      <RangedWeapon_Cooldown>0.8</RangedWeapon_Cooldown>
+    </statBases>
+<recipeMaker>
+    <researchPrerequisites>
+	<li>GOG_Research_M4Replacement</li>
+</researchPrerequisites>
+  <skillRequirements>
+    <Crafting>7</Crafting>
+  </skillRequirements>
+  <recipeUsers Inherit="False">
+    <li>TableMachining</li>
+  </recipeUsers>
+</recipeMaker>
+<smeltable>true</smeltable>
+<costList>
+    <Steel>45</Steel>
+    <ComponentIndustrial>8</ComponentIndustrial>
+    <Chemfuel>30</Chemfuel>
+  </costList>
+
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+		<hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>GOG_762x51_Bullet</defaultProjectile>
+        <warmupTime>0.8</warmupTime>
+        <range>33</range>
+        <burstShotCount>4</burstShotCount>
+        <ticksBetweenBurstShots>9</ticksBetweenBurstShots>
+        <soundCast>MWP_Shot_TAQV</soundCast>
+        <muzzleFlashScale>8</muzzleFlashScale>
+      </li>
+    </verbs>
+
+    <tools>
+      <li>
+        <label>stock</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>6</power>
+        <cooldownTime>1.2</cooldownTime>
+      </li>
+      <li>
+        <label>barrel</label>
+        <capacities>
+          <li>Poke</li>
+        </capacities>
+        <power>7</power>
+        <cooldownTime>1.3</cooldownTime>
+      </li>
+    </tools>
+              <equippedStatOffsets>
+  <MoveSpeed>-0.05</MoveSpeed>
+</equippedStatOffsets>
+	<modExtensions>
+			<li Class="MuzzleFlash.MuzzleFlashProps" MayRequire="IssacZhuang.MuzzleFlash">
+				<def>MF_StandardMuzzleFalshTwo</def>
+				<drawSize>(0.6,0.6)</drawSize>
+				<offsets>
+					<li>(0.5,0.052)</li>
+				</offsets>
+			</li>
+		</modExtensions>
+
+    <weaponTags>
+      <li>Gun</li>
+      <li>IndustrialGunAdvanced</li>
+	  <li>IndustrialGun</li>
+	  <li>MWPBR</li>
+	  <li>MWP</li>
+    <li>MWPUSA</li>
+    <li>MWPNATO</li>
+    </weaponTags>
+
+  </ThingDef>
+
+
+  <!-- TAQ-V INF -->
+   <ThingDef ParentName="GOGWeaponGun">
+    <defName>MW2_Gun_TAQV_INF_BR</defName>
+    <label>TAQ V INF (SCAR-H)</label>
+    <description>A modular heavy service rifle built around a robust operating system and reinforced construction. Its configurable layout supports consistent performance and adaptability across demanding infantry roles and varied combat environments. INF stands for Infantry. This variant represents the standardise weapon used by a soldier. It's good in build and good at medium to long range.</description>
+    <graphicData>
+      <texPath>Things/Weapons/Variants/INF/TAQ V INF</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+	  <drawSize>1</drawSize>
+    </graphicData>
+    <soundInteract>MWP_Interact_TAQV</soundInteract>
+	<techLevel>Industrial</techLevel>
+	  <thingCategories>
+    <li>MWP_ThingCategory_BR_INF</li>
+  </thingCategories>
+    <statBases>
+      <WorkToMake>500</WorkToMake>
+      <Mass>5.2</Mass>
+      <AccuracyTouch>0.15</AccuracyTouch>
+      <AccuracyShort>0.5</AccuracyShort>
+      <AccuracyMedium>0.85</AccuracyMedium>
+      <AccuracyLong>0.85</AccuracyLong>
+      <RangedWeapon_Cooldown>0.8</RangedWeapon_Cooldown>
+    </statBases>
+<recipeMaker>
+    <researchPrerequisites>
+	<li>GOG_Research_M4Replacement</li>
+  <li>GOG_Research_ACOGs</li>
+</researchPrerequisites>
+  <skillRequirements>
+    <Crafting>7</Crafting>
+  </skillRequirements>
+  <recipeUsers Inherit="False">
+    <li>MWP_CraftingTable</li>
+    <li>TableMachining</li>
+  </recipeUsers>
+</recipeMaker>
+<smeltable>true</smeltable>
+<costList>
+    <Steel>5</Steel>
+    <MW2_Gun_TAQV_BR>1</MW2_Gun_TAQV_BR>
+    <ComponentIndustrial>1</ComponentIndustrial>
+  </costList>
+
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+		<hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>GOG_762x51_Bullet</defaultProjectile>
+        <warmupTime>0.8</warmupTime>
+        <range>38</range>
+        <burstShotCount>3</burstShotCount>
+        <ticksBetweenBurstShots>11</ticksBetweenBurstShots>
+        <soundCast>MWP_Shot_TAQV</soundCast>
+        <muzzleFlashScale>8</muzzleFlashScale>
+      </li>
+    </verbs>
+
+    <tools>
+      <li>
+        <label>stock</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>6</power>
+        <cooldownTime>1.2</cooldownTime>
+      </li>
+      <li>
+        <label>barrel</label>
+        <capacities>
+          <li>Poke</li>
+        </capacities>
+        <power>7</power>
+        <cooldownTime>1.3</cooldownTime>
+      </li>
+    </tools>
+              <equippedStatOffsets>
+  <MoveSpeed>-0.05</MoveSpeed>
+</equippedStatOffsets>
+	<modExtensions>
+			<li Class="MuzzleFlash.MuzzleFlashProps" MayRequire="IssacZhuang.MuzzleFlash">
+				<def>MF_StandardMuzzleFalshTwo</def>
+				<drawSize>(0.6,0.6)</drawSize>
+				<offsets>
+					<li>(0.5,0.052)</li>
+				</offsets>
+			</li>
+		</modExtensions>
+
+    <weaponTags>
+      <li>Gun</li>
+      <li>IndustrialGunAdvanced</li>
+	  <li>IndustrialGun</li>
+	  <li>MWPBR</li>
+	  <li>MWP</li>
+    <li>MWPUSA</li>
+    <li>MWPNATO</li>
+    </weaponTags>
+
+  </ThingDef>
+  <!-- TAQ-V  CQC -->
+   <ThingDef ParentName="GOGWeaponGun">
+    <defName>MW2_Gun_TAQV_CQC_BR</defName>
+    <label>TAQ V CQC (SCAR-H)</label>
+    <description>A modular heavy service rifle built around a robust operating system and reinforced construction. Its configurable layout supports consistent performance and adaptability across demanding infantry roles and varied combat environments. CQC stands for Close Quaters Combat. This variant is designed for upclose encounters like room clearing and urban warfare. Sacrifices long range for better short range accuracy.</description>
+    <graphicData>
+      <texPath>Things/Weapons/Variants/CQC/TAQ V CQC</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+	  <drawSize>1</drawSize>
+    </graphicData>
+    <soundInteract>MWP_Interact_TAQV</soundInteract>
+	<techLevel>Industrial</techLevel>
+	  <thingCategories>
+    <li>MWP_ThingCategory_BR_CQC</li>
+  </thingCategories>
+    <statBases>
+      <WorkToMake>500</WorkToMake>
+      <Mass>5.2</Mass>
+      <AccuracyTouch>0.4</AccuracyTouch>
+      <AccuracyShort>0.6</AccuracyShort>
+      <AccuracyMedium>0.75</AccuracyMedium>
+      <AccuracyLong>0.55</AccuracyLong>
+      <RangedWeapon_Cooldown>0.8</RangedWeapon_Cooldown>
+    </statBases>
+<recipeMaker>
+    <researchPrerequisites>
+	<li>GOG_Research_M4Replacement</li>
+  <li>GOG_Research_Holographics</li>
+</researchPrerequisites>
+  <skillRequirements>
+    <Crafting>7</Crafting>
+  </skillRequirements>
+  <recipeUsers Inherit="False">
+    <li>MWP_CraftingTable</li>
+  </recipeUsers>
+</recipeMaker>
+<smeltable>true</smeltable>
+<costList>
+    <Steel>3</Steel>
+    <MW2_Gun_TAQV_BR>1</MW2_Gun_TAQV_BR>
+    <ComponentIndustrial>1</ComponentIndustrial>
+  </costList>
+
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+		<hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>GOG_762x51_Bullet</defaultProjectile>
+        <warmupTime>0.8</warmupTime>
+        <range>35</range>
+        <burstShotCount>3</burstShotCount>
+        <ticksBetweenBurstShots>11</ticksBetweenBurstShots>
+        <soundCast>MWP_Shot_TAQV</soundCast>
+        <muzzleFlashScale>8</muzzleFlashScale>
+      </li>
+    </verbs>
+
+    <tools>
+      <li>
+        <label>stock</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>6</power>
+        <cooldownTime>1.2</cooldownTime>
+      </li>
+      <li>
+        <label>barrel</label>
+        <capacities>
+          <li>Poke</li>
+        </capacities>
+        <power>7</power>
+        <cooldownTime>1.3</cooldownTime>
+      </li>
+    </tools>
+              <equippedStatOffsets>
+  <MoveSpeed>-0.05</MoveSpeed>
+</equippedStatOffsets>
+	<modExtensions>
+			<li Class="MuzzleFlash.MuzzleFlashProps" MayRequire="IssacZhuang.MuzzleFlash">
+				<def>MF_StandardMuzzleFalshTwo</def>
+				<drawSize>(0.6,0.6)</drawSize>
+				<offsets>
+					<li>(0.5,0.052)</li>
+				</offsets>
+			</li>
+		</modExtensions>
+
+    <weaponTags>
+      <li>Gun</li>
+      <li>IndustrialGunAdvanced</li>
+	  <li>IndustrialGun</li>
+	  <li>MWPBR</li>
+	  <li>MWP</li>
+    <li>MWPUSA</li>
+    <li>MWPNATO</li>
+    </weaponTags>
+
+  </ThingDef>
+  <!-- TAQ-V  SF -->
+   <ThingDef ParentName="GOGWeaponGun">
+    <defName>MW2_Gun_TAQV_SF_BR</defName>
+    <label>TAQ V SF (SCAR-H)</label>
+    <description>A modular heavy service rifle built around a robust operating system and reinforced construction. Its configurable layout supports consistent performance and adaptability across demanding infantry roles and varied combat environments. SF stands for Special Forces. This variant is equipped with a suppressor and more quality teched gear. Perfect for anyone who needs to be stealthy and efficient.</description>
+    <graphicData>
+      <texPath>Things/Weapons/Variants/SF/TAQ V SF</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+	  <drawSize>1</drawSize>
+    </graphicData>
+    <soundInteract>MWP_Interact_TAQV</soundInteract>
+	<techLevel>Industrial</techLevel>
+	  <thingCategories>
+    <li>MWP_ThingCategory_BR_SF</li>
+  </thingCategories>
+    <statBases>
+      <WorkToMake>1000</WorkToMake>
+      <Mass>5.3</Mass>
+      <AccuracyTouch>0.5</AccuracyTouch>
+      <AccuracyShort>0.6</AccuracyShort>
+      <AccuracyMedium>0.7</AccuracyMedium>
+      <AccuracyLong>0.45</AccuracyLong>
+      <RangedWeapon_Cooldown>0.8</RangedWeapon_Cooldown>
+    </statBases>
+<recipeMaker>
+    <researchPrerequisites>
+	<li>GOG_Research_M4Replacement</li>
+  <li>GOG_Research_QuickSup</li>
+</researchPrerequisites>
+  <skillRequirements>
+    <Crafting>7</Crafting>
+  </skillRequirements>
+  <recipeUsers Inherit="False">
+    <li>MWP_CraftingTable</li>
+  </recipeUsers>
+</recipeMaker>
+<smeltable>true</smeltable>
+<costList>
+    <Steel>10</Steel>
+    <MW2_Gun_TAQV_BR>1</MW2_Gun_TAQV_BR>
+    <ComponentIndustrial>2</ComponentIndustrial>
+  </costList>
+
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+		<hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>GOG_762x51_Bullet</defaultProjectile>
+        <warmupTime>0.8</warmupTime>
+        <range>35</range>
+        <burstShotCount>3</burstShotCount>
+        <ticksBetweenBurstShots>11</ticksBetweenBurstShots>
+        <soundCast>MWP_Shot_TAQVSup</soundCast>
+        <muzzleFlashScale>8</muzzleFlashScale>
+      </li>
+    </verbs>
+
+    <tools>
+      <li>
+        <label>stock</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>6</power>
+        <cooldownTime>1.2</cooldownTime>
+      </li>
+      <li>
+        <label>barrel</label>
+        <capacities>
+          <li>Poke</li>
+        </capacities>
+        <power>7</power>
+        <cooldownTime>1.3</cooldownTime>
+      </li>
+    </tools>
+              <equippedStatOffsets>
+  <MoveSpeed>-0.05</MoveSpeed>
+</equippedStatOffsets>
+
+    <weaponTags>
+      <li>Gun</li>
+      <li>IndustrialGunAdvanced</li>
+	  <li>IndustrialGun</li>
+	  <li>MWPBR</li>
+	  <li>MWP</li>
+    <li>MWPUSAStealth</li>
+    <li>MWPNATOStealth</li>
+    </weaponTags>
+
+  </ThingDef>
+  
+  <!-- TAQ-V  THM -->
+   <ThingDef ParentName="GOGWeaponGun">
+    <defName>MW2_Gun_TAQV_THM_BR</defName>
+    <label>TAQ V THM (SCAR-H)</label>
+    <description>A modular heavy service rifle built around a robust operating system and reinforced construction. Its configurable layout supports consistent performance and adaptability across demanding infantry roles and varied combat environments.</description>
+    <graphicData>
+      <texPath>Things/Weapons/Variants/THM/TAQ V THM</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+	  <drawSize>1</drawSize>
+    </graphicData>
+    <soundInteract>MWP_Interact_TAQV</soundInteract>
+	<techLevel>Industrial</techLevel>
+	  <thingCategories>
+    <li>MWP_ThingCategory_BR_THM</li>
+  </thingCategories>
+    <statBases>
+      <WorkToMake>1000</WorkToMake>
+      <Mass>5.3</Mass>
+      <AccuracyTouch>0.1</AccuracyTouch>
+      <AccuracyShort>0.4</AccuracyShort>
+      <AccuracyMedium>0.9</AccuracyMedium>
+      <AccuracyLong>0.75</AccuracyLong>
+      <RangedWeapon_Cooldown>0.8</RangedWeapon_Cooldown>
+    </statBases>
+<recipeMaker>
+    <researchPrerequisites>
+	<li>GOG_Research_M4Replacement</li>
+  <li>GOG_Research_THMScopes</li>
+</researchPrerequisites>
+  <skillRequirements>
+    <Crafting>8</Crafting>
+  </skillRequirements>
+  <recipeUsers Inherit="False">
+    <li>MWP_CraftingTable</li>
+  </recipeUsers>
+</recipeMaker>
+<smeltable>true</smeltable>
+<costList>
+    <Steel>10</Steel>
+    <MW2_Gun_TAQV_BR>1</MW2_Gun_TAQV_BR>
+    <ComponentIndustrial>3</ComponentIndustrial>
+  </costList>
+
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+		<hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>GOG_762x51_Bullet</defaultProjectile>
+        <warmupTime>0.8</warmupTime>
+        <range>37</range>
+        <burstShotCount>3</burstShotCount>
+        <ticksBetweenBurstShots>11</ticksBetweenBurstShots>
+        <soundCast>MWP_Shot_TAQV</soundCast>
+        <muzzleFlashScale>8</muzzleFlashScale>
+      </li>
+    </verbs>
+
+    <tools>
+      <li>
+        <label>stock</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>6</power>
+        <cooldownTime>1.2</cooldownTime>
+      </li>
+      <li>
+        <label>barrel</label>
+        <capacities>
+          <li>Poke</li>
+        </capacities>
+        <power>7</power>
+        <cooldownTime>1.3</cooldownTime>
+      </li>
+    </tools>
+              <equippedStatOffsets>
+  <MoveSpeed>-0.05</MoveSpeed>
+</equippedStatOffsets>
+	<modExtensions>
+			<li Class="MuzzleFlash.MuzzleFlashProps" MayRequire="IssacZhuang.MuzzleFlash">
+				<def>MF_StandardMuzzleFalshTwo</def>
+				<drawSize>(0.6,0.6)</drawSize>
+				<offsets>
+					<li>(0.5,0.052)</li>
+				</offsets>
+			</li>
+		</modExtensions>
+
+    <weaponTags>
+      <li>Gun</li>
+      <li>IndustrialGunAdvanced</li>
+	  <li>IndustrialGun</li>
+	  <li>MWPBR</li>
+	  <li>MWP</li>
+    <li>MWPUSA</li>
+    <li>MWPNATO</li>
+    </weaponTags>
+
+  </ThingDef>	
+	
+	
+		
+                                                                          <!-- 458 AR15, FTAC Recon -->	
+
+
+
+
+
+	<ThingDef ParentName="GOGWeaponGun">
+    <defName>MW2_Gun_FTACRecon_BR</defName>
+    <label>FTAC Recon (458 AR-15)</label>
+    <description>A large-bore AR-pattern rifle configured for high-impact performance at short to medium distances. Its design emphasizes force and terminal effect over speed, adapting the familiar AR layout to a heavier, more deliberate style of engagement.</description>
+    <graphicData>
+      <texPath>Things/Weapons/FTAC Recon</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+	  <drawSize>1.1</drawSize>
+    </graphicData>
+    <soundInteract>MWP_Interact_FTACRecon</soundInteract>
+	<techLevel>Industrial</techLevel>
+	  <thingCategories>
+    <li>MWP_ThingCategory_BR_STK</li>
+  </thingCategories>
+    <statBases>
+      <WorkToMake>47500</WorkToMake>
+      <Mass>5.0</Mass>
+      <AccuracyTouch>0.2</AccuracyTouch>
+      <AccuracyShort>0.5</AccuracyShort>
+      <AccuracyMedium>0.75</AccuracyMedium>
+      <AccuracyLong>0.65</AccuracyLong>
+      <RangedWeapon_Cooldown>0.8</RangedWeapon_Cooldown>
+    </statBases>
+<recipeMaker>
+    <researchPrerequisites>
+	<li>GOG_Research_M4Replacement</li>
+</researchPrerequisites>
+  <skillRequirements>
+    <Crafting>6</Crafting>
+  </skillRequirements>
+  <recipeUsers Inherit="False">
+    <li>TableMachining</li>
+  </recipeUsers>
+</recipeMaker>
+<smeltable>true</smeltable>
+<costList>
+    <Steel>50</Steel>
+    <ComponentIndustrial>9</ComponentIndustrial>
+  </costList>
+
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+		<hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>GOG_458_Bullet</defaultProjectile>
+        <warmupTime>1.2</warmupTime>
+        <range>34</range>
+        <burstShotCount>3</burstShotCount>
+        <ticksBetweenBurstShots>5</ticksBetweenBurstShots>
+        <soundCast>MWP_Shot_FTACRecon</soundCast>
+        <muzzleFlashScale>8</muzzleFlashScale>
+      </li>
+    </verbs>
+
+    <tools>
+      <li>
+        <label>stock</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>6</power>
+        <cooldownTime>1.2</cooldownTime>
+      </li>
+      <li>
+        <label>barrel</label>
+        <capacities>
+          <li>Poke</li>
+        </capacities>
+        <power>7</power>
+        <cooldownTime>1.3</cooldownTime>
+      </li>
+    </tools>
+              <equippedStatOffsets>
+  <MoveSpeed>-0.05</MoveSpeed>
+</equippedStatOffsets>
+	<modExtensions>
+			<li Class="MuzzleFlash.MuzzleFlashProps" MayRequire="IssacZhuang.MuzzleFlash">
+				<def>MF_StandardMuzzleFalshTwo</def>
+				<drawSize>(0.6,0.6)</drawSize>
+				<offsets>
+					<li>(0.5,0.064)</li>
+				</offsets>
+			</li>
+		</modExtensions>
+
+    <weaponTags>
+      <li>Gun</li>
+      <li>IndustrialGunAdvanced</li>
+	  <li>IndustrialGun</li>
+	  <li>MWPBR</li>
+	  <li>MWP</li>
+    <li>MWPCIV</li>
+    <li>MWPNEUTRAL</li>
+    <li>MWPINSURGENT</li>
+    </weaponTags>
+
+  </ThingDef>
+  
+  <!-- FTAC Recon INF -->
+  <ThingDef ParentName="GOGWeaponGun">
+    <defName>MW2_Gun_FTACRecon_INF_BR</defName>
+    <label>FTAC Recon INF (458 AR-15)</label>
+    <description>A large-bore AR-pattern rifle configured for high-impact performance at short to medium distances. Its design emphasizes force and terminal effect over speed, adapting the familiar AR layout to a heavier, more deliberate style of engagement. INF stands for Infantry. This variant represents the standardise weapon used by a soldier. It's good in build and good at medium to long range.</description>
+    <graphicData>
+      <texPath>Things/Weapons/Variants/INF/FTAC Recon INF</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+	  <drawSize>1.1</drawSize>
+    </graphicData>
+    <soundInteract>MWP_Interact_FTACRecon</soundInteract>
+	<techLevel>Industrial</techLevel>
+	  <thingCategories>
+    <li>MWP_ThingCategory_BR_INF</li>
+  </thingCategories>
+    <statBases>
+      <WorkToMake>500</WorkToMake>
+      <Mass>5.0</Mass>
+      <AccuracyTouch>0.15</AccuracyTouch>
+      <AccuracyShort>0.5</AccuracyShort>
+      <AccuracyMedium>0.9</AccuracyMedium>
+      <AccuracyLong>0.85</AccuracyLong>
+      <RangedWeapon_Cooldown>0.8</RangedWeapon_Cooldown>
+    </statBases>
+<recipeMaker>
+    <researchPrerequisites>
+	<li>GOG_Research_M4Replacement</li>
+  <li>GOG_Research_ACOGs</li>
+</researchPrerequisites>
+  <skillRequirements>
+    <Crafting>6</Crafting>
+  </skillRequirements>
+  <recipeUsers Inherit="False">
+    <li>MWP_CraftingTable</li>
+    <li>TableMachining</li>
+  </recipeUsers>
+</recipeMaker>
+<smeltable>true</smeltable>
+<costList>
+    <Steel>5</Steel>
+    <MW2_Gun_FTACRecon_BR>1</MW2_Gun_FTACRecon_BR>
+    <ComponentIndustrial>1</ComponentIndustrial>
+  </costList>
+
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+		<hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>GOG_458_Bullet</defaultProjectile>
+        <warmupTime>1.2</warmupTime>
+        <range>39</range>
+        <burstShotCount>3</burstShotCount>
+        <ticksBetweenBurstShots>11</ticksBetweenBurstShots>
+        <soundCast>MWP_Shot_FTACRecon</soundCast>
+        <muzzleFlashScale>8</muzzleFlashScale>
+      </li>
+    </verbs>
+
+    <tools>
+      <li>
+        <label>stock</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>6</power>
+        <cooldownTime>1.2</cooldownTime>
+      </li>
+      <li>
+        <label>barrel</label>
+        <capacities>
+          <li>Poke</li>
+        </capacities>
+        <power>7</power>
+        <cooldownTime>1.3</cooldownTime>
+      </li>
+    </tools>
+              <equippedStatOffsets>
+  <MoveSpeed>-0.05</MoveSpeed>
+</equippedStatOffsets>
+	<modExtensions>
+			<li Class="MuzzleFlash.MuzzleFlashProps" MayRequire="IssacZhuang.MuzzleFlash">
+				<def>MF_StandardMuzzleFalshTwo</def>
+				<drawSize>(0.6,0.6)</drawSize>
+				<offsets>
+					<li>(0.5,0.064)</li>
+				</offsets>
+			</li>
+		</modExtensions>
+
+    <weaponTags>
+      <li>Gun</li>
+      <li>IndustrialGunAdvanced</li>
+	  <li>IndustrialGun</li>
+	  <li>MWPBR</li>
+	  <li>MWP</li>
+    <li>MWPCIV</li>
+    <li>MWPNEUTRAL</li>
+    <li>MWPINSURGENT</li>
+    <li>MWPUSA</li>
+    </weaponTags>
+
+  </ThingDef>
+  <!-- FTAC Recon  CQC -->
+   <ThingDef ParentName="GOGWeaponGun">
+    <defName>MW2_Gun_FTACRecon_CQC_BR</defName>
+    <label>FTAC Recon CQC (458 AR-15)</label>
+    <description>A large-bore AR-pattern rifle configured for high-impact performance at short to medium distances. Its design emphasizes force and terminal effect over speed, adapting the familiar AR layout to a heavier, more deliberate style of engagement.  CQC stands for Close Quaters Combat. This variant is designed for upclose encounters like room clearing and urban warfare. Sacrifices long range for better short range accuracy.</description>
+    <graphicData>
+      <texPath>Things/Weapons/Variants/CQC/FTAC Recon CQC</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+	  <drawSize>1.1</drawSize>
+    </graphicData>
+    <soundInteract>MWP_Interact_FTACRecon</soundInteract>
+	<techLevel>Industrial</techLevel>
+	  <thingCategories>
+    <li>MWP_ThingCategory_BR_CQC</li>
+  </thingCategories>
+    <statBases>
+      <WorkToMake>500</WorkToMake>
+      <Mass>5.0</Mass>
+      <AccuracyTouch>0.4</AccuracyTouch>
+      <AccuracyShort>0.6</AccuracyShort>
+      <AccuracyMedium>0.75</AccuracyMedium>
+      <AccuracyLong>0.55</AccuracyLong>
+      <RangedWeapon_Cooldown>0.8</RangedWeapon_Cooldown>
+    </statBases>
+<recipeMaker>
+    <researchPrerequisites>
+	<li>GOG_Research_M4Replacement</li>
+  <li>GOG_Research_Holographics</li>
+</researchPrerequisites>
+  <skillRequirements>
+    <Crafting>6</Crafting>
+  </skillRequirements>
+  <recipeUsers Inherit="False">
+    <li>MWP_CraftingTable</li>
+  </recipeUsers>
+</recipeMaker>
+<smeltable>true</smeltable>
+<costList>
+    <Steel>3</Steel>
+    <MW2_Gun_FTACRecon_BR>1</MW2_Gun_FTACRecon_BR>
+    <ComponentIndustrial>1</ComponentIndustrial>
+  </costList>
+
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+		<hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>GOG_458_Bullet</defaultProjectile>
+        <warmupTime>1.2</warmupTime>
+        <range>36</range>
+        <burstShotCount>3</burstShotCount>
+        <ticksBetweenBurstShots>11</ticksBetweenBurstShots>
+        <soundCast>MWP_Shot_FTACRecon</soundCast>
+        <muzzleFlashScale>8</muzzleFlashScale>
+      </li>
+    </verbs>
+
+    <tools>
+      <li>
+        <label>stock</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>6</power>
+        <cooldownTime>1.2</cooldownTime>
+      </li>
+      <li>
+        <label>barrel</label>
+        <capacities>
+          <li>Poke</li>
+        </capacities>
+        <power>7</power>
+        <cooldownTime>1.3</cooldownTime>
+      </li>
+    </tools>
+              <equippedStatOffsets>
+  <MoveSpeed>-0.05</MoveSpeed>
+</equippedStatOffsets>
+	<modExtensions>
+			<li Class="MuzzleFlash.MuzzleFlashProps" MayRequire="IssacZhuang.MuzzleFlash">
+				<def>MF_StandardMuzzleFalshTwo</def>
+				<drawSize>(0.6,0.6)</drawSize>
+				<offsets>
+					<li>(0.5,0.064)</li>
+				</offsets>
+			</li>
+		</modExtensions>
+
+    <weaponTags>
+      <li>Gun</li>
+      <li>IndustrialGunAdvanced</li>
+	  <li>IndustrialGun</li>
+	  <li>MWPBR</li>
+	  <li>MWP</li>
+    <li>MWPCIV</li>
+    <li>MWPNEUTRAL</li>
+    <li>MWPINSURGENT</li>
+    <li>MWPUSA</li>
+    </weaponTags>
+
+    </ThingDef>
+  <!-- FTAC Recon  SF -->
+   <ThingDef ParentName="GOGWeaponGun">
+    <defName>MW2_Gun_FTACRecon_SF_BR</defName>
+    <label>FTAC Recon SF (458 AR-15)</label>
+    <description>A large-bore AR-pattern rifle configured for high-impact performance at short to medium distances. Its design emphasizes force and terminal effect over speed, adapting the familiar AR layout to a heavier, more deliberate style of engagement.</description>
+    <graphicData>
+      <texPath>Things/Weapons/Variants/SF/FTAC Recon SF</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+	  <drawSize>1.1</drawSize>
+    </graphicData>
+    <soundInteract>MWP_Interact_FTACRecon</soundInteract>
+	<techLevel>Industrial</techLevel>
+	  <thingCategories>
+    <li>MWP_ThingCategory_BR_SF</li>
+  </thingCategories>
+    <statBases>
+      <WorkToMake>1000</WorkToMake>
+      <Mass>5.1</Mass>
+      <AccuracyTouch>0.4</AccuracyTouch>
+      <AccuracyShort>0.6</AccuracyShort>
+      <AccuracyMedium>0.75</AccuracyMedium>
+      <AccuracyLong>0.45</AccuracyLong>
+      <RangedWeapon_Cooldown>0.8</RangedWeapon_Cooldown>
+    </statBases>
+<recipeMaker>
+    <researchPrerequisites>
+	<li>GOG_Research_M4Replacement</li>
+  <li>GOG_Research_QuickSup</li>
+</researchPrerequisites>
+  <skillRequirements>
+    <Crafting>7</Crafting>
+  </skillRequirements>
+  <recipeUsers Inherit="False">
+    <li>MWP_CraftingTable</li>
+  </recipeUsers>
+</recipeMaker>
+<smeltable>true</smeltable>
+<costList>
+    <Steel>10</Steel>
+    <MW2_Gun_FTACRecon_BR>1</MW2_Gun_FTACRecon_BR>
+    <ComponentIndustrial>2</ComponentIndustrial>
+  </costList>
+
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+		<hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>GOG_458_Bullet</defaultProjectile>
+        <warmupTime>1.2</warmupTime>
+        <range>36</range>
+        <burstShotCount>3</burstShotCount>
+        <ticksBetweenBurstShots>11</ticksBetweenBurstShots>
+        <soundCast>MWP_Shot_FTACRecon</soundCast>
+        <muzzleFlashScale>8</muzzleFlashScale>
+      </li>
+    </verbs>
+
+    <tools>
+      <li>
+        <label>stock</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>6</power>
+        <cooldownTime>1.2</cooldownTime>
+      </li>
+      <li>
+        <label>barrel</label>
+        <capacities>
+          <li>Poke</li>
+        </capacities>
+        <power>7</power>
+        <cooldownTime>1.3</cooldownTime>
+      </li>
+    </tools>
+              <equippedStatOffsets>
+  <MoveSpeed>-0.05</MoveSpeed>
+</equippedStatOffsets>
+
+    <weaponTags>
+      <li>Gun</li>
+      <li>IndustrialGunAdvanced</li>
+	  <li>IndustrialGun</li>
+	  <li>MWPBR</li>
+	  <li>MWP</li>
+    <li>MWPCIVStealth</li>
+    <li>MWPNEUTRALStealth</li>
+    <li>MWPINSURGENTStealth</li>
+    <li>MWPUSAStealth</li>
+    </weaponTags>
+    </ThingDef>
+
+
+
+   
+  <!-- FTAC Recon  THM -->
+	 <ThingDef ParentName="GOGWeaponGun">
+    <defName>MW2_Gun_FTACRecon_THM_BR</defName>
+    <label>FTAC Recon THM (458 AR-15)</label>
+    <description>A large-bore AR-pattern rifle configured for high-impact performance at short to medium distances. Its design emphasizes force and terminal effect over speed, adapting the familiar AR layout to a heavier, more deliberate style of engagement.</description>
+    <graphicData>
+      <texPath>Things/Weapons/Variants/THM/FTAC Recon THM</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+	  <drawSize>1.1</drawSize>
+    </graphicData>
+    <soundInteract>MWP_Interact_FTACRecon</soundInteract>
+	<techLevel>Industrial</techLevel>
+	  <thingCategories>
+    <li>MWP_ThingCategory_BR_THM</li>
+  </thingCategories>
+    <statBases>
+      <WorkToMake>1000</WorkToMake>
+      <Mass>5.1</Mass>
+      <AccuracyTouch>0.1</AccuracyTouch>
+      <AccuracyShort>0.4</AccuracyShort>
+      <AccuracyMedium>0.9</AccuracyMedium>
+      <AccuracyLong>0.75</AccuracyLong>
+      <RangedWeapon_Cooldown>0.8</RangedWeapon_Cooldown>
+    </statBases>
+<recipeMaker>
+    <researchPrerequisites>
+	<li>GOG_Research_M4Replacement</li>
+  <li>GOG_Research_THMScopes</li>
+</researchPrerequisites>
+  <skillRequirements>
+    <Crafting>8</Crafting>
+  </skillRequirements>
+  <recipeUsers Inherit="False">
+    <li>MWP_CraftingTable</li>
+  </recipeUsers>
+</recipeMaker>
+<smeltable>true</smeltable>
+<costList>
+    <Steel>10</Steel>
+    <MW2_Gun_FTACRecon_BR>1</MW2_Gun_FTACRecon_BR>
+    <ComponentIndustrial>3</ComponentIndustrial>
+  </costList>
+
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+		<hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>GOG_458_Bullet</defaultProjectile>
+        <warmupTime>1.2</warmupTime>
+        <range>37</range>
+        <burstShotCount>3</burstShotCount>
+        <ticksBetweenBurstShots>11</ticksBetweenBurstShots>
+        <soundCast>MWP_Shot_FTACRecon</soundCast>
+        <muzzleFlashScale>8</muzzleFlashScale>
+      </li>
+    </verbs>
+
+    <tools>
+      <li>
+        <label>stock</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>6</power>
+        <cooldownTime>1.2</cooldownTime>
+      </li>
+      <li>
+        <label>barrel</label>
+        <capacities>
+          <li>Poke</li>
+        </capacities>
+        <power>7</power>
+        <cooldownTime>1.3</cooldownTime>
+      </li>
+    </tools>
+              <equippedStatOffsets>
+  <MoveSpeed>-0.05</MoveSpeed>
+</equippedStatOffsets>
+	<modExtensions>
+			<li Class="MuzzleFlash.MuzzleFlashProps" MayRequire="IssacZhuang.MuzzleFlash">
+				<def>MF_StandardMuzzleFalshTwo</def>
+				<drawSize>(0.6,0.6)</drawSize>
+				<offsets>
+					<li>(0.5,0.064)</li>
+				</offsets>
+			</li>
+		</modExtensions>
+
+    <weaponTags>
+      <li>Gun</li>
+      <li>IndustrialGunAdvanced</li>
+	  <li>IndustrialGun</li>
+	  <li>MWPBR</li>
+	  <li>MWP</li>
+    <li>MWPCIV</li>
+    <li>MWPNEUTRAL</li>
+    <li>MWPINSURGENT</li>
+    <li>MWPUSA</li>
+    </weaponTags>
+
+</ThingDef>
+   
+<!-- FTAC Recon SNP -->
+<ThingDef ParentName="GOGWeaponGun">
+    <defName>MW2_Gun_FTACRecon_SNP_BR</defName>
+    <label>FTAC Recon SNP (458 AR-15)</label>
+    <description>A large-bore AR-pattern rifle configured for high-impact performance at short to medium distances. Its design emphasizes force and terminal effect over speed, adapting the familiar AR layout to a heavier, more deliberate style of engagement.</description>
+    <graphicData>
+      <texPath>Things/Weapons/FTAC Recon</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+	  <drawSize>1.1</drawSize>
+    </graphicData>
+    <soundInteract>MWP_Interact_FTACRecon</soundInteract>
+	<techLevel>Industrial</techLevel>
+	  <thingCategories>
+    <li>MWP_ThingCategory_BR_SNP</li>
+  </thingCategories>
+    <statBases>
+      <WorkToMake>1000</WorkToMake>
+      <Mass>5.1</Mass>
+      <AccuracyTouch>0.1</AccuracyTouch>
+      <AccuracyShort>0.2</AccuracyShort>
+      <AccuracyMedium>0.9</AccuracyMedium>
+      <AccuracyLong>0.9</AccuracyLong>
+      <RangedWeapon_Cooldown>0.8</RangedWeapon_Cooldown>
+    </statBases>
+<recipeMaker>
+    <researchPrerequisites>
+	<li>GOG_Research_M4Replacement</li>
+  <li>GOG_Research_VariScopes</li>
+</researchPrerequisites>
+  <skillRequirements>
+    <Crafting>6</Crafting>
+  </skillRequirements>
+  <recipeUsers Inherit="False">
+    <li>MWP_CraftingTable</li>
+  </recipeUsers>
+</recipeMaker>
+<smeltable>true</smeltable>
+<costList>
+    <Steel>10</Steel>
+    <MW2_Gun_FTACRecon_BR>1</MW2_Gun_FTACRecon_BR>
+    <ComponentIndustrial>1</ComponentIndustrial>
+  </costList>
+
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+		<hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>GOG_458_Bullet</defaultProjectile>
+        <warmupTime>1.2</warmupTime>
+        <range>42</range>
+        <burstShotCount>1</burstShotCount>
+        <ticksBetweenBurstShots>5</ticksBetweenBurstShots>
+        <soundCast>MWP_Shot_FTACRecon</soundCast>
+        <muzzleFlashScale>8</muzzleFlashScale>
+      </li>
+    </verbs>
+
+    <tools>
+      <li>
+        <label>stock</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>6</power>
+        <cooldownTime>1.2</cooldownTime>
+      </li>
+      <li>
+        <label>barrel</label>
+        <capacities>
+          <li>Poke</li>
+        </capacities>
+        <power>7</power>
+        <cooldownTime>1.3</cooldownTime>
+      </li>
+    </tools>
+              <equippedStatOffsets>
+  <MoveSpeed>-0.20</MoveSpeed>
+</equippedStatOffsets>
+	<modExtensions>
+			<li Class="MuzzleFlash.MuzzleFlashProps" MayRequire="IssacZhuang.MuzzleFlash">
+				<def>MF_StandardMuzzleFalshTwo</def>
+				<drawSize>(0.6,0.6)</drawSize>
+				<offsets>
+					<li>(0.5,0.064)</li>
+				</offsets>
+			</li>
+		</modExtensions>
+
+    <weaponTags>
+      <li>Gun</li>
+      <li>IndustrialGunAdvanced</li>
+	  <li>IndustrialGun</li>
+	  <li>MWPBR</li>
+	  <li>MWP</li>
+    <li>MWPCIV</li>
+    <li>MWPNEUTRAL</li>
+    <li>MWPINSURGENT</li>
+    </weaponTags>
+
+  </ThingDef>
+
+                                                                          <!-- RM227, Cronen Squall -->	
+	
+  <ThingDef ParentName="GOGWeaponGun">
+    <defName>MW2_Gun_CronenSquall_BR</defName>
+    <label>Cronen Squall (RM227)</label>
+    <description>A next-generation service rifle concept built around a compact layout and unconventional internal geometry. Its design emphasizes reduced overall length, modern materials, and integration with contemporary infantry systems, reflecting a shift toward forward-looking small-arms development rather than incremental refinement.</description>
+    <graphicData>
+      <texPath>Things/Weapons/Cronen Squall</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+	  <drawSize>1.2</drawSize>
+    </graphicData>
+    <soundInteract>MWP_Interact_CronenSquall</soundInteract>
+	<techLevel>Industrial</techLevel>
+	  <thingCategories>
+    <li>MWP_ThingCategory_BR_STK</li>
+  </thingCategories>
+    <statBases>
+      <WorkToMake>50000</WorkToMake>
+      <Mass>4.8</Mass>
+      <AccuracyTouch>0.35</AccuracyTouch>
+      <AccuracyShort>0.6</AccuracyShort>
+      <AccuracyMedium>0.75</AccuracyMedium>
+      <AccuracyLong>0.65</AccuracyLong>
+      <RangedWeapon_Cooldown>0.8</RangedWeapon_Cooldown>
+    </statBases>
+<recipeMaker>
+    <researchPrerequisites>
+	<li>GOG_Research_Bullpup</li>
+  <li>GOG_Research_Futurism</li>
+</researchPrerequisites>
+  <skillRequirements>
+    <Crafting>8</Crafting>
+  </skillRequirements>
+  <recipeUsers Inherit="False">
+    <li>TableMachining</li>
+  </recipeUsers>
+</recipeMaker>
+<smeltable>true</smeltable>
+<costList>
+    <Steel>45</Steel>
+    <ComponentIndustrial>7</ComponentIndustrial>
+    <Chemfuel>20</Chemfuel>
+  </costList>
+
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+		<hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>GOG_68_Bullet</defaultProjectile>
+        <warmupTime>1.2</warmupTime>
+        <range>33</range>
+        <burstShotCount>4</burstShotCount>
+        <ticksBetweenBurstShots>9</ticksBetweenBurstShots>
+        <soundCast>MWP_Shot_CronenSquall</soundCast>
+        <muzzleFlashScale>8</muzzleFlashScale>
+      </li>
+    </verbs>
+
+    <tools>
+      <li>
+        <label>stock</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>6</power>
+        <cooldownTime>1.2</cooldownTime>
+      </li>
+      <li>
+        <label>barrel</label>
+        <capacities>
+          <li>Poke</li>
+        </capacities>
+        <power>7</power>
+        <cooldownTime>1.3</cooldownTime>
+      </li>
+    </tools>
+              <equippedStatOffsets>
+  <MoveSpeed>-0.05</MoveSpeed>
+</equippedStatOffsets>
+	<modExtensions>
+			<li Class="MuzzleFlash.MuzzleFlashProps" MayRequire="IssacZhuang.MuzzleFlash">
+				<def>MF_StandardMuzzleFalshTwo</def>
+				<drawSize>(0.6,0.6)</drawSize>
+				<offsets>
+					<li>(0.5,0.064)</li>
+				</offsets>
+			</li>
+		</modExtensions>
+
+    <weaponTags>
+      <li>Gun</li>
+      <li>IndustrialGunAdvanced</li>
+	  <li>IndustrialGun</li>
+	  <li>MWPBR</li>
+	  <li>MWP</li>
+    <li>MWPUSA</li>
+    </weaponTags>
+
+  </ThingDef>
+  <!-- Cronen Squall INF -->
+   <ThingDef ParentName="GOGWeaponGun">
+    <defName>MW2_Gun_CronenSquall_INF_BR</defName>
+    <label>Cronen Squall INF (RM227)</label>
+    <description>A next-generation service rifle concept built around a compact layout and unconventional internal geometry. Its design emphasizes reduced overall length, modern materials, and integration with contemporary infantry systems, reflecting a shift toward forward-looking small-arms development rather than incremental refinement. INF stands for Infantry. This variant represents the standardise weapon used by a soldier. It's good in build and good at medium to long range.</description>
+    <graphicData>
+      <texPath>Things/Weapons/Variants/INF/Cronen Squall INF</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+	  <drawSize>1.2</drawSize>
+    </graphicData>
+    <soundInteract>MWP_Interact_CronenSquall</soundInteract>
+	<techLevel>Industrial</techLevel>
+	  <thingCategories>
+    <li>MWP_ThingCategory_BR_INF</li>
+  </thingCategories>
+    <statBases>
+      <WorkToMake>500</WorkToMake>
+      <Mass>4.8</Mass>
+      <AccuracyTouch>0.3</AccuracyTouch>
+      <AccuracyShort>0.6</AccuracyShort>
+      <AccuracyMedium>0.85</AccuracyMedium>
+      <AccuracyLong>0.85</AccuracyLong>
+      <RangedWeapon_Cooldown>0.8</RangedWeapon_Cooldown>
+    </statBases>
+<recipeMaker>
+    <researchPrerequisites>
+	<li>GOG_Research_Bullpup</li>
+  <li>GOG_Research_Futurism</li>
+  <li>GOG_Research_ACOGs</li>
+</researchPrerequisites>
+  <skillRequirements>
+    <Crafting>8</Crafting>
+  </skillRequirements>
+  <recipeUsers Inherit="False">
+    <li>MWP_CraftingTable</li>
+    <li>TableMachining</li>
+  </recipeUsers>
+</recipeMaker>
+<smeltable>true</smeltable>
+<costList>
+    <Steel>5</Steel>
+    <MW2_Gun_CronenSquall_BR>1</MW2_Gun_CronenSquall_BR>
+    <ComponentIndustrial>1</ComponentIndustrial>
+  </costList>
+
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+		<hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>GOG_68_Bullet</defaultProjectile>
+        <warmupTime>1.2</warmupTime>
+        <range>38</range>
+        <burstShotCount>3</burstShotCount>
+        <ticksBetweenBurstShots>9</ticksBetweenBurstShots>
+        <soundCast>MWP_Shot_CronenSquall</soundCast>
+        <muzzleFlashScale>8</muzzleFlashScale>
+      </li>
+    </verbs>
+
+    <tools>
+      <li>
+        <label>stock</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>6</power>
+        <cooldownTime>1.2</cooldownTime>
+      </li>
+      <li>
+        <label>barrel</label>
+        <capacities>
+          <li>Poke</li>
+        </capacities>
+        <power>7</power>
+        <cooldownTime>1.3</cooldownTime>
+      </li>
+    </tools>
+              <equippedStatOffsets>
+  <MoveSpeed>-0.05</MoveSpeed>
+</equippedStatOffsets>
+
+	<modExtensions>
+			<li Class="MuzzleFlash.MuzzleFlashProps" MayRequire="IssacZhuang.MuzzleFlash">
+				<def>MF_StandardMuzzleFalshTwo</def>
+				<drawSize>(0.6,0.6)</drawSize>
+				<offsets>
+					<li>(0.5,0.064)</li>
+				</offsets>
+			</li>
+      
+		</modExtensions>
+    <weaponTags>
+      <li>Gun</li>
+      <li>IndustrialGunAdvanced</li>
+	  <li>IndustrialGun</li>
+	  <li>MWPBR</li>
+	  <li>MWP</li>
+    <li>MWPUSA</li>
+    </weaponTags>
+
+  </ThingDef>
+  <!-- Cronen Squall  CQC -->
+  <ThingDef ParentName="GOGWeaponGun">
+    <defName>MW2_Gun_CronenSquall_CQC_BR</defName>
+    <label>Cronen Squall CQC (RM227)</label>
+    <description>A next-generation service rifle concept built around a compact layout and unconventional internal geometry. Its design emphasizes reduced overall length, modern materials, and integration with contemporary infantry systems, reflecting a shift toward forward-looking small-arms development rather than incremental refinement.  CQC stands for Close Quaters Combat. This variant is designed for upclose encounters like room clearing and urban warfare. Sacrifices long range for better short range accuracy.</description>
+    <graphicData>
+      <texPath>Things/Weapons/Variants/CQC/Cronen Squall CQC</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+	  <drawSize>1.2</drawSize>
+    </graphicData>
+    <soundInteract>MWP_Interact_CronenSquall</soundInteract>
+	<techLevel>Industrial</techLevel>
+	  <thingCategories>
+    <li>MWP_ThingCategory_BR_CQC</li>
+  </thingCategories>
+    <statBases>
+      <WorkToMake>500</WorkToMake>
+      <Mass>4.8</Mass>
+      <AccuracyTouch>0.55</AccuracyTouch>
+      <AccuracyShort>0.7</AccuracyShort>
+      <AccuracyMedium>0.75</AccuracyMedium>
+      <AccuracyLong>0.55</AccuracyLong>
+      <RangedWeapon_Cooldown>0.8</RangedWeapon_Cooldown>
+    </statBases>
+<recipeMaker>
+    <researchPrerequisites>
+	<li>GOG_Research_Bullpup</li>
+  <li>GOG_Research_Futurism</li>
+  <li>GOG_Research_Holographics</li>
+</researchPrerequisites>
+  <skillRequirements>
+    <Crafting>8</Crafting>
+  </skillRequirements>
+  <recipeUsers Inherit="False">
+    <li>MWP_CraftingTable</li>
+  </recipeUsers>
+</recipeMaker>
+<smeltable>true</smeltable>
+<costList>
+    <Steel>3</Steel>
+    <MW2_Gun_CronenSquall_BR>1</MW2_Gun_CronenSquall_BR>
+    <ComponentIndustrial>1</ComponentIndustrial>
+  </costList>
+
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+		<hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>GOG_68_Bullet</defaultProjectile>
+        <warmupTime>1.2</warmupTime>
+        <range>35</range>
+        <burstShotCount>3</burstShotCount>
+        <ticksBetweenBurstShots>9</ticksBetweenBurstShots>
+        <soundCast>MWP_Shot_CronenSquall</soundCast>
+        <muzzleFlashScale>8</muzzleFlashScale>
+      </li>
+    </verbs>
+
+    <tools>
+      <li>
+        <label>stock</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>6</power>
+        <cooldownTime>1.2</cooldownTime>
+      </li>
+      <li>
+        <label>barrel</label>
+        <capacities>
+          <li>Poke</li>
+        </capacities>
+        <power>7</power>
+        <cooldownTime>1.3</cooldownTime>
+      </li>
+    </tools>
+              <equippedStatOffsets>
+  <MoveSpeed>-0.05</MoveSpeed>
+</equippedStatOffsets>
+	<modExtensions>
+			<li Class="MuzzleFlash.MuzzleFlashProps" MayRequire="IssacZhuang.MuzzleFlash">
+				<def>MF_StandardMuzzleFalshTwo</def>
+				<drawSize>(0.6,0.6)</drawSize>
+				<offsets>
+					<li>(0.5,0.064)</li>
+				</offsets>
+			</li>
+		</modExtensions>
+
+    <weaponTags>
+      <li>Gun</li>
+      <li>IndustrialGunAdvanced</li>
+	  <li>IndustrialGun</li>
+	  <li>MWPBR</li>
+	  <li>MWP</li>
+    <li>MWPUSA</li>
+    </weaponTags>
+
+  </ThingDef>
+  <!-- Cronen Squall  SF -->
+  <ThingDef ParentName="GOGWeaponGun">
+    <defName>MW2_Gun_CronenSquall_SF_BR</defName>
+    <label>Cronen Squall SF (RM227)</label>
+    <description>A next-generation service rifle concept built around a compact layout and unconventional internal geometry. Its design emphasizes reduced overall length, modern materials, and integration with contemporary infantry systems, reflecting a shift toward forward-looking small-arms development rather than incremental refinement. SF stands for Special Forces. This variant is equipped with a suppressor and more quality teched gear. Perfect for anyone who needs to be stealthy and efficient.</description>
+    <graphicData>
+      <texPath>Things/Weapons/Variants/SF/Cronen Squall SF</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+	  <drawSize>1.2</drawSize>
+    </graphicData>
+    <soundInteract>MWP_Interact_CronenSquall</soundInteract>
+	<techLevel>Industrial</techLevel>
+	  <thingCategories>
+    <li>MWP_ThingCategory_BR_SF</li>
+  </thingCategories>
+    <statBases>
+      <WorkToMake>1000</WorkToMake>
+      <Mass>4.9</Mass>
+      <AccuracyTouch>0.55</AccuracyTouch>
+      <AccuracyShort>0.7</AccuracyShort>
+      <AccuracyMedium>0.7</AccuracyMedium>
+      <AccuracyLong>0.45</AccuracyLong>
+      <RangedWeapon_Cooldown>0.8</RangedWeapon_Cooldown>
+    </statBases>
+<recipeMaker>
+    <researchPrerequisites>
+	<li>GOG_Research_Bullpup</li>
+  <li>GOG_Research_Futurism</li>
+  <li>GOG_Research_QuickSup</li>
+</researchPrerequisites>
+  <skillRequirements>
+    <Crafting>8</Crafting>
+  </skillRequirements>
+  <recipeUsers Inherit="False">
+    <li>MWP_CraftingTable</li>
+  </recipeUsers>
+</recipeMaker>
+<smeltable>true</smeltable>
+<costList>
+    <Steel>10</Steel>
+    <MW2_Gun_CronenSquall_BR>1</MW2_Gun_CronenSquall_BR>
+    <ComponentIndustrial>2</ComponentIndustrial>
+  </costList>
+
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+		<hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>GOG_68_Bullet</defaultProjectile>
+        <warmupTime>1.2</warmupTime>
+        <range>35</range>
+        <burstShotCount>3</burstShotCount>
+        <ticksBetweenBurstShots>9</ticksBetweenBurstShots>
+        <soundCast>MWP_Shot_CronenSquall</soundCast>
+        <muzzleFlashScale>8</muzzleFlashScale>
+      </li>
+    </verbs>
+
+    <tools>
+      <li>
+        <label>stock</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>6</power>
+        <cooldownTime>1.2</cooldownTime>
+      </li>
+      <li>
+        <label>barrel</label>
+        <capacities>
+          <li>Poke</li>
+        </capacities>
+        <power>7</power>
+        <cooldownTime>1.3</cooldownTime>
+      </li>
+    </tools>
+              <equippedStatOffsets>
+  <MoveSpeed>-0.05</MoveSpeed>
+</equippedStatOffsets>
+
+    <weaponTags>
+      <li>Gun</li>
+      <li>IndustrialGunAdvanced</li>
+	  <li>IndustrialGun</li>
+	  <li>MWPBR</li>
+	  <li>MWP</li>
+    <li>MWPUSAStealth</li>
+    </weaponTags>
+
+  </ThingDef>
+  
+  <!-- Cronen Squall  THM -->
+  <ThingDef ParentName="GOGWeaponGun">
+    <defName>MW2_Gun_CronenSquall_THM_BR</defName>
+    <label>Cronen Squall THM (RM227)</label>
+    <description>A next-generation service rifle concept built around a compact layout and unconventional internal geometry. Its design emphasizes reduced overall length, modern materials, and integration with contemporary infantry systems, reflecting a shift toward forward-looking small-arms development rather than incremental refinement.</description>
+    <graphicData>
+      <texPath>Things/Weapons/Variants/THM/Cronen Squall THM</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+	  <drawSize>1.2</drawSize>
+    </graphicData>
+    <soundInteract>MWP_Interact_CronenSquall</soundInteract>
+	<techLevel>Industrial</techLevel>
+	  <thingCategories>
+    <li>MWP_ThingCategory_BR_THM</li>
+  </thingCategories>
+    <statBases>
+      <WorkToMake>1000</WorkToMake>
+      <Mass>4.9</Mass>
+      <AccuracyTouch>0.1</AccuracyTouch>
+      <AccuracyShort>0.5</AccuracyShort>
+      <AccuracyMedium>0.9</AccuracyMedium>
+      <AccuracyLong>0.85</AccuracyLong>
+      <RangedWeapon_Cooldown>0.8</RangedWeapon_Cooldown>
+    </statBases>
+<recipeMaker>
+    <researchPrerequisites>
+	<li>GOG_Research_Bullpup</li>
+  <li>GOG_Research_Futurism</li>
+  <li>GOG_Research_THMScopes</li>
+</researchPrerequisites>
+  <skillRequirements>
+    <Crafting>8</Crafting>
+  </skillRequirements>
+  <recipeUsers Inherit="False">
+    <li>MWP_CraftingTable</li>
+  </recipeUsers>
+</recipeMaker>
+<smeltable>true</smeltable>
+<costList>
+    <Steel>10</Steel>
+    <MW2_Gun_CronenSquall_BR>1</MW2_Gun_CronenSquall_BR>
+    <ComponentIndustrial>3</ComponentIndustrial>
+  </costList>
+
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+		<hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>GOG_68_Bullet</defaultProjectile>
+        <warmupTime>1.2</warmupTime>
+        <range>36</range>
+        <burstShotCount>3</burstShotCount>
+        <ticksBetweenBurstShots>9</ticksBetweenBurstShots>
+        <soundCast>MWP_Shot_CronenSquall</soundCast>
+        <muzzleFlashScale>8</muzzleFlashScale>
+      </li>
+    </verbs>
+
+    <tools>
+      <li>
+        <label>stock</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>6</power>
+        <cooldownTime>1.2</cooldownTime>
+      </li>
+      <li>
+        <label>barrel</label>
+        <capacities>
+          <li>Poke</li>
+        </capacities>
+        <power>7</power>
+        <cooldownTime>1.3</cooldownTime>
+      </li>
+    </tools>
+              <equippedStatOffsets>
+  <MoveSpeed>-0.05</MoveSpeed>
+</equippedStatOffsets>
+	<modExtensions>
+			<li Class="MuzzleFlash.MuzzleFlashProps" MayRequire="IssacZhuang.MuzzleFlash">
+				<def>MF_StandardMuzzleFalshTwo</def>
+				<drawSize>(0.6,0.6)</drawSize>
+				<offsets>
+					<li>(0.5,0.064)</li>
+				</offsets>
+			</li>
+		</modExtensions>
+
+    <weaponTags>
+      <li>Gun</li>
+      <li>IndustrialGunAdvanced</li>
+	  <li>IndustrialGun</li>
+	  <li>MWPBR</li>
+	  <li>MWP</li>
+    <li>MWPUSA</li>
+    </weaponTags>
+
+  </ThingDef>
+  
+
+<!-- Cronen Squall SNP -->
+<ThingDef ParentName="GOGWeaponGun">
+    <defName>MW2_Gun_CronenSquall_SNP_BR</defName>
+    <label>Cronen Squall SNP (RM227)</label>
+    <description>A next-generation service rifle concept built around a compact layout and unconventional internal geometry. Its design emphasizes reduced overall length, modern materials, and integration with contemporary infantry systems, reflecting a shift toward forward-looking small-arms development rather than incremental refinement.</description>
+    <graphicData>
+      <texPath>Things/Weapons/Variants/SNP/Cronen Squall SNP</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+	  <drawSize>1.2</drawSize>
+    </graphicData>
+    <soundInteract>MWP_Interact_CronenSquall</soundInteract>
+	<techLevel>Industrial</techLevel>
+	  <thingCategories>
+    <li>MWP_ThingCategory_BR_SNP</li>
+  </thingCategories>
+    <statBases>
+      <WorkToMake>1000</WorkToMake>
+      <Mass>4.9</Mass>
+      <AccuracyTouch>0.1</AccuracyTouch>
+      <AccuracyShort>0.3</AccuracyShort>
+      <AccuracyMedium>0.85</AccuracyMedium>
+      <AccuracyLong>0.9</AccuracyLong>
+      <RangedWeapon_Cooldown>0.8</RangedWeapon_Cooldown>
+    </statBases>
+<recipeMaker>
+    <researchPrerequisites>
+	<li>GOG_Research_Bullpup</li>
+  <li>GOG_Research_Futurism</li>
+  <li>GOG_Research_VariScopes</li>
+</researchPrerequisites>
+  <skillRequirements>
+    <Crafting>8</Crafting>
+  </skillRequirements>
+  <recipeUsers Inherit="False">
+    <li>MWP_CraftingTable</li>
+  </recipeUsers>
+</recipeMaker>
+<smeltable>true</smeltable>
+<costList>
+    <Steel>10</Steel>
+    <MW2_Gun_CronenSquall_BR>1</MW2_Gun_CronenSquall_BR>
+    <ComponentIndustrial>1</ComponentIndustrial>
+  </costList>
+
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+		<hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>GOG_68_Bullet</defaultProjectile>
+        <warmupTime>1.4</warmupTime>
+        <range>41</range>
+        <burstShotCount>2</burstShotCount>
+        <ticksBetweenBurstShots>9</ticksBetweenBurstShots>
+        <soundCast>MWP_Shot_CronenSquall</soundCast>
+        <muzzleFlashScale>8</muzzleFlashScale>
+      </li>
+    </verbs>
+
+    <tools>
+      <li>
+        <label>stock</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>6</power>
+        <cooldownTime>1.2</cooldownTime>
+      </li>
+      <li>
+        <label>barrel</label>
+        <capacities>
+          <li>Poke</li>
+        </capacities>
+        <power>7</power>
+        <cooldownTime>1.3</cooldownTime>
+      </li>
+    </tools>
+              <equippedStatOffsets>
+  <MoveSpeed>-0.05</MoveSpeed>
+</equippedStatOffsets>
+	<modExtensions>
+			<li Class="MuzzleFlash.MuzzleFlashProps" MayRequire="IssacZhuang.MuzzleFlash">
+				<def>MF_StandardMuzzleFalshTwo</def>
+				<drawSize>(0.6,0.6)</drawSize>
+				<offsets>
+					<li>(0.5,0.064)</li>
+				</offsets>
+			</li>
+		</modExtensions>
+
+    <weaponTags>
+      <li>Gun</li>
+      <li>IndustrialGunAdvanced</li>
+	  <li>IndustrialGun</li>
+	  <li>MWPBR</li>
+	  <li>MWP</li>
+    <li>MWPUSA</li>
+    </weaponTags>
+
+  </ThingDef>
+                                                                                                  <!-- MW 2019 -->
+                                                            <!-- Oden, ASh-12 -->
+  <ThingDef ParentName="GOGWeaponGun">
+    <defName>MW19_Gun_Oden_BR</defName>
+    <label>Oden (ASh-12)</label>
+    <description>A heavy bullpup rifle chambered for massive subsonic rounds, built to deliver devastating stopping power at close range. Its compact layout keeps it manageable despite its size, though the powerful ammunition produces heavy recoil and limited effective range.</description>
+    <graphicData>
+      <texPath>Things/Weapons/Oden</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1</drawSize>
+    </graphicData>
+    <soundInteract>MWP_Interact_Oden</soundInteract>
+	<techLevel>Industrial</techLevel>
+	  <thingCategories>
+    <li>MWP_ThingCategory_BR_STK</li>
+  </thingCategories>
+    <statBases>
+      <WorkToMake>52000</WorkToMake>
+      <Mass>5.7</Mass>
+      <AccuracyTouch>0.6</AccuracyTouch>
+      <AccuracyShort>0.7</AccuracyShort>
+      <AccuracyMedium>0.5</AccuracyMedium>
+      <AccuracyLong>0.45</AccuracyLong>
+      <RangedWeapon_Cooldown>1.0</RangedWeapon_Cooldown>
+    </statBases>
+<recipeMaker>
+    <researchPrerequisites>
+	<li>GOG_Research_Futurism</li>
+  <li>GOG_Research_Bullpup</li>
+</researchPrerequisites>
+  <skillRequirements>
+    <Crafting>8</Crafting>
+  </skillRequirements>
+  <recipeUsers Inherit="False">
+    <li>TableMachining</li>
+  </recipeUsers>
+</recipeMaker>
+<smeltable>true</smeltable>
+<costList>
+    <Steel>55</Steel>
+    <ComponentIndustrial>8</ComponentIndustrial>
+  </costList>
+
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+		<hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>GOG_127x55_Bullet</defaultProjectile>
+        <warmupTime>1.2</warmupTime>
+        <range>33</range>
+        <burstShotCount>3</burstShotCount>
+        <ticksBetweenBurstShots>10</ticksBetweenBurstShots>
+        <soundCast>MWP_Shot_SemiBR</soundCast>
+        <muzzleFlashScale>8</muzzleFlashScale>
+      </li>
+    </verbs>
+
+    <tools>
+      <li>
+        <label>stock</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>6</power>
+        <cooldownTime>1.2</cooldownTime>
+      </li>
+      <li>
+        <label>barrel</label>
+        <capacities>
+          <li>Poke</li>
+        </capacities>
+        <power>7</power>
+        <cooldownTime>1.3</cooldownTime>
+      </li>
+    </tools>
+     <equippedStatOffsets>
+  <MoveSpeed>-0.05</MoveSpeed>
+</equippedStatOffsets>
+	<modExtensions>
+			<li Class="MuzzleFlash.MuzzleFlashProps" MayRequire="IssacZhuang.MuzzleFlash">
+				<def>MF_StandardMuzzleFalshTwo</def>
+				<drawSize>(0.6,0.6)</drawSize>
+				<offsets>
+					<li>(0.5,0.064)</li>
+				</offsets>
+			</li>
+		</modExtensions>
+
+    <weaponTags>
+      <li>Gun</li>
+      <li>IndustrialGunAdvanced</li>
+	  <li>IndustrialGun</li>
+	  <li>MWPAR</li>
+	  <li>MWP</li>
+    <li>MWPRUS</li>
+    <li>MWPINSURGENT</li>
+    </weaponTags>
+
+  </ThingDef>
+  <!-- Oden INF -->
+<ThingDef ParentName="GOGWeaponGun">
+    <defName>MW19_Gun_Oden_INF_BR</defName>
+    <label>Oden INF (ASh-12)</label>
+    <description>A heavy bullpup rifle chambered for massive subsonic rounds, built to deliver devastating stopping power at close range. Its compact layout keeps it manageable despite its size, though the powerful ammunition produces heavy recoil and limited effective range.</description>
+    <graphicData>
+      <texPath>Things/Weapons/Variants/INF/Oden INF</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1</drawSize>
+    </graphicData>
+    <soundInteract>MWP_Interact_Oden</soundInteract>
+	<techLevel>Industrial</techLevel>
+	  <thingCategories>
+    <li>MWP_ThingCategory_BR_INF</li>
+  </thingCategories>
+    <statBases>
+      <WorkToMake>500</WorkToMake>
+      <Mass>5.7</Mass>
+      <AccuracyTouch>0.5</AccuracyTouch>
+      <AccuracyShort>0.7</AccuracyShort>
+      <AccuracyMedium>0.85</AccuracyMedium>
+      <AccuracyLong>0.65</AccuracyLong>
+      <RangedWeapon_Cooldown>1.0</RangedWeapon_Cooldown>
+    </statBases>
+<recipeMaker>
+    <researchPrerequisites>
+	<li>GOG_Research_Futurism</li>
+  <li>GOG_Research_Bullpup</li>
+  <li>GOG_Research_ACOGs</li>
+</researchPrerequisites>
+  <skillRequirements>
+    <Crafting>8</Crafting>
+  </skillRequirements>
+  <recipeUsers Inherit="False">
+    <li>TableMachining</li>
+    <li>MWP_CraftingTable</li>
+  </recipeUsers>
+</recipeMaker>
+<smeltable>true</smeltable>
+<costList>
+    <Steel>5</Steel>
+    <MW19_Gun_Oden_BR>1</MW19_Gun_Oden_BR>
+    <ComponentIndustrial>1</ComponentIndustrial>
+  </costList>
+
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+		<hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>GOG_127x55_Bullet</defaultProjectile>
+        <warmupTime>1.2</warmupTime>
+        <range>38</range>
+        <burstShotCount>3</burstShotCount>
+        <ticksBetweenBurstShots>10</ticksBetweenBurstShots>
+        <soundCast>MWP_Shot_SemiBR</soundCast>
+        <muzzleFlashScale>8</muzzleFlashScale>
+      </li>
+    </verbs>
+
+    <tools>
+      <li>
+        <label>stock</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>6</power>
+        <cooldownTime>1.2</cooldownTime>
+      </li>
+      <li>
+        <label>barrel</label>
+        <capacities>
+          <li>Poke</li>
+        </capacities>
+        <power>7</power>
+        <cooldownTime>1.3</cooldownTime>
+      </li>
+    </tools>
+            <equippedStatOffsets>
+  <MoveSpeed>-0.05</MoveSpeed>
+</equippedStatOffsets>
+	<modExtensions>
+			<li Class="MuzzleFlash.MuzzleFlashProps" MayRequire="IssacZhuang.MuzzleFlash">
+				<def>MF_StandardMuzzleFalshTwo</def>
+				<drawSize>(0.6,0.6)</drawSize>
+				<offsets>
+					<li>(0.5,0.064)</li>
+				</offsets>
+			</li>
+		</modExtensions>
+
+    <weaponTags>
+      <li>Gun</li>
+      <li>IndustrialGunAdvanced</li>
+	  <li>IndustrialGun</li>
+	  <li>MWPAR</li>
+	  <li>MWP</li>
+    <li>MWPRUS</li>
+    <li>MWPINSURGENT</li>
+    </weaponTags>
+    </ThingDef>
+  <!-- Oden CQC -->
+<ThingDef ParentName="GOGWeaponGun">
+    <defName>MW19_Gun_Oden_CQC_BR</defName>
+    <label>Oden CQC (ASh-12)</label>
+    <description>A heavy bullpup rifle chambered for massive subsonic rounds, built to deliver devastating stopping power at close range. Its compact layout keeps it manageable despite its size, though the powerful ammunition produces heavy recoil and limited effective range.</description>
+    <graphicData>
+      <texPath>Things/Weapons/Variants/CQC/Oden CQC</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1</drawSize>
+    </graphicData>
+    <soundInteract>MWP_Interact_Oden</soundInteract>
+	<techLevel>Industrial</techLevel>
+	  <thingCategories>
+    <li>MWP_ThingCategory_BR_CQC</li>
+  </thingCategories>
+    <statBases>
+      <WorkToMake>500</WorkToMake>
+      <Mass>5.7</Mass>
+      <AccuracyTouch>0.7</AccuracyTouch>
+      <AccuracyShort>0.9</AccuracyShort>
+      <AccuracyMedium>0.5</AccuracyMedium>
+      <AccuracyLong>0.4</AccuracyLong>
+      <RangedWeapon_Cooldown>1.0</RangedWeapon_Cooldown>
+    </statBases>
+<recipeMaker>
+    <researchPrerequisites>
+	<li>GOG_Research_Futurism</li>
+  <li>GOG_Research_Bullpup</li>
+  <li>GOG_Research_Holographics</li>
+</researchPrerequisites>
+  <skillRequirements>
+    <Crafting>8</Crafting>
+  </skillRequirements>
+  <recipeUsers Inherit="False">
+    <li>MWP_CraftingTable</li>
+  </recipeUsers>
+</recipeMaker>
+<smeltable>true</smeltable>
+<costList>
+    <Steel>3</Steel>
+    <MW19_Gun_Oden_BR>1</MW19_Gun_Oden_BR>
+    <ComponentIndustrial>1</ComponentIndustrial>
+  </costList>
+
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+		<hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>GOG_127x55_Bullet</defaultProjectile>
+        <warmupTime>1.2</warmupTime>
+        <range>35</range>
+        <burstShotCount>3</burstShotCount>
+        <ticksBetweenBurstShots>10</ticksBetweenBurstShots>
+        <soundCast>MWP_Shot_SemiBR</soundCast>
+        <muzzleFlashScale>8</muzzleFlashScale>
+      </li>
+    </verbs>
+
+    <tools>
+      <li>
+        <label>stock</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>6</power>
+        <cooldownTime>1.2</cooldownTime>
+      </li>
+      <li>
+        <label>barrel</label>
+        <capacities>
+          <li>Poke</li>
+        </capacities>
+        <power>7</power>
+        <cooldownTime>1.3</cooldownTime>
+      </li>
+    </tools>
+            <equippedStatOffsets>
+  <MoveSpeed>-0.05</MoveSpeed>
+</equippedStatOffsets>
+	<modExtensions>
+			<li Class="MuzzleFlash.MuzzleFlashProps" MayRequire="IssacZhuang.MuzzleFlash">
+				<def>MF_StandardMuzzleFalshTwo</def>
+				<drawSize>(0.6,0.6)</drawSize>
+				<offsets>
+					<li>(0.5,0.064)</li>
+				</offsets>
+			</li>
+		</modExtensions>
+
+    <weaponTags>
+      <li>Gun</li>
+      <li>IndustrialGunAdvanced</li>
+	  <li>IndustrialGun</li>
+	  <li>MWPAR</li>
+	  <li>MWP</li>
+    <li>MWPRUS</li>
+    <li>MWPINSURGENT</li>
+    </weaponTags>
+
+  </ThingDef>
+  <!-- Oden SF -->
+<ThingDef ParentName="GOGWeaponGun">
+    <defName>MW19_Gun_Oden_SF_BR</defName>
+    <label>Oden SF (ASh-12)</label>
+    <description>A heavy bullpup rifle chambered for massive subsonic rounds, built to deliver devastating stopping power at close range. Its compact layout keeps it manageable despite its size, though the powerful ammunition produces heavy recoil and limited effective range.</description>
+    <graphicData>
+      <texPath>Things/Weapons/Variants/SF/Oden SF</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1.138</drawSize>
+    </graphicData>
+    <soundInteract>MWP_Interact_Oden</soundInteract>
+	<techLevel>Industrial</techLevel>
+	  <thingCategories>
+    <li>MWP_ThingCategory_BR_SF</li>
+  </thingCategories>
+    <statBases>
+      <WorkToMake>1000</WorkToMake>
+      <Mass>5.8</Mass>
+      <AccuracyTouch>0.8</AccuracyTouch>
+      <AccuracyShort>0.8</AccuracyShort>
+      <AccuracyMedium>0.45</AccuracyMedium>
+      <AccuracyLong>0.25</AccuracyLong>
+      <RangedWeapon_Cooldown>1.0</RangedWeapon_Cooldown>
+    </statBases>
+<recipeMaker>
+    <researchPrerequisites>
+	<li>GOG_Research_Futurism</li>
+  <li>GOG_Research_Bullpup</li>
+  <li>GOG_Research_QuickSup</li>
+</researchPrerequisites>
+  <skillRequirements>
+    <Crafting>8</Crafting>
+  </skillRequirements>
+  <recipeUsers Inherit="False">
+    <li>MWP_CraftingTable</li>
+  </recipeUsers>
+</recipeMaker>
+<smeltable>true</smeltable>
+<costList>
+    <Steel>10</Steel>
+    <MW19_Gun_Oden_BR>1</MW19_Gun_Oden_BR>
+    <ComponentIndustrial>2</ComponentIndustrial>
+  </costList>
+
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+		<hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>GOG_127x55_Bullet</defaultProjectile>
+        <warmupTime>1.2</warmupTime>
+        <range>35</range>
+        <burstShotCount>3</burstShotCount>
+        <ticksBetweenBurstShots>10</ticksBetweenBurstShots>
+        <soundCast>MWP_Shot_SemiBRSup</soundCast>
+        <muzzleFlashScale>8</muzzleFlashScale>
+      </li>
+    </verbs>
+
+    <tools>
+      <li>
+        <label>stock</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>6</power>
+        <cooldownTime>1.2</cooldownTime>
+      </li>
+      <li>
+        <label>barrel</label>
+        <capacities>
+          <li>Poke</li>
+        </capacities>
+        <power>7</power>
+        <cooldownTime>1.3</cooldownTime>
+      </li>
+    </tools>
+            <equippedStatOffsets>
+  <MoveSpeed>-0.05</MoveSpeed>
+</equippedStatOffsets>
+	<modExtensions>
+			<li Class="MuzzleFlash.MuzzleFlashProps" MayRequire="IssacZhuang.MuzzleFlash">
+				<def>MF_StandardMuzzleFalshTwo</def>
+				<drawSize>(0.6,0.6)</drawSize>
+				<offsets>
+					<li>(0.5,0.064)</li>
+				</offsets>
+			</li>
+		</modExtensions>
+
+    <weaponTags>
+      <li>Gun</li>
+      <li>IndustrialGunAdvanced</li>
+	  <li>IndustrialGun</li>
+	  <li>MWPAR</li>
+	  <li>MWP</li>
+    <li>MWPRUSStealth</li>
+    <li>MWPINSURGENTStealth</li>
+    </weaponTags>
+
+  </ThingDef>
+ 
+  <!-- Oden THM -->
+ <ThingDef ParentName="GOGWeaponGun">
+    <defName>MW19_Gun_Oden_THM_BR</defName>
+    <label>Oden THM (ASh-12)</label>
+    <description>A heavy bullpup rifle chambered for massive subsonic rounds, built to deliver devastating stopping power at close range. Its compact layout keeps it manageable despite its size, though the powerful ammunition produces heavy recoil and limited effective range.</description>
+    <graphicData>
+      <texPath>Things/Weapons/Variants/THM/Oden THM</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1</drawSize>
+    </graphicData>
+    <soundInteract>MWP_Interact_Oden</soundInteract>
+	<techLevel>Industrial</techLevel>
+	  <thingCategories>
+    <li>MWP_ThingCategory_BR_THM</li>
+  </thingCategories>
+    <statBases>
+      <WorkToMake>2000</WorkToMake>
+      <Mass>5.8</Mass>
+      <AccuracyTouch>0.1</AccuracyTouch>
+      <AccuracyShort>0.6</AccuracyShort>
+      <AccuracyMedium>0.8</AccuracyMedium>
+      <AccuracyLong>0.55</AccuracyLong>
+      <RangedWeapon_Cooldown>1.0</RangedWeapon_Cooldown>
+    </statBases>
+<recipeMaker>
+    <researchPrerequisites>
+	<li>GOG_Research_Futurism</li>
+  <li>GOG_Research_Bullpup</li>
+  <li>GOG_Research_THMScopes</li>
+</researchPrerequisites>
+  <skillRequirements>
+    <Crafting>8</Crafting>
+  </skillRequirements>
+  <recipeUsers Inherit="False">
+    <li>MWP_CraftingTable</li>
+  </recipeUsers>
+</recipeMaker>
+<smeltable>true</smeltable>
+<costList>
+    <Steel>10</Steel>
+    <MW19_Gun_Oden_BR>1</MW19_Gun_Oden_BR>
+    <ComponentIndustrial>3</ComponentIndustrial>
+  </costList>
+
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+		<hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>GOG_127x55_Bullet</defaultProjectile>
+        <warmupTime>1.2</warmupTime>
+        <range>36</range>
+        <burstShotCount>3</burstShotCount>
+        <ticksBetweenBurstShots>10</ticksBetweenBurstShots>
+        <soundCast>MWP_Shot_SemiBR</soundCast>
+        <muzzleFlashScale>8</muzzleFlashScale>
+      </li>
+    </verbs>
+
+    <tools>
+      <li>
+        <label>stock</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>6</power>
+        <cooldownTime>1.2</cooldownTime>
+      </li>
+      <li>
+        <label>barrel</label>
+        <capacities>
+          <li>Poke</li>
+        </capacities>
+        <power>7</power>
+        <cooldownTime>1.3</cooldownTime>
+      </li>
+    </tools>
+        <equippedStatOffsets>
+  <MoveSpeed>-0.05</MoveSpeed>
+</equippedStatOffsets>
+	<modExtensions>
+			<li Class="MuzzleFlash.MuzzleFlashProps" MayRequire="IssacZhuang.MuzzleFlash">
+				<def>MF_StandardMuzzleFalshTwo</def>
+				<drawSize>(0.6,0.6)</drawSize>
+				<offsets>
+					<li>(0.5,0.064)</li>
+				</offsets>
+			</li>
+		</modExtensions>
+
+    <weaponTags>
+      <li>Gun</li>
+      <li>IndustrialGunAdvanced</li>
+	  <li>IndustrialGun</li>
+	  <li>MWPAR</li>
+	  <li>MWP</li>
+    <li>MWPRUS</li>
+    <li>MWPINSURGENT</li>
+    </weaponTags>
+
+  </ThingDef>
+  <!-- Oden IAR -->
+    <ThingDef ParentName="GOGWeaponGun">
+    <defName>MW19_Gun_Oden_IAR_BR</defName>
+    <label>Oden IAR (ASh-12)</label>
+    <description>A heavy bullpup rifle chambered for massive subsonic rounds, built to deliver devastating stopping power at close range. Its compact layout keeps it manageable despite its size, though the powerful ammunition produces heavy recoil and limited effective range.</description>
+    <graphicData>
+      <texPath>Things/Weapons/Variants/IAR/Oden IAR</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1</drawSize>
+    </graphicData>
+    <soundInteract>MWP_Interact_Oden</soundInteract>
+	<techLevel>Industrial</techLevel>
+	  <thingCategories>
+    <li>MWP_ThingCategory_BR_IAR</li>
+  </thingCategories>
+    <statBases>
+      <WorkToMake>3000</WorkToMake>
+      <Mass>6</Mass>
+      <AccuracyTouch>0.55</AccuracyTouch>
+      <AccuracyShort>0.7</AccuracyShort>
+      <AccuracyMedium>0.7</AccuracyMedium>
+      <AccuracyLong>0.55</AccuracyLong>
+      <RangedWeapon_Cooldown>1.0</RangedWeapon_Cooldown>
+    </statBases>
+<recipeMaker>
+    <researchPrerequisites>
+	<li>GOG_Research_Futurism</li>
+  <li>GOG_Research_Bullpup</li>
+  <li>GOG_Research_ACOGs</li>
+  <li>GOG_Research_RifleLMG</li>
+</researchPrerequisites>
+  <skillRequirements>
+    <Crafting>8</Crafting>
+  </skillRequirements>
+  <recipeUsers Inherit="False">
+    <li>MWP_CraftingTable</li>
+  </recipeUsers>
+</recipeMaker>
+<smeltable>true</smeltable>
+<costList>
+    <Steel>20</Steel>
+    <MW19_Gun_Oden_BR>1</MW19_Gun_Oden_BR>
+    <ComponentIndustrial>3</ComponentIndustrial>
+  </costList>
+
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+		<hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>GOG_127x55_Bullet</defaultProjectile>
+        <warmupTime>1.2</warmupTime>
+        <range>37</range>
+        <burstShotCount>4</burstShotCount>
+        <ticksBetweenBurstShots>10</ticksBetweenBurstShots>
+        <soundCast>MWP_Shot_SemiBR</soundCast>
+        <muzzleFlashScale>8</muzzleFlashScale>
+      </li>
+    </verbs>
+
+    <tools>
+      <li>
+        <label>stock</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>6</power>
+        <cooldownTime>1.2</cooldownTime>
+      </li>
+      <li>
+        <label>barrel</label>
+        <capacities>
+          <li>Poke</li>
+        </capacities>
+        <power>7</power>
+        <cooldownTime>1.3</cooldownTime>
+      </li>
+    </tools>
+	<modExtensions>
+			<li Class="MuzzleFlash.MuzzleFlashProps" MayRequire="IssacZhuang.MuzzleFlash">
+				<def>MF_StandardMuzzleFalshTwo</def>
+				<drawSize>(0.6,0.6)</drawSize>
+				<offsets>
+					<li>(0.5,0.064)</li>
+				</offsets>
+			</li>
+		</modExtensions>
+    <equippedStatOffsets>
+  <MoveSpeed>-0.25</MoveSpeed>
+</equippedStatOffsets>
+
+    <weaponTags>
+      <li>Gun</li>
+      <li>IndustrialGunAdvanced</li>
+	  <li>IndustrialGun</li>
+	  <li>MWPAR</li>
+	  <li>MWP</li>
+    <li>MWPRUS</li>
+    <li>MWPINSURGENT</li>
+    </weaponTags>
+
+  </ThingDef>
+
+  <!-- Oden SNP -->
+<ThingDef ParentName="GOGWeaponGun">
+    <defName>MW19_Gun_Oden_SNP_BR</defName>
+    <label>Oden SNP (ASh-12)</label>
+    <description>A heavy bullpup rifle chambered for massive subsonic rounds, built to deliver devastating stopping power at close range. Its compact layout keeps it manageable despite its size, though the powerful ammunition produces heavy recoil and limited effective range.</description>
+    <graphicData>
+      <texPath>Things/Weapons/Variants/SNP/Oden SNP</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1</drawSize>
+    </graphicData>
+    <soundInteract>MWP_Interact_Oden</soundInteract>
+	<techLevel>Industrial</techLevel>
+	  <thingCategories>
+    <li>MWP_ThingCategory_BR_SNP</li>
+  </thingCategories>
+    <statBases>
+      <WorkToMake>1000</WorkToMake>
+      <Mass>5.8</Mass>
+      <AccuracyTouch>0.2</AccuracyTouch>
+      <AccuracyShort>0.4</AccuracyShort>
+      <AccuracyMedium>0.6</AccuracyMedium>
+      <AccuracyLong>0.9</AccuracyLong>
+      <RangedWeapon_Cooldown>1.0</RangedWeapon_Cooldown>
+    </statBases>
+<recipeMaker>
+    <researchPrerequisites>
+	<li>GOG_Research_Futurism</li>
+  <li>GOG_Research_Bullpup</li>
+  <li>GOG_Research_VariScopes</li>
+</researchPrerequisites>
+  <skillRequirements>
+    <Crafting>8</Crafting>
+  </skillRequirements>
+  <recipeUsers Inherit="False">
+    <li>MWP_CraftingTable</li>
+  </recipeUsers>
+</recipeMaker>
+<smeltable>true</smeltable>
+<costList>
+    <Steel>10</Steel>
+    <MW19_Gun_Oden_BR>1</MW19_Gun_Oden_BR>
+    <ComponentIndustrial>1</ComponentIndustrial>
+  </costList>
+
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+		<hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>GOG_127x55_Bullet</defaultProjectile>
+        <warmupTime>1.2</warmupTime>
+        <range>41</range>
+        <burstShotCount>2</burstShotCount>
+        <ticksBetweenBurstShots>10</ticksBetweenBurstShots>
+        <soundCast>MWP_Shot_SemiBR</soundCast>
+        <muzzleFlashScale>8</muzzleFlashScale>
+      </li>
+    </verbs>
+
+    <tools>
+      <li>
+        <label>stock</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>6</power>
+        <cooldownTime>1.2</cooldownTime>
+      </li>
+      <li>
+        <label>barrel</label>
+        <capacities>
+          <li>Poke</li>
+        </capacities>
+        <power>7</power>
+        <cooldownTime>1.3</cooldownTime>
+      </li>
+    </tools>
+     <equippedStatOffsets>
+  <MoveSpeed>-0.2</MoveSpeed>
+</equippedStatOffsets>
+	<modExtensions>
+			<li Class="MuzzleFlash.MuzzleFlashProps" MayRequire="IssacZhuang.MuzzleFlash">
+				<def>MF_StandardMuzzleFalshTwo</def>
+				<drawSize>(0.6,0.6)</drawSize>
+				<offsets>
+					<li>(0.5,0.064)</li>
+				</offsets>
+			</li>
+		</modExtensions>
+
+    <weaponTags>
+      <li>Gun</li>
+      <li>IndustrialGunAdvanced</li>
+	  <li>IndustrialGun</li>
+	  <li>MWPAR</li>
+	  <li>MWP</li>
+    <li>MWPRUS</li>
+    <li>MWPINSURGENT</li>
+    </weaponTags>
+
+  </ThingDef>
+
+                                                              <!-- SCAR-17, SCAR-H Tan -->
+  <ThingDef ParentName="GOGWeaponGun">
+    <defName>MW19_Gun_SCAR17_BR</defName>
+    <label>SCAR-17 (SCAR-H Tan)</label>
+    <description>A modular battle rifle designed for reliability in harsh desert environments, offering strong stopping power and effective range. Its robust construction and adaptable platform allow it to perform consistently in demanding conditions while supporting a wide range of attachments.</description>
+    <graphicData>
+      <texPath>Things/Weapons/SCAR 17</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+	  <drawSize>1</drawSize>
+    </graphicData>
+    <soundInteract>MWP_Interact_TAQV</soundInteract>
+	<techLevel>Industrial</techLevel>
+	  <thingCategories>
+    <li>MWP_ThingCategory_BR_STK</li>
+  </thingCategories>
+    <statBases>
+      <WorkToMake>51500</WorkToMake>
+      <Mass>5.2</Mass>
+      <AccuracyTouch>0.2</AccuracyTouch>
+      <AccuracyShort>0.5</AccuracyShort>
+      <AccuracyMedium>0.75</AccuracyMedium>
+      <AccuracyLong>0.65</AccuracyLong>
+      <RangedWeapon_Cooldown>0.8</RangedWeapon_Cooldown>
+    </statBases>
+<recipeMaker>
+    <researchPrerequisites>
+	<li>GOG_Research_M4Replacement</li>
+</researchPrerequisites>
+  <skillRequirements>
+    <Crafting>7</Crafting>
+  </skillRequirements>
+  <recipeUsers Inherit="False">
+    <li>TableMachining</li>
+  </recipeUsers>
+</recipeMaker>
+<smeltable>true</smeltable>
+<costList>
+    <Steel>45</Steel>
+    <ComponentIndustrial>8</ComponentIndustrial>
+    <Chemfuel>30</Chemfuel>
+  </costList>
+
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+		<hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>GOG_762x51_Bullet</defaultProjectile>
+        <warmupTime>0.8</warmupTime>
+        <range>33</range>
+        <burstShotCount>4</burstShotCount>
+        <ticksBetweenBurstShots>9</ticksBetweenBurstShots>
+        <soundCast>MWP_Shot_AutoBR</soundCast>
+        <muzzleFlashScale>8</muzzleFlashScale>
+      </li>
+    </verbs>
+
+    <tools>
+      <li>
+        <label>stock</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>6</power>
+        <cooldownTime>1</cooldownTime>
+      </li>
+      <li>
+        <label>barrel</label>
+        <capacities>
+          <li>Poke</li>
+        </capacities>
+        <power>7</power>
+        <cooldownTime>1.3</cooldownTime>
+      </li>
+    </tools>
+              <equippedStatOffsets>
+  <MoveSpeed>-0.05</MoveSpeed>
+</equippedStatOffsets>
+	<modExtensions>
+			<li Class="MuzzleFlash.MuzzleFlashProps" MayRequire="IssacZhuang.MuzzleFlash">
+				<def>MF_StandardMuzzleFalshTwo</def>
+				<drawSize>(0.6,0.6)</drawSize>
+				<offsets>
+					<li>(0.5,0.052)</li>
+				</offsets>
+			</li>
+		</modExtensions>
+
+    <weaponTags>
+      <li>Gun</li>
+      <li>IndustrialGunAdvanced</li>
+	  <li>IndustrialGun</li>
+	  <li>MWPBR</li>
+	  <li>MWP</li>
+    <li>MWPUSA</li>
+    <li>MWPNATO</li>
+    </weaponTags>
+
+  </ThingDef>
+
+
+  <!-- SCAR-17 INF -->
+   <ThingDef ParentName="GOGWeaponGun">
+    <defName>MW19_Gun_SCAR17_INF_BR</defName>
+    <label>SCAR-17 INF (SCAR-H Tan)</label>
+    <description>A modular battle rifle designed for reliability in harsh desert environments, offering strong stopping power and effective range. Its robust construction and adaptable platform allow it to perform consistently in demanding conditions while supporting a wide range of attachments.</description>
+    <graphicData>
+      <texPath>Things/Weapons/Variants/INF/SCAR 17 INF</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+	  <drawSize>1</drawSize>
+    </graphicData>
+    <soundInteract>MWP_Interact_TAQV</soundInteract>
+	<techLevel>Industrial</techLevel>
+	  <thingCategories>
+    <li>MWP_ThingCategory_BR_INF</li>
+  </thingCategories>
+    <statBases>
+      <WorkToMake>500</WorkToMake>
+      <Mass>5.2</Mass>
+      <AccuracyTouch>0.15</AccuracyTouch>
+      <AccuracyShort>0.5</AccuracyShort>
+      <AccuracyMedium>0.85</AccuracyMedium>
+      <AccuracyLong>0.85</AccuracyLong>
+      <RangedWeapon_Cooldown>0.8</RangedWeapon_Cooldown>
+    </statBases>
+<recipeMaker>
+    <researchPrerequisites>
+	<li>GOG_Research_M4Replacement</li>
+  <li>GOG_Research_ACOGs</li>
+</researchPrerequisites>
+  <skillRequirements>
+    <Crafting>7</Crafting>
+  </skillRequirements>
+  <recipeUsers Inherit="False">
+    <li>MWP_CraftingTable</li>
+    <li>TableMachining</li>
+  </recipeUsers>
+</recipeMaker>
+<smeltable>true</smeltable>
+<costList>
+    <Steel>5</Steel>
+    <MW19_Gun_SCAR17_BR>1</MW19_Gun_SCAR17_BR>
+    <ComponentIndustrial>1</ComponentIndustrial>
+  </costList>
+
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+		<hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>GOG_762x51_Bullet</defaultProjectile>
+        <warmupTime>0.8</warmupTime>
+        <range>38</range>
+        <burstShotCount>3</burstShotCount>
+        <ticksBetweenBurstShots>11</ticksBetweenBurstShots>
+        <soundCast>MWP_Shot_AutoBR</soundCast>
+        <muzzleFlashScale>8</muzzleFlashScale>
+      </li>
+    </verbs>
+
+    <tools>
+      <li>
+        <label>stock</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>6</power>
+        <cooldownTime>1</cooldownTime>
+      </li>
+      <li>
+        <label>barrel</label>
+        <capacities>
+          <li>Poke</li>
+        </capacities>
+        <power>7</power>
+        <cooldownTime>1.3</cooldownTime>
+      </li>
+    </tools>
+              <equippedStatOffsets>
+  <MoveSpeed>-0.05</MoveSpeed>
+</equippedStatOffsets>
+	<modExtensions>
+			<li Class="MuzzleFlash.MuzzleFlashProps" MayRequire="IssacZhuang.MuzzleFlash">
+				<def>MF_StandardMuzzleFalshTwo</def>
+				<drawSize>(0.6,0.6)</drawSize>
+				<offsets>
+					<li>(0.5,0.052)</li>
+				</offsets>
+			</li>
+		</modExtensions>
+
+    <weaponTags>
+      <li>Gun</li>
+      <li>IndustrialGunAdvanced</li>
+	  <li>IndustrialGun</li>
+	  <li>MWPBR</li>
+	  <li>MWP</li>
+    <li>MWPUSA</li>
+    <li>MWPNATO</li>
+    </weaponTags>
+
+  </ThingDef>
+  <!-- SCAR-17  CQC -->
+   <ThingDef ParentName="GOGWeaponGun">
+    <defName>MW19_Gun_SCAR17_CQC_BR</defName>
+    <label>SCAR-17 CQC (SCAR-H Tan)</label>
+    <description>A modular battle rifle designed for reliability in harsh desert environments, offering strong stopping power and effective range. Its robust construction and adaptable platform allow it to perform consistently in demanding conditions while supporting a wide range of attachments.</description>
+    <graphicData>
+      <texPath>Things/Weapons/Variants/CQC/SCAR 17 CQC</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+	  <drawSize>1</drawSize>
+    </graphicData>
+    <soundInteract>MWP_Interact_TAQV</soundInteract>
+	<techLevel>Industrial</techLevel>
+	  <thingCategories>
+    <li>MWP_ThingCategory_BR_CQC</li>
+  </thingCategories>
+    <statBases>
+      <WorkToMake>500</WorkToMake>
+      <Mass>5.2</Mass>
+      <AccuracyTouch>0.4</AccuracyTouch>
+      <AccuracyShort>0.6</AccuracyShort>
+      <AccuracyMedium>0.75</AccuracyMedium>
+      <AccuracyLong>0.55</AccuracyLong>
+      <RangedWeapon_Cooldown>0.8</RangedWeapon_Cooldown>
+    </statBases>
+<recipeMaker>
+    <researchPrerequisites>
+	<li>GOG_Research_M4Replacement</li>
+  <li>GOG_Research_Holographics</li>
+</researchPrerequisites>
+  <skillRequirements>
+    <Crafting>7</Crafting>
+  </skillRequirements>
+  <recipeUsers Inherit="False">
+    <li>MWP_CraftingTable</li>
+  </recipeUsers>
+</recipeMaker>
+<smeltable>true</smeltable>
+<costList>
+    <Steel>3</Steel>
+    <MW19_Gun_SCAR17_BR>1</MW19_Gun_SCAR17_BR>
+    <ComponentIndustrial>1</ComponentIndustrial>
+  </costList>
+
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+		<hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>GOG_762x51_Bullet</defaultProjectile>
+        <warmupTime>0.8</warmupTime>
+        <range>35</range>
+        <burstShotCount>3</burstShotCount>
+        <ticksBetweenBurstShots>11</ticksBetweenBurstShots>
+        <soundCast>MWP_Shot_AutoBR</soundCast>
+        <muzzleFlashScale>8</muzzleFlashScale>
+      </li>
+    </verbs>
+
+    <tools>
+      <li>
+        <label>stock</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>6</power>
+        <cooldownTime>1</cooldownTime>
+      </li>
+      <li>
+        <label>barrel</label>
+        <capacities>
+          <li>Poke</li>
+        </capacities>
+        <power>7</power>
+        <cooldownTime>1.3</cooldownTime>
+      </li>
+    </tools>
+              <equippedStatOffsets>
+  <MoveSpeed>-0.05</MoveSpeed>
+</equippedStatOffsets>
+	<modExtensions>
+			<li Class="MuzzleFlash.MuzzleFlashProps" MayRequire="IssacZhuang.MuzzleFlash">
+				<def>MF_StandardMuzzleFalshTwo</def>
+				<drawSize>(0.6,0.6)</drawSize>
+				<offsets>
+					<li>(0.5,0.052)</li>
+				</offsets>
+			</li>
+		</modExtensions>
+
+    <weaponTags>
+      <li>Gun</li>
+      <li>IndustrialGunAdvanced</li>
+	  <li>IndustrialGun</li>
+	  <li>MWPBR</li>
+	  <li>MWP</li>
+    <li>MWPUSA</li>
+    <li>MWPNATO</li>
+    </weaponTags>
+
+  </ThingDef>
+  <!-- SCAR-17  SF -->
+   <ThingDef ParentName="GOGWeaponGun">
+    <defName>MW19_Gun_SCAR17_SF_BR</defName>
+    <label>SCAR-17 SF (SCAR-H Tan)</label>
+    <description>A modular battle rifle designed for reliability in harsh desert environments, offering strong stopping power and effective range. Its robust construction and adaptable platform allow it to perform consistently in demanding conditions while supporting a wide range of attachments.</description>
+    <graphicData>
+      <texPath>Things/Weapons/Variants/SF/SCAR 17 SF</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+	  <drawSize>1</drawSize>
+    </graphicData>
+    <soundInteract>MWP_Interact_TAQV</soundInteract>
+	<techLevel>Industrial</techLevel>
+	  <thingCategories>
+    <li>MWP_ThingCategory_BR_SF</li>
+  </thingCategories>
+    <statBases>
+      <WorkToMake>1000</WorkToMake>
+      <Mass>5.3</Mass>
+      <AccuracyTouch>0.5</AccuracyTouch>
+      <AccuracyShort>0.6</AccuracyShort>
+      <AccuracyMedium>0.7</AccuracyMedium>
+      <AccuracyLong>0.45</AccuracyLong>
+      <RangedWeapon_Cooldown>0.8</RangedWeapon_Cooldown>
+    </statBases>
+<recipeMaker>
+    <researchPrerequisites>
+	<li>GOG_Research_M4Replacement</li>
+  <li>GOG_Research_QuickSup</li>
+</researchPrerequisites>
+  <skillRequirements>
+    <Crafting>7</Crafting>
+  </skillRequirements>
+  <recipeUsers Inherit="False">
+    <li>MWP_CraftingTable</li>
+  </recipeUsers>
+</recipeMaker>
+<smeltable>true</smeltable>
+<costList>
+    <Steel>10</Steel>
+    <MW19_Gun_SCAR17_BR>1</MW19_Gun_SCAR17_BR>
+    <ComponentIndustrial>2</ComponentIndustrial>
+  </costList>
+
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+		<hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>GOG_762x51_Bullet</defaultProjectile>
+        <warmupTime>0.8</warmupTime>
+        <range>35</range>
+        <burstShotCount>3</burstShotCount>
+        <ticksBetweenBurstShots>11</ticksBetweenBurstShots>
+        <soundCast>MWP_Shot_AutoBRSup</soundCast>
+        <muzzleFlashScale>8</muzzleFlashScale>
+      </li>
+    </verbs>
+
+    <tools>
+      <li>
+        <label>stock</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>6</power>
+        <cooldownTime>1</cooldownTime>
+      </li>
+      <li>
+        <label>barrel</label>
+        <capacities>
+          <li>Poke</li>
+        </capacities>
+        <power>7</power>
+        <cooldownTime>1.3</cooldownTime>
+      </li>
+    </tools>
+              <equippedStatOffsets>
+  <MoveSpeed>-0.05</MoveSpeed>
+</equippedStatOffsets>
+
+    <weaponTags>
+      <li>Gun</li>
+      <li>IndustrialGunAdvanced</li>
+	  <li>IndustrialGun</li>
+	  <li>MWPBR</li>
+	  <li>MWP</li>
+    <li>MWPUSAStealth</li>
+    <li>MWPNATOStealth</li>
+    </weaponTags>
+
+  </ThingDef>
+ 
+  <!-- SCAR-17  THM -->
+   <ThingDef ParentName="GOGWeaponGun">
+    <defName>MW19_Gun_SCAR17_THM_BR</defName>
+    <label>SCAR17 THM (SCAR-H Tan)</label>
+    <description>A modular heavy service rifle built around a robust operating system and reinforced construction. Its configurable layout supports consistent performance and adaptability across demanding infantry roles and varied combat environments.</description>
+    <graphicData>
+      <texPath>Things/Weapons/Variants/THM/SCAR 17 THM</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+	  <drawSize>1</drawSize>
+    </graphicData>
+    <soundInteract>MWP_Interact_TAQV</soundInteract>
+	<techLevel>Industrial</techLevel>
+	  <thingCategories>
+    <li>MWP_ThingCategory_BR_THM</li>
+  </thingCategories>
+    <statBases>
+      <WorkToMake>1000</WorkToMake>
+      <Mass>5.3</Mass>
+      <AccuracyTouch>0.1</AccuracyTouch>
+      <AccuracyShort>0.4</AccuracyShort>
+      <AccuracyMedium>0.9</AccuracyMedium>
+      <AccuracyLong>0.75</AccuracyLong>
+      <RangedWeapon_Cooldown>0.8</RangedWeapon_Cooldown>
+    </statBases>
+<recipeMaker>
+    <researchPrerequisites>
+	<li>GOG_Research_M4Replacement</li>
+  <li>GOG_Research_THMScopes</li>
+</researchPrerequisites>
+  <skillRequirements>
+    <Crafting>8</Crafting>
+  </skillRequirements>
+  <recipeUsers Inherit="False">
+    <li>MWP_CraftingTable</li>
+  </recipeUsers>
+</recipeMaker>
+<smeltable>true</smeltable>
+<costList>
+    <Steel>10</Steel>
+    <MW19_Gun_SCAR17_BR>1</MW19_Gun_SCAR17_BR>
+    <ComponentIndustrial>3</ComponentIndustrial>
+  </costList>
+
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+		<hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>GOG_762x51_Bullet</defaultProjectile>
+        <warmupTime>0.8</warmupTime>
+        <range>37</range>
+        <burstShotCount>3</burstShotCount>
+        <ticksBetweenBurstShots>11</ticksBetweenBurstShots>
+        <soundCast>MWP_Shot_AutoBR</soundCast>
+        <muzzleFlashScale>8</muzzleFlashScale>
+      </li>
+    </verbs>
+
+    <tools>
+      <li>
+        <label>stock</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>6</power>
+        <cooldownTime>1</cooldownTime>
+      </li>
+      <li>
+        <label>barrel</label>
+        <capacities>
+          <li>Poke</li>
+        </capacities>
+        <power>7</power>
+        <cooldownTime>1.3</cooldownTime>
+      </li>
+    </tools>
+              <equippedStatOffsets>
+  <MoveSpeed>-0.05</MoveSpeed>
+</equippedStatOffsets>
+	<modExtensions>
+			<li Class="MuzzleFlash.MuzzleFlashProps" MayRequire="IssacZhuang.MuzzleFlash">
+				<def>MF_StandardMuzzleFalshTwo</def>
+				<drawSize>(0.6,0.6)</drawSize>
+				<offsets>
+					<li>(0.5,0.052)</li>
+				</offsets>
+			</li>
+		</modExtensions>
+
+    <weaponTags>
+      <li>Gun</li>
+      <li>IndustrialGunAdvanced</li>
+	  <li>IndustrialGun</li>
+	  <li>MWPBR</li>
+	  <li>MWP</li>
+    <li>MWPUSA</li>
+    <li>MWPNATO</li>
+    </weaponTags>
+
+  </ThingDef>	
+
+ 
+
+  <!-- SCAR-17 SNP -->
+
+  <ThingDef ParentName="GOGWeaponGun">
+    <defName>MW19_Gun_SCAR17_SNP_BR</defName>
+    <label>SCAR-17 SNP (SCAR-H Tan)</label>
+    <description>A modular battle rifle designed for reliability in harsh desert environments, offering strong stopping power and effective range. Its robust construction and adaptable platform allow it to perform consistently in demanding conditions while supporting a wide range of attachments.</description>
+    <graphicData>
+      <texPath>Things/Weapons/Variants/SNP/SCAR 17 SNP</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+	  <drawSize>1</drawSize>
+    </graphicData>
+    <soundInteract>MWP_Interact_TAQV</soundInteract>
+	<techLevel>Industrial</techLevel>
+	  <thingCategories>
+    <li>MWP_ThingCategory_BR_SNP</li>
+  </thingCategories>
+    <statBases>
+      <WorkToMake>1000</WorkToMake>
+      <Mass>5.3</Mass>
+      <AccuracyTouch>0.1</AccuracyTouch>
+      <AccuracyShort>0.2</AccuracyShort>
+      <AccuracyMedium>0.85</AccuracyMedium>
+      <AccuracyLong>0.9</AccuracyLong>
+      <RangedWeapon_Cooldown>0.8</RangedWeapon_Cooldown>
+    </statBases>
+<recipeMaker>
+    <researchPrerequisites>
+	<li>GOG_Research_M4Replacement</li>
+  <li>GOG_Research_VariScopes</li>
+</researchPrerequisites>
+  <skillRequirements>
+    <Crafting>7</Crafting>
+  </skillRequirements>
+  <recipeUsers Inherit="False">
+    <li>MWP_CraftingTable</li>
+  </recipeUsers>
+</recipeMaker>
+<smeltable>true</smeltable>
+<costList>
+    <Steel>10</Steel>
+    <MW19_Gun_SCAR17_BR>1</MW19_Gun_SCAR17_BR>
+    <ComponentIndustrial>1</ComponentIndustrial>
+  </costList>
+
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+		<hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>GOG_762x51_Bullet</defaultProjectile>
+        <warmupTime>1.0</warmupTime>
+        <range>41</range>
+        <burstShotCount>2</burstShotCount>
+        <ticksBetweenBurstShots>9</ticksBetweenBurstShots>
+        <soundCast>MWP_Shot_AutoBR</soundCast>
+        <muzzleFlashScale>8</muzzleFlashScale>
+      </li>
+    </verbs>
+
+    <tools>
+      <li>
+        <label>stock</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>6</power>
+        <cooldownTime>1</cooldownTime>
+      </li>
+      <li>
+        <label>barrel</label>
+        <capacities>
+          <li>Poke</li>
+        </capacities>
+        <power>7</power>
+        <cooldownTime>1.3</cooldownTime>
+      </li>
+    </tools>
+              <equippedStatOffsets>
+  <MoveSpeed>-0.2</MoveSpeed>
+</equippedStatOffsets>
+	<modExtensions>
+			<li Class="MuzzleFlash.MuzzleFlashProps" MayRequire="IssacZhuang.MuzzleFlash">
+				<def>MF_StandardMuzzleFalshTwo</def>
+				<drawSize>(0.6,0.6)</drawSize>
+				<offsets>
+					<li>(0.5,0.052)</li>
+				</offsets>
+			</li>
+		</modExtensions>
+
+    <weaponTags>
+      <li>Gun</li>
+      <li>IndustrialGunAdvanced</li>
+	  <li>IndustrialGun</li>
+	  <li>MWPBR</li>
+	  <li>MWP</li>
+    <li>MWPUSA</li>
+    <li>MWPNATO</li>
+    </weaponTags>
+
+  </ThingDef>
+	
+
+                                                               <!-- TR2, FN FAL -->
+  <ThingDef ParentName="GOGWeaponGun">
+    <defName>MW19_Gun_TR2_BR</defName>
+    <label>TR2 (FN FAL)</label>
+    <description>A classic battle rifle renowned for its widespread service across the world and powerful full-size cartridge. It delivers strong long-range performance and hard-hitting firepower, though its weight and recoil can make sustained fire difficult to control.</description>
+    <graphicData>
+      <texPath>Things/Weapons/TR2</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1.033</drawSize>
+    </graphicData>
+    <soundInteract>MWP_Interact_TR2</soundInteract>
+	<techLevel>Industrial</techLevel>
+	  <thingCategories>
+    <li>MWP_ThingCategory_BR_STK</li>
+  </thingCategories>
+    <statBases>
+      <WorkToMake>48500</WorkToMake>
+      <Mass>5.3</Mass>
+      <AccuracyTouch>0.2</AccuracyTouch>
+      <AccuracyShort>0.45</AccuracyShort>
+      <AccuracyMedium>0.75</AccuracyMedium>
+      <AccuracyLong>0.75</AccuracyLong>
+      <RangedWeapon_Cooldown>1.0</RangedWeapon_Cooldown>
+    </statBases>
+<recipeMaker>
+    <researchPrerequisites>
+	<li>GOG_Research_AdvGasOperations</li>
+</researchPrerequisites>
+  <skillRequirements>
+    <Crafting>6</Crafting>
+  </skillRequirements>
+  <recipeUsers Inherit="False">
+    <li>TableMachining</li>
+  </recipeUsers>
+</recipeMaker>
+<smeltable>true</smeltable>
+<costList>
+    <Steel>50</Steel>
+    <ComponentIndustrial>7</ComponentIndustrial>
+  </costList>
+
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+		<hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>GOG_762x51_Bullet</defaultProjectile>
+        <warmupTime>1.2</warmupTime>
+        <range>34</range>
+        <burstShotCount>2</burstShotCount>
+        <ticksBetweenBurstShots>10</ticksBetweenBurstShots>
+        <soundCast>MWP_Shot_SemiBR</soundCast>
+        <muzzleFlashScale>8</muzzleFlashScale>
+      </li>
+    </verbs>
+
+    <tools>
+      <li>
+        <label>stock</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>6</power>
+        <cooldownTime>1.2</cooldownTime>
+      </li>
+      <li>
+        <label>barrel</label>
+        <capacities>
+          <li>Poke</li>
+        </capacities>
+        <power>7</power>
+        <cooldownTime>1.3</cooldownTime>
+      </li>
+    </tools>
+                  <equippedStatOffsets>
+  <MoveSpeed>-0.05</MoveSpeed>
+</equippedStatOffsets>
+	<modExtensions>
+			<li Class="MuzzleFlash.MuzzleFlashProps" MayRequire="IssacZhuang.MuzzleFlash">
+				<def>MF_StandardMuzzleFalshTwo</def>
+				<drawSize>(0.6,0.6)</drawSize>
+				<offsets>
+					<li>(0.5,0.064)</li>
+				</offsets>
+			</li>
+		</modExtensions>
+
+    <weaponTags>
+      <li>Gun</li>
+      <li>IndustrialGunAdvanced</li>
+	  <li>IndustrialGun</li>
+	  <li>MWPAR</li>
+	  <li>MWP</li>
+    <li>MWPNATO</li>
+    <li>MWPNEUTRAL</li>
+    <li>MWPINSURGENT</li>
+    </weaponTags>
+
+  </ThingDef>
+  
+  <!-- TR2 INF -->
+<ThingDef ParentName="GOGWeaponGun">
+    <defName>MW19_Gun_TR2_INF_BR</defName>
+    <label>TR2 INF (FN FAL)</label>
+    <description>A classic battle rifle renowned for its widespread service across the world and powerful full-size cartridge. It delivers strong long-range performance and hard-hitting firepower, though its weight and recoil can make sustained fire difficult to control.</description>
+    <graphicData>
+      <texPath>Things/Weapons/Variants/INF/TR2 INF</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1.033</drawSize>
+    </graphicData>
+    <soundInteract>MWP_Interact_TR2</soundInteract>
+	<techLevel>Industrial</techLevel>
+	  <thingCategories>
+    <li>MWP_ThingCategory_BR_INF</li>
+  </thingCategories>
+    <statBases>
+      <WorkToMake>500</WorkToMake>
+      <Mass>5.3</Mass>
+      <AccuracyTouch>0.15</AccuracyTouch>
+      <AccuracyShort>0.45</AccuracyShort>
+      <AccuracyMedium>0.85</AccuracyMedium>
+      <AccuracyLong>0.85</AccuracyLong>
+      <RangedWeapon_Cooldown>1.0</RangedWeapon_Cooldown>
+    </statBases>
+<recipeMaker>
+    <researchPrerequisites>
+	<li>GOG_Research_AdvGasOperations</li>
+  <li>GOG_Research_ACOGs</li>
+</researchPrerequisites>
+  <skillRequirements>
+    <Crafting>6</Crafting>
+  </skillRequirements>
+  <recipeUsers Inherit="False">
+    <li>TableMachining</li>
+    <li>MWP_CraftingTable</li>
+  </recipeUsers>
+</recipeMaker>
+<smeltable>true</smeltable>
+<costList>
+    <Steel>5</Steel>
+    <MW19_Gun_TR2_BR>1</MW19_Gun_TR2_BR>
+    <ComponentIndustrial>1</ComponentIndustrial>
+  </costList>
+
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+		<hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>GOG_762x51_Bullet</defaultProjectile>
+        <warmupTime>1.2</warmupTime>
+        <range>39</range>
+        <burstShotCount>2</burstShotCount>
+        <ticksBetweenBurstShots>10</ticksBetweenBurstShots>
+        <soundCast>MWP_Shot_SemiBR</soundCast>
+        <muzzleFlashScale>8</muzzleFlashScale>
+      </li>
+    </verbs>
+
+    <tools>
+      <li>
+        <label>stock</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>6</power>
+        <cooldownTime>1.2</cooldownTime>
+      </li>
+      <li>
+        <label>barrel</label>
+        <capacities>
+          <li>Poke</li>
+        </capacities>
+        <power>7</power>
+        <cooldownTime>1.3</cooldownTime>
+      </li>
+    </tools>
+                  <equippedStatOffsets>
+  <MoveSpeed>-0.05</MoveSpeed>
+</equippedStatOffsets>
+	<modExtensions>
+			<li Class="MuzzleFlash.MuzzleFlashProps" MayRequire="IssacZhuang.MuzzleFlash">
+				<def>MF_StandardMuzzleFalshTwo</def>
+				<drawSize>(0.6,0.6)</drawSize>
+				<offsets>
+					<li>(0.5,0.064)</li>
+				</offsets>
+			</li>
+		</modExtensions>
+
+    <weaponTags>
+      <li>Gun</li>
+      <li>IndustrialGunAdvanced</li>
+	  <li>IndustrialGun</li>
+	  <li>MWPAR</li>
+	  <li>MWP</li>
+    <li>MWPNATO</li>
+    <li>MWPNEUTRAL</li>
+    <li>MWPINSURGENT</li>
+    </weaponTags>
+
+  </ThingDef>
+  <!-- TR2 CQC -->
+<ThingDef ParentName="GOGWeaponGun">
+    <defName>MW19_Gun_TR2_CQC_BR</defName>
+    <label>TR2 CQC (FN FAL)</label>
+    <description>A classic battle rifle renowned for its widespread service across the world and powerful full-size cartridge. It delivers strong long-range performance and hard-hitting firepower, though its weight and recoil can make sustained fire difficult to control.</description>
+    <graphicData>
+      <texPath>Things/Weapons/Variants/CQC/TR2 CQC</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1</drawSize>
+    </graphicData>
+    <soundInteract>MWP_Interact_TR2</soundInteract>
+	<techLevel>Industrial</techLevel>
+	  <thingCategories>
+    <li>MWP_ThingCategory_BR_CQC</li>
+  </thingCategories>
+    <statBases>
+      <WorkToMake>500</WorkToMake>
+      <Mass>5.3</Mass>
+      <AccuracyTouch>0.3</AccuracyTouch>
+      <AccuracyShort>0.65</AccuracyShort>
+      <AccuracyMedium>0.75</AccuracyMedium>
+      <AccuracyLong>0.65</AccuracyLong>
+      <RangedWeapon_Cooldown>1.0</RangedWeapon_Cooldown>
+    </statBases>
+<recipeMaker>
+    <researchPrerequisites>
+	<li>GOG_Research_AdvGasOperations</li>
+  <li>GOG_Research_Holographics</li>
+</researchPrerequisites>
+  <skillRequirements>
+    <Crafting>6</Crafting>
+  </skillRequirements>
+  <recipeUsers Inherit="False">
+    <li>MWP_CraftingTable</li>
+  </recipeUsers>
+</recipeMaker>
+<smeltable>true</smeltable>
+<costList>
+    <Steel>3</Steel>
+    <MW19_Gun_TR2_BR>1</MW19_Gun_TR2_BR>
+    <ComponentIndustrial>1</ComponentIndustrial>
+  </costList>
+
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+		<hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>GOG_762x51_Bullet</defaultProjectile>
+        <warmupTime>1.2</warmupTime>
+        <range>36</range>
+        <burstShotCount>2</burstShotCount>
+        <ticksBetweenBurstShots>10</ticksBetweenBurstShots>
+        <soundCast>MWP_Shot_SemiBR</soundCast>
+        <muzzleFlashScale>8</muzzleFlashScale>
+      </li>
+    </verbs>
+
+    <tools>
+      <li>
+        <label>stock</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>6</power>
+        <cooldownTime>1.2</cooldownTime>
+      </li>
+      <li>
+        <label>barrel</label>
+        <capacities>
+          <li>Poke</li>
+        </capacities>
+        <power>7</power>
+        <cooldownTime>1.3</cooldownTime>
+      </li>
+    </tools>
+                  <equippedStatOffsets>
+  <MoveSpeed>-0.05</MoveSpeed>
+</equippedStatOffsets>
+	<modExtensions>
+			<li Class="MuzzleFlash.MuzzleFlashProps" MayRequire="IssacZhuang.MuzzleFlash">
+				<def>MF_StandardMuzzleFalshTwo</def>
+				<drawSize>(0.6,0.6)</drawSize>
+				<offsets>
+					<li>(0.5,0.064)</li>
+				</offsets>
+			</li>
+		</modExtensions>
+
+    <weaponTags>
+      <li>Gun</li>
+      <li>IndustrialGunAdvanced</li>
+	  <li>IndustrialGun</li>
+	  <li>MWPAR</li>
+	  <li>MWP</li>
+    <li>MWPNATO</li>
+    <li>MWPNEUTRAL</li>
+    <li>MWPINSURGENT</li>
+    </weaponTags>
+
+  </ThingDef>
+  <!-- TR2 SF -->
+<ThingDef ParentName="GOGWeaponGun">
+    <defName>MW19_Gun_TR2_SF_BR</defName>
+    <label>TR2 SF (FN FAL)</label>
+    <description>A classic battle rifle renowned for its widespread service across the world and powerful full-size cartridge. It delivers strong long-range performance and hard-hitting firepower, though its weight and recoil can make sustained fire difficult to control.</description>
+    <graphicData>
+      <texPath>Things/Weapons/Variants/SF/TR2 SF</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1.048</drawSize>
+    </graphicData>
+    <soundInteract>MWP_Interact_TR2</soundInteract>
+	<techLevel>Industrial</techLevel>
+	  <thingCategories>
+    <li>MWP_ThingCategory_BR_SF</li>
+  </thingCategories>
+    <statBases>
+      <WorkToMake>1000</WorkToMake>
+      <Mass>5.4</Mass>
+      <AccuracyTouch>0.4</AccuracyTouch>
+      <AccuracyShort>0.55</AccuracyShort>
+      <AccuracyMedium>0.7</AccuracyMedium>
+      <AccuracyLong>0.55</AccuracyLong>
+      <RangedWeapon_Cooldown>1.0</RangedWeapon_Cooldown>
+    </statBases>
+<recipeMaker>
+    <researchPrerequisites>
+	<li>GOG_Research_AdvGasOperations</li>
+  <li>GOG_Research_QuickSup</li>
+</researchPrerequisites>
+  <skillRequirements>
+    <Crafting>7</Crafting>
+  </skillRequirements>
+  <recipeUsers Inherit="False">
+    <li>TableMachining</li>
+  </recipeUsers>
+</recipeMaker>
+<smeltable>true</smeltable>
+<costList>
+    <Steel>10</Steel>
+    <MW19_Gun_TR2_BR>1</MW19_Gun_TR2_BR>
+    <ComponentIndustrial>2</ComponentIndustrial>
+  </costList>
+
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+		<hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>GOG_762x51_Bullet</defaultProjectile>
+        <warmupTime>1.2</warmupTime>
+        <range>36</range>
+        <burstShotCount>2</burstShotCount>
+        <ticksBetweenBurstShots>10</ticksBetweenBurstShots>
+        <soundCast>MWP_Shot_SemiBRSup</soundCast>
+        <muzzleFlashScale>8</muzzleFlashScale>
+      </li>
+    </verbs>
+
+    <tools>
+      <li>
+        <label>stock</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>6</power>
+        <cooldownTime>1.2</cooldownTime>
+      </li>
+      <li>
+        <label>barrel</label>
+        <capacities>
+          <li>Poke</li>
+        </capacities>
+        <power>7</power>
+        <cooldownTime>1.3</cooldownTime>
+      </li>
+    </tools>
+                  <equippedStatOffsets>
+  <MoveSpeed>-0.05</MoveSpeed>
+</equippedStatOffsets>
+	<modExtensions>
+			<li Class="MuzzleFlash.MuzzleFlashProps" MayRequire="IssacZhuang.MuzzleFlash">
+				<def>MF_StandardMuzzleFalshTwo</def>
+				<drawSize>(0.6,0.6)</drawSize>
+				<offsets>
+					<li>(0.5,0.064)</li>
+				</offsets>
+			</li>
+		</modExtensions>
+
+    <weaponTags>
+      <li>Gun</li>
+      <li>IndustrialGunAdvanced</li>
+	  <li>IndustrialGun</li>
+	  <li>MWPAR</li>
+	  <li>MWP</li>
+    <li>MWPNATO</li>
+    <li>MWPNEUTRAL</li>
+    <li>MWPINSURGENT</li>
+    </weaponTags>
+
+  </ThingDef>
+  <!-- TR2 THM -->
+<ThingDef ParentName="GOGWeaponGun">
+    <defName>MW19_Gun_TR2_THM_BR</defName>
+    <label>TR2 THM (FN FAL)</label>
+    <description>A classic battle rifle renowned for its widespread service across the world and powerful full-size cartridge. It delivers strong long-range performance and hard-hitting firepower, though its weight and recoil can make sustained fire difficult to control.</description>
+    <graphicData>
+      <texPath>Things/Weapons/Variants/THM/TR2 THM</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1.033</drawSize>
+    </graphicData>
+    <soundInteract>MWP_Interact_TR2</soundInteract>
+	<techLevel>Industrial</techLevel>
+	  <thingCategories>
+    <li>MWP_ThingCategory_BR_THM</li>
+  </thingCategories>
+    <statBases>
+      <WorkToMake>2000</WorkToMake>
+      <Mass>5.4</Mass>
+      <AccuracyTouch>0.1</AccuracyTouch>
+      <AccuracyShort>0.35</AccuracyShort>
+      <AccuracyMedium>0.9</AccuracyMedium>
+      <AccuracyLong>0.85</AccuracyLong>
+      <RangedWeapon_Cooldown>1.0</RangedWeapon_Cooldown>
+    </statBases>
+<recipeMaker>
+    <researchPrerequisites>
+	<li>GOG_Research_AdvGasOperations</li>
+  <li>GOG_Research_THMScopes</li>
+</researchPrerequisites>
+  <skillRequirements>
+    <Crafting>8</Crafting>
+  </skillRequirements>
+  <recipeUsers Inherit="False">
+    <li>MWP_CraftingTable</li>
+  </recipeUsers>
+</recipeMaker>
+<smeltable>true</smeltable>
+<costList>
+    <Steel>10</Steel>
+    <MW19_Gun_TR2_BR>1</MW19_Gun_TR2_BR>
+    <ComponentIndustrial>3</ComponentIndustrial>
+  </costList>
+
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+		<hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>GOG_762x51_Bullet</defaultProjectile>
+        <warmupTime>1.2</warmupTime>
+        <range>37</range>
+        <burstShotCount>2</burstShotCount>
+        <ticksBetweenBurstShots>10</ticksBetweenBurstShots>
+        <soundCast>MWP_Shot_SemiBR</soundCast>
+        <muzzleFlashScale>8</muzzleFlashScale>
+      </li>
+    </verbs>
+
+    <tools>
+      <li>
+        <label>stock</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>6</power>
+        <cooldownTime>1.2</cooldownTime>
+      </li>
+      <li>
+        <label>barrel</label>
+        <capacities>
+          <li>Poke</li>
+        </capacities>
+        <power>7</power>
+        <cooldownTime>1.3</cooldownTime>
+      </li>
+    </tools>
+                  <equippedStatOffsets>
+  <MoveSpeed>-0.05</MoveSpeed>
+</equippedStatOffsets>
+	<modExtensions>
+			<li Class="MuzzleFlash.MuzzleFlashProps" MayRequire="IssacZhuang.MuzzleFlash">
+				<def>MF_StandardMuzzleFalshTwo</def>
+				<drawSize>(0.6,0.6)</drawSize>
+				<offsets>
+					<li>(0.5,0.064)</li>
+				</offsets>
+			</li>
+		</modExtensions>
+
+    <weaponTags>
+      <li>Gun</li>
+      <li>IndustrialGunAdvanced</li>
+	  <li>IndustrialGun</li>
+	  <li>MWPAR</li>
+	  <li>MWP</li>
+    <li>MWPNATO</li>
+    <li>MWPNEUTRAL</li>
+    <li>MWPINSURGENT</li>
+    </weaponTags>
+
+  </ThingDef>
+ 
+  <!-- TR2 SNP -->
+   <ThingDef ParentName="GOGWeaponGun">
+    <defName>MW19_Gun_TR2_SNP_BR</defName>
+    <label>TR2 SNP (FN FAL)</label>
+    <description>A classic battle rifle renowned for its widespread service across the world and powerful full-size cartridge. It delivers strong long-range performance and hard-hitting firepower, though its weight and recoil can make sustained fire difficult to control.</description>
+    <graphicData>
+      <texPath>Things/Weapons/Variants/SNP/TR2 SNP</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1.073</drawSize>
+    </graphicData>
+    <soundInteract>MWP_Interact_TR2</soundInteract>
+	<techLevel>Industrial</techLevel>
+	  <thingCategories>
+    <li>MWP_ThingCategory_BR_SNP</li>
+  </thingCategories>
+    <statBases>
+      <WorkToMake>1000</WorkToMake>
+      <Mass>5.4</Mass>
+      <AccuracyTouch>0.1</AccuracyTouch>
+      <AccuracyShort>0.15</AccuracyShort>
+      <AccuracyMedium>0.85</AccuracyMedium>
+      <AccuracyLong>0.9</AccuracyLong>
+      <RangedWeapon_Cooldown>1.0</RangedWeapon_Cooldown>
+    </statBases>
+<recipeMaker>
+    <researchPrerequisites>
+	<li>GOG_Research_AdvGasOperations</li>
+  <li>GOG_Research_VariScopes</li>
+</researchPrerequisites>
+  <skillRequirements>
+    <Crafting>6</Crafting>
+  </skillRequirements>
+  <recipeUsers Inherit="False">
+    <li>MWP_CraftingTable</li>
+  </recipeUsers>
+</recipeMaker>
+<smeltable>true</smeltable>
+<costList>
+    <Steel>10</Steel>
+    <MW19_Gun_TR2_BR>1</MW19_Gun_TR2_BR>
+    <ComponentIndustrial>1</ComponentIndustrial>
+  </costList>
+
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+		<hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>GOG_762x51_Bullet</defaultProjectile>
+        <warmupTime>1.4</warmupTime>
+        <range>42</range>
+        <burstShotCount>2</burstShotCount>
+        <ticksBetweenBurstShots>10</ticksBetweenBurstShots>
+        <soundCast>MWP_Shot_SemiBR</soundCast>
+        <muzzleFlashScale>8</muzzleFlashScale>
+      </li>
+    </verbs>
+
+    <tools>
+      <li>
+        <label>stock</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>6</power>
+        <cooldownTime>1.2</cooldownTime>
+      </li>
+      <li>
+        <label>barrel</label>
+        <capacities>
+          <li>Poke</li>
+        </capacities>
+        <power>7</power>
+        <cooldownTime>1.3</cooldownTime>
+      </li>
+    </tools>
+                  <equippedStatOffsets>
+  <MoveSpeed>-0.20</MoveSpeed>
+</equippedStatOffsets>
+	<modExtensions>
+			<li Class="MuzzleFlash.MuzzleFlashProps" MayRequire="IssacZhuang.MuzzleFlash">
+				<def>MF_StandardMuzzleFalshTwo</def>
+				<drawSize>(0.6,0.6)</drawSize>
+				<offsets>
+					<li>(0.5,0.064)</li>
+				</offsets>
+			</li>
+		</modExtensions>
+    <weaponTags>
+      <li>Gun</li>
+      <li>IndustrialGunAdvanced</li>
+	  <li>IndustrialGun</li>
+	  <li>MWPAR</li>
+	  <li>MWP</li>
+    <li>MWPNATO</li>
+    <li>MWPNEUTRAL</li>
+    <li>MWPINSURGENT</li>
+    </weaponTags>
+
+  </ThingDef>
+</Defs> 
+
+                                                                         

@@ -1,0 +1,546 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+<!--  5.56 -->
+<ThingDef ParentName="BaseBullet">
+		<defName>GOG_556x45_Bullet</defName>
+		<label>5.56x45mm Bullet</label>
+		<graphicData>
+			<texPath>Things/Projectile/Bullet_Small</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+		</graphicData>
+		<projectile>
+			<damageDef>Bullet</damageDef>
+			<damageAmountBase>11</damageAmountBase>
+			<speed>99</speed>
+			<stoppingPower>1.0</stoppingPower>
+		</projectile>
+	</ThingDef>
+	
+	<!-- 7.62 NATO -->
+	<ThingDef ParentName="BaseBullet">
+		<defName>GOG_762x51_Bullet</defName>
+		<label>7.62x51mm Bullet</label>
+		<graphicData>
+			<texPath>Things/Projectile/Bullet_Big</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+		</graphicData>
+		<projectile>
+			<damageDef>Bullet</damageDef>
+			<damageAmountBase>18</damageAmountBase>
+			<speed>85</speed>
+			<stoppingPower>2</stoppingPower>
+			<armorPenetrationBase>0.20</armorPenetrationBase>
+		</projectile>
+	</ThingDef>
+	
+<!-- 12.7x55 -->
+	<ThingDef ParentName="BaseBullet">
+		<defName>GOG_127x55_Bullet</defName>
+		<label>12.7x55mm Bullet</label>
+		<graphicData>
+			<texPath>Things/Projectile/Bullet_Big</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+		</graphicData>
+		<projectile>
+			<damageDef>Bullet</damageDef>
+			<damageAmountBase>20</damageAmountBase>
+			<speed>55</speed>
+			<stoppingPower>2.5</stoppingPower>
+			<armorPenetrationBase>0.25</armorPenetrationBase>
+		</projectile>
+	</ThingDef>
+	
+	<!-- 7.62 RUS -->
+	<ThingDef ParentName="BaseBullet">
+		<defName>GOG_762x39_Bullet</defName>
+		<label>7.62x39mm Bullet</label>
+		<graphicData>
+			<texPath>Things/Projectile/Bullet_Small</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+		</graphicData>
+		<projectile>
+			<damageDef>Bullet</damageDef>
+			<damageAmountBase>13</damageAmountBase>
+			<speed>66</speed>
+			<stoppingPower>1.5</stoppingPower>
+			<armorPenetrationBase>0.1</armorPenetrationBase>
+		</projectile>
+	</ThingDef>
+	
+	<!--  5.45 -->
+<ThingDef ParentName="BaseBullet">
+  <defName>GOG_545x39_Bullet</defName>
+  <label>5.45x39mm Bullet</label>
+  <graphicData>
+    <texPath>Things/Projectile/Bullet_Small</texPath>
+    <graphicClass>Graphic_Single</graphicClass>
+  </graphicData>
+  <projectile>
+    <damageDef>Bullet</damageDef>
+    <damageAmountBase>10</damageAmountBase>
+    <speed>88</speed>
+    <stoppingPower>3.0</stoppingPower>
+  </projectile>
+  </ThingDef>
+	
+	<!--  9.39 -->
+<ThingDef ParentName="BaseBullet">
+		<defName>GOG_9x39_Bullet</defName>
+		<label>9x39mm Bullet</label>
+		<graphicData>
+			<texPath>Things/Projectile/Bullet_Small</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+		</graphicData>
+		<projectile>
+			<damageDef>Bullet</damageDef>
+			<damageAmountBase>9</damageAmountBase>
+			<speed>88</speed>
+			<stoppingPower>1.0</stoppingPower>
+			</projectile>
+	</ThingDef>
+	
+	<!-- 9mm Parabellum -->
+	<ThingDef ParentName="BaseBullet">
+		<defName>GOG_9mm_Bullet</defName>
+		<label>9mm Bullet</label>
+		<graphicData>
+			<texPath>Things/Projectile/Bullet_Small</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+		</graphicData>
+		<projectile>
+			<damageDef>Bullet</damageDef>
+			<damageAmountBase>9</damageAmountBase>
+			<speed>58</speed>
+			<stoppingPower>0.5</stoppingPower>
+		</projectile>
+	</ThingDef>
+	
+	<!-- 5.7 -->
+		<ThingDef ParentName="BaseBullet">
+		<defName>GOG_57mm_Bullet</defName>
+		<label>5.7x28mm Bullet</label>
+			<graphicData>
+			<texPath>Things/Projectile/Bullet_Small</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+		</graphicData>
+		<projectile>
+			<damageDef>Bullet</damageDef>
+			<damageAmountBase>8</damageAmountBase>
+			<speed>85</speed>
+			<stoppingPower>0.5</stoppingPower>
+			<armorPenetrationBase>0.25</armorPenetrationBase>
+		</projectile>
+	</ThingDef>
+	
+	<!-- 9mm Makarov -->
+	<ThingDef ParentName="BaseBullet">
+		<defName>GOG_9mm_Makarov_Bullet</defName>
+		<label>9mm Makarov Bullet</label>
+		<graphicData>
+			<texPath>Things/Projectile/Bullet_Small</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+		</graphicData>
+		<projectile>
+			<damageDef>Bullet</damageDef>
+			<damageAmountBase>8</damageAmountBase>
+			<speed>56</speed>
+			<stoppingPower>0.5</stoppingPower>
+		</projectile>
+	</ThingDef>
+
+	<!-- 4.6 -->
+	<ThingDef ParentName="BaseBullet">
+		<defName>GOG_46_Bullet</defName>
+		<label>4.6x30mm Bullet</label>
+		<graphicData>
+			<texPath>Things/Projectile/Bullet_Small</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+		</graphicData>
+		<projectile>
+			<damageDef>Bullet</damageDef>
+			<damageAmountBase>7</damageAmountBase>
+			<speed>72</speed>
+			<stoppingPower>0.5</stoppingPower>
+			<armorPenetrationBase>0.25</armorPenetrationBase>
+		</projectile>
+	</ThingDef>
+	
+	<!-- .45 ACP -->
+	
+	<ThingDef ParentName="BaseBullet">
+		<defName>GOG_45ACP_Bullet</defName>
+		<label>.45 ACP Bullet</label>
+		<graphicData>
+			<texPath>Things/Projectile/Bullet_Small</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+		</graphicData>
+		<projectile>
+			<damageDef>Bullet</damageDef>
+			<damageAmountBase>10</damageAmountBase>
+			<speed>55</speed>
+			<stoppingPower>1</stoppingPower>
+         </projectile>
+	</ThingDef>
+		
+	<!-- 9mm FMJ -->
+	<ThingDef ParentName="BaseBullet">
+		<defName>GOG_9mmFMJ_Bullet</defName>
+		<label>9mm FMJ Bullet</label>
+		<graphicData>
+			<texPath>Things/Projectile/Bullet_Small</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+		</graphicData>
+		<projectile>
+			<damageDef>Bullet</damageDef>
+			<damageAmountBase>10</damageAmountBase>
+			<speed>58</speed>
+			<stoppingPower>1</stoppingPower>
+		</projectile>
+	</ThingDef>
+	
+	<!-- .50 AE -->
+	<ThingDef ParentName="BaseBullet">
+		<defName>GOG_50AE_Bullet</defName>
+		<label>.50 AE Bullet</label>
+		<graphicData>
+			<texPath>Things/Projectile/Bullet_Small</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+		</graphicData>
+		<projectile>
+			<damageDef>Bullet</damageDef>
+			<damageAmountBase>17</damageAmountBase>
+			<speed>59</speed>
+			<stoppingPower>1.5</stoppingPower>
+			<armorPenetrationBase>0.2</armorPenetrationBase>
+		</projectile>
+	</ThingDef>
+
+	<!-- 357. Magnum -->
+	<ThingDef ParentName="BaseBullet">
+		<defName>GOG_357Magnum_Bullet</defName>
+		<label>.357 Magnum Bullet</label>
+		<graphicData>
+			<texPath>Things/Projectile/Bullet_Small</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+		</graphicData>
+		<projectile>
+			<damageDef>Bullet</damageDef>
+			<damageAmountBase>12</damageAmountBase>
+			<speed>59</speed>
+			<stoppingPower>1</stoppingPower>
+			<armorPenetrationBase>0.25</armorPenetrationBase>
+		</projectile>
+	</ThingDef>
+	
+	<!-- .338 Norma -->
+	<ThingDef ParentName="BaseBullet">
+		<defName>GOG_338Norma_Bullet</defName>
+		<label>.338 Norma Bullet</label>
+		<graphicData>
+			<texPath>Things/Projectile/Bullet_Big</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+		</graphicData>
+		<projectile>
+			<damageDef>Bullet</damageDef>
+			<damageAmountBase>19</damageAmountBase>
+			<speed>80</speed>
+			<stoppingPower>3.5</stoppingPower>
+			<armorPenetrationBase>0.3</armorPenetrationBase>
+		</projectile>
+	</ThingDef>
+	<!-- 7.62x54 -->
+	<ThingDef ParentName="BaseBullet">
+		<defName>GOG_762x54_Bullet</defName>
+		<label>7.62x54mm Bullet</label>
+		<graphicData>
+			<texPath>Things/Projectile/Bullet_Big</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+		</graphicData>
+		<projectile>
+			<damageDef>Bullet</damageDef>
+			<damageAmountBase>14</damageAmountBase>
+			<speed>78</speed>
+			<stoppingPower>2</stoppingPower>
+			<armorPenetrationBase>0.25</armorPenetrationBase>
+		</projectile>
+		
+		</ThingDef>
+	<!-- 7.92 -->
+	<ThingDef ParentName="BaseBullet">
+		<defName>GOG_792_Bullet</defName>
+		<label>7.92x57mm Bullet</label>
+		<graphicData>
+			<texPath>Things/Projectile/Bullet_Big</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+		</graphicData>
+		<projectile>
+			<damageDef>Bullet</damageDef>
+			<damageAmountBase>20</damageAmountBase>
+			<speed>82</speed>
+			<stoppingPower>2</stoppingPower>
+			<armorPenetrationBase>0.2</armorPenetrationBase>
+		</projectile>
+	</ThingDef>
+	
+	<!-- .300 Winchester -->
+	<ThingDef ParentName="BaseBullet">
+		<defName>GOG_300Winchester_Bullet</defName>
+		<label>.300 Winchester Bullet</label>
+		<graphicData>
+			<texPath>Things/Projectile/Bullet_Big</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+		</graphicData>
+		<projectile>
+			<damageDef>Bullet</damageDef>
+			<damageAmountBase>31</damageAmountBase>
+			<speed>100</speed>
+			<stoppingPower>3</stoppingPower>
+			<armorPenetrationBase>0.25</armorPenetrationBase>
+		</projectile>
+	</ThingDef>
+	
+	<!-- .45-70 -->
+	<ThingDef ParentName="BaseBullet">
+		<defName>GOG_4570_Govt_Bullet</defName>
+		<label>.45-70 Gov't Bullet</label>
+		<graphicData>
+			<texPath>Things/Projectile/Bullet_Big</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+		</graphicData>
+		<projectile>
+			<damageDef>Bullet</damageDef>
+			<damageAmountBase>20</damageAmountBase>
+			<speed>66</speed>
+			<stoppingPower>2</stoppingPower>
+			<armorPenetrationBase>0.15</armorPenetrationBase>
+		</projectile>
+	</ThingDef>
+	
+	<!-- .12.7x99 -->
+	<ThingDef ParentName="BaseBullet">
+		<defName>GOG_127x99_Bullet</defName>
+		<label>12.7x99mm Bullet</label>
+		<graphicData>
+			<texPath>Things/Projectile/Bullet_Big</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+		</graphicData>
+		<projectile>
+			<damageDef>Bullet</damageDef>
+			<damageAmountBase>57</damageAmountBase>
+			<speed>93</speed>
+			<stoppingPower>5</stoppingPower>
+			<armorPenetrationBase>0.38</armorPenetrationBase>
+		</projectile>
+	</ThingDef>
+	
+	<!-- .338 Lapura -->
+	<ThingDef ParentName="BaseBullet">
+		<defName>GOG_338Lapua_Bullet</defName>
+		<label>.338 Lapua Bullet</label>
+		<graphicData>
+			<texPath>Things/Projectile/Bullet_Big</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+		</graphicData>
+		<projectile>
+			<damageDef>Bullet</damageDef>
+			<damageAmountBase>60</damageAmountBase>
+			<speed>92</speed>
+			<stoppingPower>3.5</stoppingPower>
+			<armorPenetrationBase>0.48</armorPenetrationBase>
+		</projectile>
+	</ThingDef>
+	
+	
+	
+	<!-- Crossbow -->
+<ThingDef ParentName="BaseBullet">
+    <defName>GOG_ModBow_Bolt</defName>
+    <label>Crossbow Bolt</label>
+    <graphicData>
+        <texPath>Things/Weapons/Projectile/ModArrow</texPath>
+        <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <projectile>
+        <damageDef>Arrow</damageDef>
+        <damageAmountBase>30</damageAmountBase>
+        <armorPenetrationBase>0.18</armorPenetrationBase>
+        <speed>70</speed>
+    </projectile>
+</ThingDef>
+
+	<!-- .12 Gauge -->
+	<ThingDef ParentName="BaseBullet">
+		<defName>GOG_Gauge_Bullet</defName>
+		<label>.12 Gauge</label>
+		<graphicData>
+			<texPath>Things/Projectile/Bullet_Big</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+		</graphicData>
+		<projectile>
+			<damageDef>Bullet</damageDef>
+			<damageAmountBase>8</damageAmountBase>
+			<speed>55</speed>
+			<stoppingPower>1.5</stoppingPower>
+			<armorPenetrationBase>0.25</armorPenetrationBase>
+		</projectile>
+	</ThingDef>
+	
+	<!-- .12 Slug -->
+	<ThingDef ParentName="BaseBullet">
+		<defName>GOG_Slug_Bullet</defName>
+		<label>.12 Slug</label>
+		<graphicData>
+			<texPath>Things/Projectile/Bullet_Big</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+		</graphicData>
+		<projectile>
+			<damageDef>Bullet</damageDef>
+			<damageAmountBase>55</damageAmountBase>
+			<speed>55</speed>
+			<stoppingPower>2.5</stoppingPower>
+			<armorPenetrationBase>0.45</armorPenetrationBase>
+		</projectile>
+	</ThingDef>
+	
+	<!-- .12 Dragon Breath -->
+	<ThingDef ParentName="BaseBullet">
+		<defName>GOG_DB_Bullet</defName>
+		<label>.12 Dragon Breath</label>
+		<graphicData>
+			<texPath>Things/Weapons/Projectile/DBBullet</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+		</graphicData>
+		<projectile>
+			<damageDef>Bullet</damageDef>
+			<damageAmountBase>6</damageAmountBase>
+			<speed>55</speed>
+			<armorPenetrationBase>0.05</armorPenetrationBase>
+			<extraDamages>
+      <li>
+        <def>Flame</def>
+        <amount>2</amount>
+        <chance>0.9</chance>
+      </li>
+    </extraDamages>
+		</projectile>
+	</ThingDef>
+
+		<!-- .300 Blackout -->
+	<ThingDef ParentName="BaseBullet">
+		<defName>GOG_300BO_Bullet</defName>
+		<label>.300 Blackout Bullet</label>
+		<graphicData>
+			<texPath>Things/Projectile/Bullet_Small</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+		</graphicData>
+		<projectile>
+			<damageDef>Bullet</damageDef>
+			<damageAmountBase>12</damageAmountBase>
+			<speed>50</speed>
+			<stoppingPower>1.8</stoppingPower>
+			<armorPenetrationBase>0.15</armorPenetrationBase>
+		</projectile>
+	</ThingDef>
+
+	<ThingDef ParentName="BaseBullet">
+    <defName>GOG_458_Bullet</defName>
+    <label>.458 SOCOM Bullet</label>
+    <graphicData>
+        <texPath>Things/Projectile/Bullet_Big</texPath>
+        <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <projectile>
+        <damageDef>Bullet</damageDef>
+        <damageAmountBase>24</damageAmountBase>
+        <speed>55</speed>
+        <stoppingPower>3.5</stoppingPower>
+        <armorPenetrationBase>0.22</armorPenetrationBase>
+    </projectile>
+</ThingDef>
+
+<!--  6.8 -->
+<ThingDef ParentName="BaseBullet">
+		<defName>GOG_68_Bullet</defName>
+		<label>6.8mm Bullet</label>
+		<graphicData>
+			<texPath>Things/Projectile/Bullet_Big</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+		</graphicData>
+		<projectile>
+			<damageDef>Bullet</damageDef>
+			<damageAmountBase>20</damageAmountBase>
+			<speed>110</speed>
+			<stoppingPower>2.0</stoppingPower>
+			<armorPenetrationBase>0.25</armorPenetrationBase>
+		</projectile>
+	</ThingDef>
+
+	<!--  .50 BMG -->
+<ThingDef ParentName="BaseBullet">
+		<defName>GOG_50BMG_Bullet</defName>
+		<label>.50 BMG Bullet</label>
+		<graphicData>
+			<texPath>Things/Projectile/Bullet_Big</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+		</graphicData>
+		<projectile>
+			<damageDef>Bullet</damageDef>
+			<damageAmountBase>65</damageAmountBase>
+			<speed>70</speed>
+			<stoppingPower>2.0</stoppingPower>
+			<armorPenetrationBase>0.5</armorPenetrationBase>
+		</projectile>
+	</ThingDef>
+
+	<!--  12.7 x 108 -->
+<ThingDef ParentName="BaseBullet">
+		<defName>GOG_127x108_Bullet</defName>
+		<label>12.7x108 Bullet</label>
+		<graphicData>
+			<texPath>Things/Projectile/Bullet_Big</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+		</graphicData>
+		<projectile>
+			<damageDef>Bullet</damageDef>
+			<damageAmountBase>70</damageAmountBase>
+			<speed>60</speed>
+			<stoppingPower>2.5</stoppingPower>
+			<armorPenetrationBase>0.6</armorPenetrationBase>
+		</projectile>
+	</ThingDef>
+
+		<!--  .408 CheyTec -->
+<ThingDef ParentName="BaseBullet">
+		<defName>GOG_408CheyTec_Bullet</defName>
+		<label>.408 CheyTec Bullet</label>
+		<graphicData>
+			<texPath>Things/Projectile/Bullet_Big</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+		</graphicData>
+		<projectile>
+			<damageDef>Bullet</damageDef>
+			<damageAmountBase>68</damageAmountBase>
+			<speed>120</speed>
+			<stoppingPower>2.0</stoppingPower>
+			<armorPenetrationBase>0.55</armorPenetrationBase>
+		</projectile>
+	</ThingDef>
+
+			<!--  .300 Magnum -->
+<ThingDef ParentName="BaseBullet">
+		<defName>GOG_300Magnum_Bullet</defName>
+		<label>.300 Magnum Bullet</label>
+		<graphicData>
+			<texPath>Things/Projectile/Bullet_Big</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+		</graphicData>
+		<projectile>
+			<damageDef>Bullet</damageDef>
+			<damageAmountBase>50</damageAmountBase>
+			<speed>110</speed>
+			<stoppingPower>2.0</stoppingPower>
+			<armorPenetrationBase>0.45</armorPenetrationBase>
+		</projectile>
+	</ThingDef>
+	
+	</Defs>

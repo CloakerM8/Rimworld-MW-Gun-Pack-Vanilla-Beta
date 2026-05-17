@@ -1,0 +1,4927 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+                                                                                       <!-- MW2 2022 -->
+  
+                                                                           <!-- Barrett MRAD, MCPR-300 -->
+	<ThingDef ParentName="GOGWeaponGun">
+    <defName>MW2_Gun_MCPR300_SR</defName>
+    <label>MCPR-300 (Barrett MRAD)</label>
+    <description>A precision rifle built around a modular system that allows quick caliber changes and configuration adjustments. Its design focuses on adaptability and repeatable accuracy, supporting long-range engagements across varying conditions and mission requirements.</description>
+    <graphicData>
+      <texPath>Things/Weapons/MCPR 300</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1.098</drawSize>
+    </graphicData>
+    <soundInteract>MWP_Interact_MCPR300</soundInteract>
+	<techLevel>Industrial</techLevel>
+	  <thingCategories>
+    <li>MWP_ThingCategory_SR_STK</li>
+  </thingCategories>
+    <statBases>
+      <WorkToMake>52000</WorkToMake>
+      <Mass>5.6</Mass>
+      <AccuracyTouch>0.2</AccuracyTouch>
+      <AccuracyShort>0.4</AccuracyShort>
+      <AccuracyMedium>0.7</AccuracyMedium>
+      <AccuracyLong>0.7</AccuracyLong>
+      <RangedWeapon_Cooldown>1.5</RangedWeapon_Cooldown>
+    </statBases>
+<recipeMaker>
+    <researchPrerequisites>
+<li>GOG_Research_AntiMaterial</li>
+</researchPrerequisites>
+  <skillRequirements>
+    <Crafting>10</Crafting>
+  </skillRequirements>
+  <recipeUsers Inherit="False">
+    <li>TableMachining</li>
+  </recipeUsers>
+</recipeMaker>
+<smeltable>true</smeltable>
+<costList>
+    <Steel>65</Steel>
+    <Chemfuel>20</Chemfuel>
+    <ComponentIndustrial>8</ComponentIndustrial>
+  </costList>
+
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+		<hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>GOG_300Magnum_Bullet</defaultProjectile>
+        <warmupTime>4.0</warmupTime>
+        <range>38</range>
+        <burstShotCount>1</burstShotCount>
+        <ticksBetweenBurstShots>1</ticksBetweenBurstShots>
+        <soundCast>MWP_Shot_MCPR300</soundCast>
+        <muzzleFlashScale>8</muzzleFlashScale>
+      </li>
+    </verbs>
+
+    <tools>
+      <li>
+        <label>stock</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>6</power>
+        <cooldownTime>1.2</cooldownTime>
+      </li>
+      <li>
+        <label>barrel</label>
+        <capacities>
+          <li>Poke</li>
+        </capacities>
+        <power>7</power>
+        <cooldownTime>1.3</cooldownTime>
+      </li>
+    </tools>
+	<modExtensions>
+			<li Class="MuzzleFlash.MuzzleFlashProps" MayRequire="IssacZhuang.MuzzleFlash">
+				<def>MF_StandardMuzzleFalshThree</def>
+				<drawSize>(0.6,0.6)</drawSize>
+				<offsets>
+					<li>(0.50,0.026)</li>
+				</offsets>
+			</li>
+		</modExtensions>
+                  <equippedStatOffsets>
+  <MoveSpeed>-0.15</MoveSpeed>
+</equippedStatOffsets>
+
+    <weaponTags>
+      <li>SniperRifle</li>
+      <li>IndustrialGunAdvanced</li>
+	  <li>IndustrialGun</li>
+	  <li>MWPSR</li>
+	  <li>MWP</li>
+    <li>MWPUSA</li>
+    <li>MWPUKR</li>
+    <li>MWPUK</li>
+    <li>MWPISL</li>
+    <li>MWPNATO</li>
+    </weaponTags>
+
+  </ThingDef>		
+															  													  
+  <!-- MCPR-300 INF -->
+  <ThingDef ParentName="GOGWeaponGun">
+    <defName>MW2_Gun_MCPR300_INF_SR</defName>
+    <label>MCPR-300 INF (Barrett MRAD)</label>
+    <description>A precision rifle built around a modular system that allows quick caliber changes and configuration adjustments. Its design focuses on adaptability and repeatable accuracy, supporting long-range engagements across varying conditions and mission requirements. INF stands for Infantry. This variant represents the standardise weapon used by a soldier. It's good in build and good at medium to long range.</description>
+    <graphicData>
+      <texPath>Things/Weapons/Variants/INF/MCPR 300 INF</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1.098</drawSize>
+    </graphicData>
+    <soundInteract>MWP_Interact_MCPR300</soundInteract>
+	<techLevel>Industrial</techLevel>
+	  <thingCategories>
+    <li>MWP_ThingCategory_SR_INF</li>
+  </thingCategories>
+    <statBases>
+      <WorkToMake>500</WorkToMake>
+      <Mass>5.6</Mass>
+      <AccuracyTouch>0.15</AccuracyTouch>
+      <AccuracyShort>0.4</AccuracyShort>
+      <AccuracyMedium>0.8</AccuracyMedium>
+      <AccuracyLong>0.8</AccuracyLong>
+      <RangedWeapon_Cooldown>1.5</RangedWeapon_Cooldown>
+    </statBases>
+<recipeMaker>
+    <researchPrerequisites>
+<li>GOG_Research_AntiMaterial</li>
+<li>GOG_Research_VariScopes</li>
+</researchPrerequisites>
+  <skillRequirements>
+    <Crafting>10</Crafting>
+  </skillRequirements>
+  <recipeUsers Inherit="False">
+    <li>TableMachining</li>
+    <li>MWP_CraftingTable</li>
+  </recipeUsers>
+</recipeMaker>
+<smeltable>true</smeltable>
+<costList>
+    <Steel>5</Steel>
+    <MW2_Gun_MCPR300_SR>1</MW2_Gun_MCPR300_SR>
+    <ComponentIndustrial>1</ComponentIndustrial>
+  </costList>
+
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+		<hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>GOG_300Magnum_Bullet</defaultProjectile>
+        <warmupTime>4.0</warmupTime>
+        <range>43</range>
+        <burstShotCount>1</burstShotCount>
+        <ticksBetweenBurstShots>1</ticksBetweenBurstShots>
+        <soundCast>MWP_Shot_MCPR300</soundCast>
+        <muzzleFlashScale>8</muzzleFlashScale>
+      </li>
+    </verbs>
+
+    <tools>
+      <li>
+        <label>stock</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>6</power>
+        <cooldownTime>1.2</cooldownTime>
+      </li>
+      <li>
+        <label>barrel</label>
+        <capacities>
+          <li>Poke</li>
+        </capacities>
+        <power>7</power>
+        <cooldownTime>1.3</cooldownTime>
+      </li>
+    </tools>
+	<modExtensions>
+			<li Class="MuzzleFlash.MuzzleFlashProps" MayRequire="IssacZhuang.MuzzleFlash">
+				<def>MF_StandardMuzzleFalshThree</def>
+				<drawSize>(0.6,0.6)</drawSize>
+				<offsets>
+					<li>(0.50,0.026)</li>
+				</offsets>
+			</li>
+		</modExtensions>
+                      <equippedStatOffsets>
+  <MoveSpeed>-0.15</MoveSpeed>
+</equippedStatOffsets>
+
+    <weaponTags>
+      <li>SniperRifle</li>
+      <li>IndustrialGunAdvanced</li>
+	  <li>IndustrialGun</li>
+	  <li>MWPSR</li>
+	  <li>MWP</li>
+    <li>MWPUSA</li>
+    <li>MWPUKR</li>
+    <li>MWPUK</li>
+    <li>MWPISL</li>
+    <li>MWPNATO</li>
+    </weaponTags>
+
+  </ThingDef>	
+  <!-- MCPR-300  CQC -->
+  <ThingDef ParentName="GOGWeaponGun">
+    <defName>MW2_Gun_MCPR300_CQC_SR</defName>
+    <label>MCPR-300 CQC (Barrett MRAD)</label>
+    <description>A precision rifle built around a modular system that allows quick caliber changes and configuration adjustments. Its design focuses on adaptability and repeatable accuracy, supporting long-range engagements across varying conditions and mission requirements. CQC stands for Close Quaters Combat. This variant is designed for upclose encounters like room clearing and urban warfare. Sacrifices long range for better short range accuracy.</description>
+    <graphicData>
+      <texPath>Things/Weapons/Variants/CQC/MCPR 300 CQC</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1.098</drawSize>
+    </graphicData>
+    <soundInteract>MWP_Interact_MCPR300</soundInteract>
+	<techLevel>Industrial</techLevel>
+	  <thingCategories>
+    <li>MWP_ThingCategory_SR_CQC</li>
+  </thingCategories>
+    <statBases>
+      <WorkToMake>500</WorkToMake>
+      <Mass>5.6</Mass>
+      <AccuracyTouch>0.3</AccuracyTouch>
+      <AccuracyShort>0.6</AccuracyShort>
+      <AccuracyMedium>0.7</AccuracyMedium>
+      <AccuracyLong>0.6</AccuracyLong>
+      <RangedWeapon_Cooldown>1.5</RangedWeapon_Cooldown>
+    </statBases>
+<recipeMaker>
+    <researchPrerequisites>
+<li>GOG_Research_AntiMaterial</li>
+<li>GOG_Research_ACOGs</li>
+</researchPrerequisites>
+  <skillRequirements>
+    <Crafting>10</Crafting>
+  </skillRequirements>
+  <recipeUsers Inherit="False">
+    <li>MWP_CraftingTable</li>
+  </recipeUsers>
+</recipeMaker>
+<smeltable>true</smeltable>
+<costList>
+    <Steel>3</Steel>
+    <MW2_Gun_MCPR300_SR>1</MW2_Gun_MCPR300_SR>
+    <ComponentIndustrial>1</ComponentIndustrial>
+  </costList>
+
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+		<hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>GOG_300Magnum_Bullet</defaultProjectile>
+        <warmupTime>4.0</warmupTime>
+        <range>40</range>
+        <burstShotCount>1</burstShotCount>
+        <ticksBetweenBurstShots>1</ticksBetweenBurstShots>
+        <soundCast>MWP_Shot_MCPR300</soundCast>
+        <muzzleFlashScale>8</muzzleFlashScale>
+      </li>
+    </verbs>
+
+    <tools>
+      <li>
+        <label>stock</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>6</power>
+        <cooldownTime>1.2</cooldownTime>
+      </li>
+      <li>
+        <label>barrel</label>
+        <capacities>
+          <li>Poke</li>
+        </capacities>
+        <power>7</power>
+        <cooldownTime>1.3</cooldownTime>
+      </li>
+    </tools>
+	<modExtensions>
+			<li Class="MuzzleFlash.MuzzleFlashProps" MayRequire="IssacZhuang.MuzzleFlash">
+				<def>MF_StandardMuzzleFalshThree</def>
+				<drawSize>(0.6,0.6)</drawSize>
+				<offsets>
+					<li>(0.50,0.026)</li>
+				</offsets>
+			</li>
+		</modExtensions>
+                      <equippedStatOffsets>
+  <MoveSpeed>-0.15</MoveSpeed>
+</equippedStatOffsets>
+
+    <weaponTags>
+      <li>SniperRifle</li>
+      <li>IndustrialGunAdvanced</li>
+	  <li>IndustrialGun</li>
+	  <li>MWPSR</li>
+	  <li>MWP</li>
+    <li>MWPUSA</li>
+    <li>MWPUKR</li>
+    <li>MWPUK</li>
+    <li>MWPISL</li>
+    <li>MWPNATO</li>
+    </weaponTags>
+
+  </ThingDef>		
+  <!-- MCPR-300  SF -->
+<ThingDef ParentName="GOGWeaponGun">
+    <defName>MW2_Gun_MCPR300_SF_SR</defName>
+    <label>MCPR-300 SF (Barrett MRAD)</label>
+    <description>A precision rifle built around a modular system that allows quick caliber changes and configuration adjustments. Its design focuses on adaptability and repeatable accuracy, supporting long-range engagements across varying conditions and mission requirements.</description>
+    <graphicData>
+      <texPath>Things/Weapons/Variants/SF/MCPR 300 SF</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1.188</drawSize>
+    </graphicData>
+    <soundInteract>MWP_Interact_MCPR300</soundInteract>
+	<techLevel>Industrial</techLevel>
+	  <thingCategories>
+    <li>MWP_ThingCategory_SR_SF</li>
+  </thingCategories>
+    <statBases>
+      <WorkToMake>1000</WorkToMake>
+      <Mass>5.7</Mass>
+      <AccuracyTouch>0.4</AccuracyTouch>
+      <AccuracyShort>0.5</AccuracyShort>
+      <AccuracyMedium>0.65</AccuracyMedium>
+      <AccuracyLong>0.5</AccuracyLong>
+      <RangedWeapon_Cooldown>1.5</RangedWeapon_Cooldown>
+    </statBases>
+<recipeMaker>
+    <researchPrerequisites>
+<li>GOG_Research_AntiMaterial</li>
+<li>GOG_Research_QuickSup</li>
+</researchPrerequisites>
+  <skillRequirements>
+    <Crafting>10</Crafting>
+  </skillRequirements>
+  <recipeUsers Inherit="False">
+    <li>MWP_CraftingTable</li>
+  </recipeUsers>
+</recipeMaker>
+<smeltable>true</smeltable>
+<costList>
+    <Steel>10</Steel>
+    <MW2_Gun_MCPR300_SR>1</MW2_Gun_MCPR300_SR>
+    <ComponentIndustrial>2</ComponentIndustrial>
+  </costList>
+
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+		<hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>GOG_300Magnum_Bullet</defaultProjectile>
+        <warmupTime>4.0</warmupTime>
+        <range>40</range>
+        <burstShotCount>1</burstShotCount>
+        <ticksBetweenBurstShots>1</ticksBetweenBurstShots>
+        <soundCast>MWP_Shot_MCPR300_Sup</soundCast>
+        <muzzleFlashScale>8</muzzleFlashScale>
+      </li>
+    </verbs>
+
+    <tools>
+      <li>
+        <label>stock</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>6</power>
+        <cooldownTime>1.2</cooldownTime>
+      </li>
+      <li>
+        <label>barrel</label>
+        <capacities>
+          <li>Poke</li>
+        </capacities>
+        <power>7</power>
+        <cooldownTime>1.3</cooldownTime>
+      </li>
+    </tools>
+                      <equippedStatOffsets>
+  <MoveSpeed>-0.15</MoveSpeed>
+</equippedStatOffsets>
+
+    <weaponTags>
+      <li>SniperRifle</li>
+      <li>IndustrialGunAdvanced</li>
+	  <li>IndustrialGun</li>
+	  <li>MWPSR</li>
+	  <li>MWP</li>
+    <li>MWPUSAStealth</li>
+    <li>MWPUKRStealth</li>
+    <li>MWPUKStealth</li>
+    <li>MWPISLStealth</li>
+    <li>MWPNATOStealth</li>
+    </weaponTags>
+
+  </ThingDef>		
+  <!-- MCPR-300  THM -->
+<ThingDef ParentName="GOGWeaponGun">
+    <defName>MW2_Gun_MCPR300_THM_SR</defName>
+    <label>MCPR-300 THM (Barrett MRAD)</label>
+    <description>A precision rifle built around a modular system that allows quick caliber changes and configuration adjustments. Its design focuses on adaptability and repeatable accuracy, supporting long-range engagements across varying conditions and mission requirements.</description>
+    <graphicData>
+      <texPath>Things/Weapons/Variants/THM/MCPR 300 THM</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1.098</drawSize>
+    </graphicData>
+    <soundInteract>MWP_Interact_MCPR300</soundInteract>
+	<techLevel>Industrial</techLevel>
+	  <thingCategories>
+    <li>MWP_ThingCategory_SR_THM</li>
+  </thingCategories>
+    <statBases>
+      <WorkToMake>2000</WorkToMake>
+      <Mass>5.6</Mass>
+      <AccuracyTouch>0.1</AccuracyTouch>
+      <AccuracyShort>0.3</AccuracyShort>
+      <AccuracyMedium>0.9</AccuracyMedium>
+      <AccuracyLong>0.75</AccuracyLong>
+      <RangedWeapon_Cooldown>1.5</RangedWeapon_Cooldown>
+    </statBases>
+<recipeMaker>
+    <researchPrerequisites>
+<li>GOG_Research_AntiMaterial</li>
+<li>GOG_Research_THMScopes</li>
+</researchPrerequisites>
+  <skillRequirements>
+    <Crafting>10</Crafting>
+  </skillRequirements>
+  <recipeUsers Inherit="False">
+    <li>MWP_CraftingTable</li>
+  </recipeUsers>
+</recipeMaker>
+<smeltable>true</smeltable>
+<costList>
+    <Steel>10</Steel>
+    <MW2_Gun_MCPR300_SR>1</MW2_Gun_MCPR300_SR>
+    <ComponentIndustrial>3</ComponentIndustrial>
+  </costList>
+
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+		<hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>GOG_300Magnum_Bullet</defaultProjectile>
+        <warmupTime>4.0</warmupTime>
+        <range>40</range>
+        <burstShotCount>1</burstShotCount>
+        <ticksBetweenBurstShots>1</ticksBetweenBurstShots>
+        <soundCast>MWP_Shot_MCPR300</soundCast>
+        <muzzleFlashScale>8</muzzleFlashScale>
+      </li>
+    </verbs>
+
+    <tools>
+      <li>
+        <label>stock</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>6</power>
+        <cooldownTime>1.2</cooldownTime>
+      </li>
+      <li>
+        <label>barrel</label>
+        <capacities>
+          <li>Poke</li>
+        </capacities>
+        <power>7</power>
+        <cooldownTime>1.3</cooldownTime>
+      </li>
+    </tools>
+                      <equippedStatOffsets>
+  <MoveSpeed>-0.15</MoveSpeed>
+</equippedStatOffsets>
+	<modExtensions>
+			<li Class="MuzzleFlash.MuzzleFlashProps" MayRequire="IssacZhuang.MuzzleFlash">
+				<def>MF_StandardMuzzleFalshThree</def>
+				<drawSize>(0.6,0.6)</drawSize>
+				<offsets>
+					<li>(0.50,0.026)</li>
+				</offsets>
+			</li>
+		</modExtensions>
+
+    <weaponTags>
+      <li>SniperRifle</li>
+      <li>IndustrialGunAdvanced</li>
+	  <li>IndustrialGun</li>
+	  <li>MWPDMR</li>
+	  <li>MWP</li>
+    <li>MWPUSA</li>
+    <li>MWPUKR</li>
+    <li>MWPUK</li>
+    <li>MWPISL</li>
+    <li>MWPNATO</li>
+    </weaponTags>
+
+  </ThingDef>		
+  <!-- MCPR-300  RF -->
+<ThingDef ParentName="GOGWeaponGun">
+    <defName>MW2_Gun_MCPR300_RF_SR</defName>
+    <label>MCPR-300 RF (Barrett MRAD)</label>
+    <description>A precision rifle built around a modular system that allows quick caliber changes and configuration adjustments. Its design focuses on adaptability and repeatable accuracy, supporting long-range engagements across varying conditions and mission requirements. RF stands for Range Finder. This variant adds a Range Finding Device on the Scope that lase down a target and gives a range making for quicker target acquisition and better accuracy at the cost of... Cost.</description>
+    <graphicData>
+      <texPath>Things/Weapons/Variants/RF/MCPR 300 RF</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1.098</drawSize>
+    </graphicData>
+    <soundInteract>MWP_Interact_MCPR300</soundInteract>
+	<techLevel>Industrial</techLevel>
+	  <thingCategories>
+    <li>MWP_ThingCategory_SR_RF</li>
+  </thingCategories>
+    <statBases>
+      <WorkToMake>500</WorkToMake>
+      <Mass>5.7</Mass>
+      <AccuracyTouch>0.1</AccuracyTouch>
+      <AccuracyShort>0.2</AccuracyShort>
+      <AccuracyMedium>0.9</AccuracyMedium>
+      <AccuracyLong>0.9</AccuracyLong>
+      <RangedWeapon_Cooldown>1.5</RangedWeapon_Cooldown>
+    </statBases>
+<recipeMaker>
+    <researchPrerequisites>
+<li>GOG_Research_AntiMaterial</li>
+<li>GOG_Research_RangeFinders</li>
+</researchPrerequisites>
+  <skillRequirements>
+    <Crafting>10</Crafting>
+  </skillRequirements>
+  <recipeUsers Inherit="False">
+    <li>MWP_CraftingTable</li>
+  </recipeUsers>
+</recipeMaker>
+<smeltable>true</smeltable>
+<costList>
+    <Steel>10</Steel>
+    <MW2_Gun_MCPR300_SNP_SR>1</MW2_Gun_MCPR300_SNP_SR>
+    <ComponentIndustrial>3</ComponentIndustrial>
+  </costList>
+
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+		<hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>GOG_300Magnum_Bullet</defaultProjectile>
+        <warmupTime>3.8</warmupTime>
+        <range>47</range>
+        <burstShotCount>1</burstShotCount>
+        <ticksBetweenBurstShots>1</ticksBetweenBurstShots>
+        <soundCast>MWP_Shot_MCPR300</soundCast>
+        <muzzleFlashScale>8</muzzleFlashScale>
+      </li>
+    </verbs>
+
+    <tools>
+      <li>
+        <label>stock</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>6</power>
+        <cooldownTime>1.2</cooldownTime>
+      </li>
+      <li>
+        <label>barrel</label>
+        <capacities>
+          <li>Poke</li>
+        </capacities>
+        <power>7</power>
+        <cooldownTime>1.3</cooldownTime>
+      </li>
+    </tools>
+                      <equippedStatOffsets>
+  <MoveSpeed>-0.30</MoveSpeed>
+</equippedStatOffsets>
+	<modExtensions>
+			<li Class="MuzzleFlash.MuzzleFlashProps" MayRequire="IssacZhuang.MuzzleFlash">
+				<def>MF_StandardMuzzleFalshThree</def>
+				<drawSize>(0.6,0.6)</drawSize>
+				<offsets>
+					<li>(0.50,0.026)</li>
+				</offsets>
+			</li>
+		</modExtensions>
+
+    <weaponTags>
+      <li>SniperRifle</li>
+      <li>IndustrialGunAdvanced</li>
+	  <li>IndustrialGun</li>
+	  <li>MWPDMR</li>
+	  <li>MWP</li>
+    <li>MWPUSA</li>
+    <li>MWPUKR</li>
+    <li>MWPUK</li>
+    <li>MWPISL</li>
+    <li>MWPNATO</li>
+    </weaponTags>
+
+  </ThingDef>		
+  <!-- MCPR-300 SNP -->														  
+ <ThingDef ParentName="GOGWeaponGun">
+    <defName>MW2_Gun_MCPR300_SNP_SR</defName>
+    <label>MCPR-300 SNP (Barrett MRAD)</label>
+    <description>A precision rifle built around a modular system that allows quick caliber changes and configuration adjustments. Its design focuses on adaptability and repeatable accuracy, supporting long-range engagements across varying conditions and mission requirements. SNP stands for Sniper. Now you may be asking. Why is there a sniper variant when the thing is already a sniper? You still have to put a scope on otherwise it is just a regular rifle. This variants places a highpowered scope ontop of the weapon that excels at long range.</description>
+    <graphicData>
+      <texPath>Things/Weapons/Variants/SNP/MCPR 300 SNP</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1.098</drawSize>
+    </graphicData>
+    <soundInteract>MWP_Interact_MCPR300</soundInteract>
+	<techLevel>Industrial</techLevel>
+	  <thingCategories>
+    <li>MWP_ThingCategory_SR_SNP</li>
+  </thingCategories>
+    <statBases>
+      <WorkToMake>1000</WorkToMake>
+      <Mass>5.6</Mass>
+      <AccuracyTouch>0.1</AccuracyTouch>
+      <AccuracyShort>0.1</AccuracyShort>
+      <AccuracyMedium>0.85</AccuracyMedium>
+      <AccuracyLong>0.9</AccuracyLong>
+      <RangedWeapon_Cooldown>1.5</RangedWeapon_Cooldown>
+    </statBases>
+<recipeMaker>
+    <researchPrerequisites>
+<li>GOG_Research_AntiMaterial</li>
+</researchPrerequisites>
+  <skillRequirements>
+    <Crafting>10</Crafting>
+  </skillRequirements>
+  <recipeUsers Inherit="False">
+    <li>TableMachining</li>
+    <li>MWP_CraftingTable</li>
+  </recipeUsers>
+</recipeMaker>
+<smeltable>true</smeltable>
+<costList>
+    <Steel>10</Steel>
+    <MW2_Gun_MCPR300_SR>1</MW2_Gun_MCPR300_SR>
+    <ComponentIndustrial>1</ComponentIndustrial>
+  </costList>
+
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+		<hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>GOG_300Magnum_Bullet</defaultProjectile>
+        <warmupTime>4.2</warmupTime>
+        <range>46</range>
+        <burstShotCount>1</burstShotCount>
+        <ticksBetweenBurstShots>1</ticksBetweenBurstShots>
+        <soundCast>MWP_Shot_MCPR300</soundCast>
+        <muzzleFlashScale>8</muzzleFlashScale>
+      </li>
+    </verbs>
+
+    <tools>
+      <li>
+        <label>stock</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>6</power>
+        <cooldownTime>1.2</cooldownTime>
+      </li>
+      <li>
+        <label>barrel</label>
+        <capacities>
+          <li>Poke</li>
+        </capacities>
+        <power>7</power>
+        <cooldownTime>1.3</cooldownTime>
+      </li>
+    </tools>
+                      <equippedStatOffsets>
+  <MoveSpeed>-0.30</MoveSpeed>
+</equippedStatOffsets>
+	<modExtensions>
+			<li Class="MuzzleFlash.MuzzleFlashProps" MayRequire="IssacZhuang.MuzzleFlash">
+				<def>MF_StandardMuzzleFalshThree</def>
+				<drawSize>(0.6,0.6)</drawSize>
+				<offsets>
+					<li>(0.50,0.026)</li>
+				</offsets>
+			</li>
+		</modExtensions>
+
+    <weaponTags>
+      <li>SniperRifle</li>
+      <li>IndustrialGunAdvanced</li>
+	  <li>IndustrialGun</li>
+	  <li>MWPDMR</li>
+	  <li>MWP</li>
+    <li>MWPUSA</li>
+    <li>MWPUKR</li>
+    <li>MWPUK</li>
+    <li>MWPISL</li>
+    <li>MWPNATO</li>
+    </weaponTags>
+
+  </ThingDef>		
+  
+                                                                           <!-- GM6 Lynx, Siginal 50  -->
+		<ThingDef ParentName="GOGWeaponGun">
+    <defName>MW2_Gun_Siginal50_SR</defName>
+    <label>Siginal 50 (GM6 Lynx)</label>
+    <description>A semi-automatic anti-materiel rifle built with a distinctive recoil system that moves the barrel during firing to absorb force. This design reduces felt recoil while maintaining the power needed to engage distant targets and hardened equipment.</description>
+    <graphicData>
+      <texPath>Things/Weapons/Siginal 50</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1.063</drawSize>
+    </graphicData>
+    <soundInteract>MWP_Interact_Siginal50</soundInteract>
+	<techLevel>Industrial</techLevel>
+	  <thingCategories>
+    <li>MWP_ThingCategory_SR_STK</li>
+  </thingCategories>
+    <statBases>
+      <WorkToMake>54500</WorkToMake>
+      <Mass>6.2</Mass>
+      <AccuracyTouch>0.1</AccuracyTouch>
+      <AccuracyShort>0.3</AccuracyShort>
+      <AccuracyMedium>0.6</AccuracyMedium>
+      <AccuracyLong>0.8</AccuracyLong>
+      <RangedWeapon_Cooldown>1.2</RangedWeapon_Cooldown>
+    </statBases>
+<recipeMaker>
+    <researchPrerequisites>
+<li>GOG_Research_AntiMaterial</li>
+</researchPrerequisites>
+  <skillRequirements>
+    <Crafting>10</Crafting>
+  </skillRequirements>
+  <recipeUsers Inherit="False">
+    <li>TableMachining</li>
+  </recipeUsers>
+</recipeMaker>
+<smeltable>true</smeltable>
+<costList>
+    <Steel>65</Steel>
+    <Chemfuel>20</Chemfuel>
+    <ComponentIndustrial>8</ComponentIndustrial>
+  </costList>
+
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+		<hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>GOG_127x108_Bullet</defaultProjectile>
+        <warmupTime>4.0</warmupTime>
+        <range>40</range>
+        <burstShotCount>1</burstShotCount>
+        <ticksBetweenBurstShots>1</ticksBetweenBurstShots>
+        <soundCast>MWP_Shot_Siginal50</soundCast>
+        <muzzleFlashScale>8</muzzleFlashScale>
+      </li>
+    </verbs>
+
+    <tools>
+      <li>
+        <label>stock</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>6</power>
+        <cooldownTime>1.2</cooldownTime>
+      </li>
+      <li>
+        <label>barrel</label>
+        <capacities>
+          <li>Poke</li>
+        </capacities>
+        <power>7</power>
+        <cooldownTime>1.3</cooldownTime>
+      </li>
+    </tools>
+	<modExtensions>
+			<li Class="MuzzleFlash.MuzzleFlashProps" MayRequire="IssacZhuang.MuzzleFlash">
+				<def>MF_StandardMuzzleFalshThree</def>
+				<drawSize>(0.6,0.6)</drawSize>
+				<offsets>
+					<li>(0.50,0.07)</li>
+				</offsets>
+			</li>
+		</modExtensions>
+                  <equippedStatOffsets>
+  <MoveSpeed>-0.20</MoveSpeed>
+</equippedStatOffsets>
+
+    <weaponTags>
+      <li>SniperRifle</li>
+      <li>IndustrialGunAdvanced</li>
+	  <li>IndustrialGun</li>
+	  <li>MWPSR</li>
+	  <li>MWP</li>
+    <li>MWPNEUTRAL</li>
+    <li>MWPNATO</li>
+    </weaponTags>
+
+  </ThingDef>															  
+															  
+															  
+  <!-- Siginal 50 INF -->
+  	<ThingDef ParentName="GOGWeaponGun">
+    <defName>MW2_Gun_Siginal50_INF_SR</defName>
+    <label>Siginal 50 INF (GM6 Lynx)</label>
+    <description>A semi-automatic anti-materiel rifle built with a distinctive recoil system that moves the barrel during firing to absorb force. This design reduces felt recoil while maintaining the power needed to engage distant targets and hardened equipment. INF stands for Infantry. This variant represents the standardise weapon used by a soldier. It's good in build and good at medium to long range. INF stands for Infantry. This variant represents the standardise weapon used by a soldier. It's good in build and good at medium to long range.</description>
+    <graphicData>
+      <texPath>Things/Weapons/Variants/INF/Siginal 50 INF</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1.063</drawSize>
+    </graphicData>
+    <soundInteract>MWP_Interact_Siginal50</soundInteract>
+	<techLevel>Industrial</techLevel>
+	  <thingCategories>
+    <li>MWP_ThingCategory_SR_INF</li>
+  </thingCategories>
+    <statBases>
+      <WorkToMake>500</WorkToMake>
+      <Mass>6.2</Mass>
+      <AccuracyTouch>0.1</AccuracyTouch>
+      <AccuracyShort>0.3</AccuracyShort>
+      <AccuracyMedium>0.7</AccuracyMedium>
+      <AccuracyLong>0.85</AccuracyLong>
+      <RangedWeapon_Cooldown>1.2</RangedWeapon_Cooldown>
+    </statBases>
+<recipeMaker>
+    <researchPrerequisites>
+<li>GOG_Research_AntiMaterial</li>
+</researchPrerequisites>
+  <skillRequirements>
+    <Crafting>10</Crafting>
+  </skillRequirements>
+  <recipeUsers Inherit="False">
+    <li>TableMachining</li>
+  </recipeUsers>
+</recipeMaker>
+<smeltable>true</smeltable>
+<costList>
+    <Steel>5</Steel>
+    <MW2_Gun_Siginal50_SR>1</MW2_Gun_Siginal50_SR>
+    <ComponentIndustrial>1</ComponentIndustrial>
+  </costList>
+
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+		<hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>GOG_127x108_Bullet</defaultProjectile>
+        <warmupTime>4.0</warmupTime>
+        <range>45</range>
+        <burstShotCount>1</burstShotCount>
+        <ticksBetweenBurstShots>1</ticksBetweenBurstShots>
+        <soundCast>MWP_Shot_Siginal50</soundCast>
+        <muzzleFlashScale>8</muzzleFlashScale>
+      </li>
+    </verbs>
+
+    <tools>
+      <li>
+        <label>stock</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>6</power>
+        <cooldownTime>1.2</cooldownTime>
+      </li>
+      <li>
+        <label>barrel</label>
+        <capacities>
+          <li>Poke</li>
+        </capacities>
+        <power>7</power>
+        <cooldownTime>1.3</cooldownTime>
+      </li>
+    </tools>
+	<modExtensions>
+			<li Class="MuzzleFlash.MuzzleFlashProps" MayRequire="IssacZhuang.MuzzleFlash">
+				<def>MF_StandardMuzzleFalshThree</def>
+				<drawSize>(0.6,0.6)</drawSize>
+				<offsets>
+					<li>(0.50,0.07)</li>
+				</offsets>
+			</li>
+		</modExtensions>
+                  <equippedStatOffsets>
+  <MoveSpeed>-0.20</MoveSpeed>
+</equippedStatOffsets>
+
+    <weaponTags>
+      <li>SniperRifle</li>
+      <li>IndustrialGunAdvanced</li>
+	  <li>IndustrialGun</li>
+	  <li>MWPSR</li>
+	  <li>MWP</li>
+    <li>MWPNEUTRAL</li>
+    <li>MWPNATO</li>
+    </weaponTags>
+
+  </ThingDef>
+  <!-- Siginal 50  CQC -->
+  	<ThingDef ParentName="GOGWeaponGun">
+    <defName>MW2_Gun_Siginal50_CQC_SR</defName>
+    <label>Siginal 50 CQC (GM6 Lynx)</label>
+    <description>A semi-automatic anti-materiel rifle built with a distinctive recoil system that moves the barrel during firing to absorb force. This design reduces felt recoil while maintaining the power needed to engage distant targets and hardened equipment.</description>
+    <graphicData>
+      <texPath>Things/Weapons/Variants/CQC/Siginal 50 CQC</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1.063</drawSize>
+    </graphicData>
+    <soundInteract>MWP_Interact_Siginal50</soundInteract>
+	<techLevel>Industrial</techLevel>
+	  <thingCategories>
+    <li>MWP_ThingCategory_SR_CQC</li>
+  </thingCategories>
+    <statBases>
+      <WorkToMake>500</WorkToMake>
+      <Mass>6.2</Mass>
+      <AccuracyTouch>0.2</AccuracyTouch>
+      <AccuracyShort>0.5</AccuracyShort>
+      <AccuracyMedium>0.6</AccuracyMedium>
+      <AccuracyLong>0.7</AccuracyLong>
+      <RangedWeapon_Cooldown>1.2</RangedWeapon_Cooldown>
+    </statBases>
+<recipeMaker>
+    <researchPrerequisites>
+<li>GOG_Research_AntiMaterial</li>
+<li>GOG_Research_ACOGs</li>
+</researchPrerequisites>
+  <skillRequirements>
+    <Crafting>10</Crafting>
+  </skillRequirements>
+  <recipeUsers Inherit="False">
+    <li>MWP_CraftingTable</li>
+  </recipeUsers>
+</recipeMaker>
+<smeltable>true</smeltable>
+<costList>
+    <Steel>3</Steel>
+    <MW2_Gun_Siginal50_SR>1</MW2_Gun_Siginal50_SR>
+    <ComponentIndustrial>1</ComponentIndustrial>
+  </costList>
+
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+		<hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>GOG_127x108_Bullet</defaultProjectile>
+        <warmupTime>4.0</warmupTime>
+        <range>42</range>
+        <burstShotCount>1</burstShotCount>
+        <ticksBetweenBurstShots>1</ticksBetweenBurstShots>
+        <soundCast>MWP_Shot_Siginal50</soundCast>
+        <muzzleFlashScale>8</muzzleFlashScale>
+      </li>
+    </verbs>
+
+    <tools>
+      <li>
+        <label>stock</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>6</power>
+        <cooldownTime>1.2</cooldownTime>
+      </li>
+      <li>
+        <label>barrel</label>
+        <capacities>
+          <li>Poke</li>
+        </capacities>
+        <power>7</power>
+        <cooldownTime>1.3</cooldownTime>
+      </li>
+    </tools>
+	<modExtensions>
+			<li Class="MuzzleFlash.MuzzleFlashProps" MayRequire="IssacZhuang.MuzzleFlash">
+				<def>MF_StandardMuzzleFalshThree</def>
+				<drawSize>(0.6,0.6)</drawSize>
+				<offsets>
+					<li>(0.50,0.07)</li>
+				</offsets>
+			</li>
+		</modExtensions>
+                  <equippedStatOffsets>
+  <MoveSpeed>-0.20</MoveSpeed>
+</equippedStatOffsets>
+
+    <weaponTags>
+      <li>SniperRifle</li>
+      <li>IndustrialGunAdvanced</li>
+	  <li>IndustrialGun</li>
+	  <li>MWPSR</li>
+	  <li>MWP</li>
+    <li>MWPNEUTRAL</li>
+    <li>MWPNATO</li>
+    </weaponTags>
+
+  </ThingDef>		
+  <!-- Siginal 50  SF -->
+	<ThingDef ParentName="GOGWeaponGun">
+    <defName>MW2_Gun_Siginal50_SF_SR</defName>
+    <label>Siginal 50 SF (GM6 Lynx)</label>
+    <description>A semi-automatic anti-materiel rifle built with a distinctive recoil system that moves the barrel during firing to absorb force. This design reduces felt recoil while maintaining the power needed to engage distant targets and hardened equipment. SF stands for Special Forces. This variant is equipped with a suppressor and more quality teched gear. Perfect for anyone who needs to be stealthy and efficient.</description>
+    <graphicData>
+      <texPath>Things/Weapons/Variants/SF/Siginal 50 SF</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1.098</drawSize>
+    </graphicData>
+    <soundInteract>MWP_Interact_Siginal50</soundInteract>
+	<techLevel>Industrial</techLevel>
+	  <thingCategories>
+    <li>MWP_ThingCategory_SR_SF</li>
+  </thingCategories>
+    <statBases>
+      <WorkToMake>1000</WorkToMake>
+      <Mass>6.3</Mass>
+      <AccuracyTouch>0.3</AccuracyTouch>
+      <AccuracyShort>0.4</AccuracyShort>
+      <AccuracyMedium>0.55</AccuracyMedium>
+      <AccuracyLong>0.6</AccuracyLong>
+      <RangedWeapon_Cooldown>1.2</RangedWeapon_Cooldown>
+    </statBases>
+<recipeMaker>
+    <researchPrerequisites>
+<li>GOG_Research_AntiMaterial</li>
+<li>GOG_Research_QuickSup</li>
+</researchPrerequisites>
+  <skillRequirements>
+    <Crafting>10</Crafting>
+  </skillRequirements>
+  <recipeUsers Inherit="False">
+    <li>MWP_CraftingTable</li>
+  </recipeUsers>
+</recipeMaker>
+<smeltable>true</smeltable>
+<costList>
+    <Steel>10</Steel>
+    <MW2_Gun_Siginal50_SR>1</MW2_Gun_Siginal50_SR>
+    <ComponentIndustrial>2</ComponentIndustrial>
+  </costList>
+
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+		<hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>GOG_127x108_Bullet</defaultProjectile>
+        <warmupTime>4.0</warmupTime>
+        <range>42</range>
+        <burstShotCount>1</burstShotCount>
+        <ticksBetweenBurstShots>1</ticksBetweenBurstShots>
+        <soundCast>MWP_Shot_Siginal50_Sup</soundCast>
+        <muzzleFlashScale>8</muzzleFlashScale>
+      </li>
+    </verbs>
+
+    <tools>
+      <li>
+        <label>stock</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>6</power>
+        <cooldownTime>1.2</cooldownTime>
+      </li>
+      <li>
+        <label>barrel</label>
+        <capacities>
+          <li>Poke</li>
+        </capacities>
+        <power>7</power>
+        <cooldownTime>1.3</cooldownTime>
+      </li>
+    </tools>
+
+                  <equippedStatOffsets>
+  <MoveSpeed>-0.20</MoveSpeed>
+</equippedStatOffsets>
+
+    <weaponTags>
+      <li>SniperRifle</li>
+      <li>IndustrialGunAdvanced</li>
+	  <li>IndustrialGun</li>
+	  <li>MWPSR</li>
+	  <li>MWP</li>
+    <li>MWPNEUTRALStealth</li>
+    <li>MWPNATOStealth</li>
+    </weaponTags>
+
+  </ThingDef>		
+  <!-- Siginal 50  THM -->
+    <ThingDef ParentName="GOGWeaponGun">
+    <defName>MW2_Gun_Siginal50_THM_SR</defName>
+    <label>Siginal 50 THM (GM6 Lynx)</label>
+    <description>A semi-automatic anti-materiel rifle built with a distinctive recoil system that moves the barrel during firing to absorb force. This design reduces felt recoil while maintaining the power needed to engage distant targets and hardened equipment. THM stands for Thermals. This variant is equipped with a Thermal Scope. Being able to see your target lit up like a Christmas Tree makes target acquisition easier. However, when the target gets closer it becomes harder to see.</description>
+    <graphicData>
+      <texPath>Things/Weapons/Variants/THM/Siginal 50 THM</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1.063</drawSize>
+    </graphicData>
+    <soundInteract>MWP_Interact_Siginal50</soundInteract>
+	<techLevel>Industrial</techLevel>
+	  <thingCategories>
+    <li>MWP_ThingCategory_SR_THM</li>
+  </thingCategories>
+    <statBases>
+      <WorkToMake>2500</WorkToMake>
+      <Mass>6.3</Mass>
+      <AccuracyTouch>0.1</AccuracyTouch>
+      <AccuracyShort>0.1</AccuracyShort>
+      <AccuracyMedium>0.9</AccuracyMedium>
+      <AccuracyLong>0.8</AccuracyLong>
+      <RangedWeapon_Cooldown>1.2</RangedWeapon_Cooldown>
+    </statBases>
+<recipeMaker>
+    <researchPrerequisites>
+<li>GOG_Research_AntiMaterial</li>
+<li>GOG_Research_THMScopes</li>
+</researchPrerequisites>
+  <skillRequirements>
+    <Crafting>10</Crafting>
+  </skillRequirements>
+  <recipeUsers Inherit="False">
+    <li>MWP_CraftingTable</li>
+  </recipeUsers>
+</recipeMaker>
+<smeltable>true</smeltable>
+<costList>
+    <Steel>10</Steel>
+    <MW2_Gun_Siginal50_SR>1</MW2_Gun_Siginal50_SR>
+    <ComponentIndustrial>2</ComponentIndustrial>
+  </costList>
+
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+		<hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>GOG_127x108_Bullet</defaultProjectile>
+        <warmupTime>4.0</warmupTime>
+        <range>43</range>
+        <burstShotCount>1</burstShotCount>
+        <ticksBetweenBurstShots>1</ticksBetweenBurstShots>
+        <soundCast>MWP_Shot_Siginal50</soundCast>
+        <muzzleFlashScale>8</muzzleFlashScale>
+      </li>
+    </verbs>
+
+    <tools>
+      <li>
+        <label>stock</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>6</power>
+        <cooldownTime>1.2</cooldownTime>
+      </li>
+      <li>
+        <label>barrel</label>
+        <capacities>
+          <li>Poke</li>
+        </capacities>
+        <power>7</power>
+        <cooldownTime>1.3</cooldownTime>
+      </li>
+    </tools>
+	<modExtensions>
+			<li Class="MuzzleFlash.MuzzleFlashProps" MayRequire="IssacZhuang.MuzzleFlash">
+				<def>MF_StandardMuzzleFalshThree</def>
+				<drawSize>(0.6,0.6)</drawSize>
+				<offsets>
+					<li>(0.50,0.07)</li>
+				</offsets>
+			</li>
+		</modExtensions>
+                  <equippedStatOffsets>
+  <MoveSpeed>-0.20</MoveSpeed>
+</equippedStatOffsets>
+
+    <weaponTags>
+      <li>SniperRifle</li>
+      <li>IndustrialGunAdvanced</li>
+	  <li>IndustrialGun</li>
+	  <li>MWPSR</li>
+	  <li>MWP</li>
+    <li>MWPNEUTRAL</li>
+    <li>MWPNATO</li>
+    </weaponTags>
+
+  </ThingDef>		
+  <!-- Siginal 50  RF -->
+<ThingDef ParentName="GOGWeaponGun">
+    <defName>MW2_Gun_Siginal50_RF_SR</defName>
+    <label>Siginal 50 RF (GM6 Lynx)</label>
+    <description>A semi-automatic anti-materiel rifle built with a distinctive recoil system that moves the barrel during firing to absorb force. This design reduces felt recoil while maintaining the power needed to engage distant targets and hardened equipment. RF stands for Range Finder. This variant adds a Range Finding Device on the Scope that lase down a target and gives a range making for quicker target acquisition and better accuracy at the cost of... Cost.</description>
+    <graphicData>
+      <texPath>Things/Weapons/Variants/RF/Siginal 50 RF</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1.063</drawSize>
+    </graphicData>
+    <soundInteract>MWP_Interact_Siginal50</soundInteract>
+	<techLevel>Industrial</techLevel>
+	  <thingCategories>
+    <li>MWP_ThingCategory_SR_RF</li>
+  </thingCategories>
+    <statBases>
+      <WorkToMake>500</WorkToMake>
+      <Mass>6.2</Mass>
+      <AccuracyTouch>0.1</AccuracyTouch>
+      <AccuracyShort>0.2</AccuracyShort>
+      <AccuracyMedium>0.9</AccuracyMedium>
+      <AccuracyLong>0.9</AccuracyLong>
+      <RangedWeapon_Cooldown>1.2</RangedWeapon_Cooldown>
+    </statBases>
+<recipeMaker>
+    <researchPrerequisites>
+<li>GOG_Research_AntiMaterial</li>
+<li>GOG_Research_RangeFinders</li>
+</researchPrerequisites>
+  <skillRequirements>
+    <Crafting>10</Crafting>
+  </skillRequirements>
+  <recipeUsers Inherit="False">
+    <li>MWP_CraftingTable</li>
+  </recipeUsers>
+</recipeMaker>
+<smeltable>true</smeltable>
+<costList>
+    <Steel>10</Steel>
+    <MW2_Gun_Siginal50_SNP_SR>1</MW2_Gun_Siginal50_SNP_SR>
+    <ComponentIndustrial>3</ComponentIndustrial>
+  </costList>
+
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+		<hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>GOG_127x108_Bullet</defaultProjectile>
+        <warmupTime>3.8</warmupTime>
+        <range>49</range>
+        <burstShotCount>1</burstShotCount>
+        <ticksBetweenBurstShots>1</ticksBetweenBurstShots>
+        <soundCast>MWP_Shot_Siginal50</soundCast>
+        <muzzleFlashScale>8</muzzleFlashScale>
+      </li>
+    </verbs>
+
+    <tools>
+      <li>
+        <label>stock</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>6</power>
+        <cooldownTime>1.2</cooldownTime>
+      </li>
+      <li>
+        <label>barrel</label>
+        <capacities>
+          <li>Poke</li>
+        </capacities>
+        <power>7</power>
+        <cooldownTime>1.3</cooldownTime>
+      </li>
+    </tools>
+	<modExtensions>
+			<li Class="MuzzleFlash.MuzzleFlashProps" MayRequire="IssacZhuang.MuzzleFlash">
+				<def>MF_StandardMuzzleFalshThree</def>
+				<drawSize>(0.6,0.6)</drawSize>
+				<offsets>
+					<li>(0.50,0.07)</li>
+				</offsets>
+			</li>
+		</modExtensions>
+                  <equippedStatOffsets>
+  <MoveSpeed>-0.35</MoveSpeed>
+</equippedStatOffsets>
+
+    <weaponTags>
+      <li>SniperRifle</li>
+      <li>IndustrialGunAdvanced</li>
+	  <li>IndustrialGun</li>
+	  <li>MWPSR</li>
+	  <li>MWP</li>
+    <li>MWPNEUTRAL</li>
+    <li>MWPNATO</li>
+    </weaponTags>
+
+  </ThingDef>		
+  <!-- Siginal 50  SNP -->		
+   <ThingDef ParentName="GOGWeaponGun">
+    <defName>MW2_Gun_Siginal50_SNP_SR</defName>
+    <label>Siginal 50 SNP (GM6 Lynx)</label>
+    <description>A semi-automatic anti-materiel rifle built with a distinctive recoil system that moves the barrel during firing to absorb force. This design reduces felt recoil while maintaining the power needed to engage distant targets and hardened equipment. SNP stands for Sniper. Now you may be asking. Why is there a sniper variant when the thing is already a sniper? You still have to put a scope on otherwise it is just a regular rifle. This variants places a highpowered scope ontop of the weapon that excels at long range.</description>
+    <graphicData>
+      <texPath>Things/Weapons/Variants/SNP/Siginal 50 SNP</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1.063</drawSize>
+    </graphicData>
+    <soundInteract>MWP_Interact_Siginal50</soundInteract>
+	<techLevel>Industrial</techLevel>
+	  <thingCategories>
+    <li>MWP_ThingCategory_SR_SNP</li>
+  </thingCategories>
+    <statBases>
+      <WorkToMake>1000</WorkToMake>
+      <Mass>6.2</Mass>
+      <AccuracyTouch>0.1</AccuracyTouch>
+      <AccuracyShort>0.1</AccuracyShort>
+      <AccuracyMedium>0.8</AccuracyMedium>
+      <AccuracyLong>0.9</AccuracyLong>
+      <RangedWeapon_Cooldown>1.2</RangedWeapon_Cooldown>
+    </statBases>
+<recipeMaker>
+    <researchPrerequisites>
+<li>GOG_Research_AntiMaterial</li>
+</researchPrerequisites>
+  <skillRequirements>
+    <Crafting>10</Crafting>
+  </skillRequirements>
+  <recipeUsers Inherit="False">
+    <li>TableMachining</li>
+    <li>MWP_CraftingTable</li>
+  </recipeUsers>
+</recipeMaker>
+<smeltable>true</smeltable>
+<costList>
+    <Steel>10</Steel>
+    <MW2_Gun_Siginal50_SR>1</MW2_Gun_Siginal50_SR>
+    <ComponentIndustrial>1</ComponentIndustrial>
+  </costList>
+
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+		<hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>GOG_127x108_Bullet</defaultProjectile>
+        <warmupTime>4.2</warmupTime>
+        <range>48</range>
+        <burstShotCount>1</burstShotCount>
+        <ticksBetweenBurstShots>1</ticksBetweenBurstShots>
+        <soundCast>MWP_Shot_Siginal50</soundCast>
+        <muzzleFlashScale>8</muzzleFlashScale>
+      </li>
+    </verbs>
+
+    <tools>
+      <li>
+        <label>stock</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>6</power>
+        <cooldownTime>1.2</cooldownTime>
+      </li>
+      <li>
+        <label>barrel</label>
+        <capacities>
+          <li>Poke</li>
+        </capacities>
+        <power>7</power>
+        <cooldownTime>1.3</cooldownTime>
+      </li>
+    </tools>
+	<modExtensions>
+			<li Class="MuzzleFlash.MuzzleFlashProps" MayRequire="IssacZhuang.MuzzleFlash">
+				<def>MF_StandardMuzzleFalshThree</def>
+				<drawSize>(0.6,0.6)</drawSize>
+				<offsets>
+					<li>(0.50,0.07)</li>
+				</offsets>
+			</li>
+		</modExtensions>
+                  <equippedStatOffsets>
+  <MoveSpeed>-0.35</MoveSpeed>
+</equippedStatOffsets>
+
+    <weaponTags>
+      <li>SniperRifle</li>
+      <li>IndustrialGunAdvanced</li>
+	  <li>IndustrialGun</li>
+	  <li>MWPSR</li>
+	  <li>MWP</li>
+    <li>MWPNEUTRAL</li>
+    <li>MWPNATO</li>
+    </weaponTags>
+
+  </ThingDef>		
+  
+
+                                                                             <!-- MK13 MOD 0, LA-B 330  -->
+	<ThingDef ParentName="GOGWeaponGun">
+    <defName>MW2_Gun_LAB330_SR</defName>
+    <label>LA-B 330 (MK13 MOD 0)</label>
+    <description>A bolt-action precision rifle configured for long-range accuracy with a focus on consistency and shot placement. Its setup supports stable firing and dependable performance, making it suited for deliberate engagement at extended distances.</description>
+    <graphicData>
+      <texPath>Things/Weapons/LA B 330</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1.05</drawSize>
+    </graphicData>
+    <soundInteract>MWP_Interact_LAB330</soundInteract>
+	<techLevel>Industrial</techLevel>
+	  <thingCategories>
+    <li>MWP_ThingCategory_SR_STK</li>
+  </thingCategories>
+    <statBases>
+      <WorkToMake>50000</WorkToMake>
+      <Mass>5.8</Mass>
+      <AccuracyTouch>0.3</AccuracyTouch>
+      <AccuracyShort>0.6</AccuracyShort>
+      <AccuracyMedium>0.7</AccuracyMedium>
+      <AccuracyLong>0.7</AccuracyLong>
+      <RangedWeapon_Cooldown>1.4</RangedWeapon_Cooldown>
+    </statBases>
+<recipeMaker>
+    <researchPrerequisites>
+<li>GOG_Research_PicRails</li>
+</researchPrerequisites>
+  <skillRequirements>
+    <Crafting>9</Crafting>
+  </skillRequirements>
+  <recipeUsers Inherit="False">
+    <li>TableMachining</li>
+  </recipeUsers>
+</recipeMaker>
+<smeltable>true</smeltable>
+<costList>
+    <Steel>60</Steel>
+    <Chemfuel>25</Chemfuel>
+    <ComponentIndustrial>7</ComponentIndustrial>
+  </costList>
+
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+		<hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>GOG_300Winchester_Bullet</defaultProjectile>
+        <warmupTime>3.5</warmupTime>
+        <range>38</range>
+        <burstShotCount>1</burstShotCount>
+        <ticksBetweenBurstShots>1</ticksBetweenBurstShots>
+        <soundCast>MWP_Shot_LAB330</soundCast>
+        <muzzleFlashScale>8</muzzleFlashScale>
+      </li>
+    </verbs>
+
+    <tools>
+      <li>
+        <label>stock</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>6</power>
+        <cooldownTime>1.2</cooldownTime>
+      </li>
+      <li>
+        <label>barrel</label>
+        <capacities>
+          <li>Poke</li>
+        </capacities>
+        <power>7</power>
+        <cooldownTime>1.3</cooldownTime>
+      </li>
+    </tools>
+	<modExtensions>
+			<li Class="MuzzleFlash.MuzzleFlashProps" MayRequire="IssacZhuang.MuzzleFlash">
+				<def>MF_StandardMuzzleFalshThree</def>
+				<drawSize>(0.6,0.6)</drawSize>
+				<offsets>
+					<li>(0.50,0.064)</li>
+				</offsets>
+			</li>
+		</modExtensions>
+                  <equippedStatOffsets>
+  <MoveSpeed>-0.15</MoveSpeed>
+</equippedStatOffsets>
+
+    <weaponTags>
+      <li>SniperRifle</li>
+      <li>IndustrialGunAdvanced</li>
+	  <li>IndustrialGun</li>
+	  <li>MWPSR</li>
+	  <li>MWP</li>
+    <li>MWPUSA</li>
+    <li>MWPNEUTRAL</li>
+    </weaponTags>
+
+  </ThingDef>																  
+															  
+															  
+  <!-- LA B 330 INF -->
+  <ThingDef ParentName="GOGWeaponGun">
+    <defName>MW2_Gun_LAB330_INF_SR</defName>
+    <label>LA-B 330 INF (MK13 MOD 0)</label>
+    <description>A bolt-action precision rifle configured for long-range accuracy with a focus on consistency and shot placement. Its setup supports stable firing and dependable performance, making it suited for deliberate engagement at extended distances. INF stands for Infantry. This variant represents the standardise weapon used by a soldier. It's good in build and good at medium to long range.</description>
+    <graphicData>
+      <texPath>Things/Weapons/Variants/INF/LA B 330 INF</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1.05</drawSize>
+    </graphicData>
+    <soundInteract>MWP_Interact_LAB330</soundInteract>
+	<techLevel>Industrial</techLevel>
+	  <thingCategories>
+    <li>MWP_ThingCategory_SR_INF</li>
+  </thingCategories>
+    <statBases>
+      <WorkToMake>500</WorkToMake>
+      <Mass>5.8</Mass>
+      <AccuracyTouch>0.25</AccuracyTouch>
+      <AccuracyShort>0.6</AccuracyShort>
+      <AccuracyMedium>0.8</AccuracyMedium>
+      <AccuracyLong>0.85</AccuracyLong>
+      <RangedWeapon_Cooldown>1.4</RangedWeapon_Cooldown>
+    </statBases>
+<recipeMaker>
+    <researchPrerequisites>
+<li>GOG_Research_VariScopes</li>
+</researchPrerequisites>
+  <skillRequirements>
+    <Crafting>9</Crafting>
+  </skillRequirements>
+  <recipeUsers Inherit="False">
+    <li>MWP_CraftingTable</li>
+  </recipeUsers>
+</recipeMaker>
+<smeltable>true</smeltable>
+<costList>
+    <Steel>5</Steel>
+    <MW2_Gun_LAB330_SR>1</MW2_Gun_LAB330_SR>
+    <ComponentIndustrial>1</ComponentIndustrial>
+  </costList>
+
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+		<hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>GOG_300Winchester_Bullet</defaultProjectile>
+        <warmupTime>3.5</warmupTime>
+        <range>43</range>
+        <burstShotCount>1</burstShotCount>
+        <ticksBetweenBurstShots>1</ticksBetweenBurstShots>
+        <soundCast>MWP_Shot_LAB330</soundCast>
+        <muzzleFlashScale>8</muzzleFlashScale>
+      </li>
+    </verbs>
+
+    <tools>
+      <li>
+        <label>stock</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>6</power>
+        <cooldownTime>1.2</cooldownTime>
+      </li>
+      <li>
+        <label>barrel</label>
+        <capacities>
+          <li>Poke</li>
+        </capacities>
+        <power>7</power>
+        <cooldownTime>1.3</cooldownTime>
+      </li>
+    </tools>
+	<modExtensions>
+			<li Class="MuzzleFlash.MuzzleFlashProps" MayRequire="IssacZhuang.MuzzleFlash">
+				<def>MF_StandardMuzzleFalshThree</def>
+				<drawSize>(0.6,0.6)</drawSize>
+				<offsets>
+					<li>(0.50,0.064)</li>
+				</offsets>
+			</li>
+		</modExtensions>
+                  <equippedStatOffsets>
+  <MoveSpeed>-0.15</MoveSpeed>
+</equippedStatOffsets>
+
+    <weaponTags>
+      <li>SniperRifle</li>
+      <li>IndustrialGunAdvanced</li>
+	  <li>IndustrialGun</li>
+	  <li>MWPSR</li>
+	  <li>MWP</li>
+    <li>MWPUSA</li>
+    <li>MWPNEUTRAL</li>
+    </weaponTags>
+
+  </ThingDef>	
+  <!-- LA B 330  CQC -->
+  <ThingDef ParentName="GOGWeaponGun">
+    <defName>MW2_Gun_LAB330_CQC_SR</defName>
+    <label>LA-B 330 CQC (MK13 MOD 0)</label>
+    <description>A bolt-action precision rifle configured for long-range accuracy with a focus on consistency and shot placement. Its setup supports stable firing and dependable performance, making it suited for deliberate engagement at extended distances. CQC stands for Close Quaters Combat. This variant is designed for upclose encounters like room clearing and urban warfare. Sacrifices long range for better short range accuracy.</description>
+    <graphicData>
+      <texPath>Things/Weapons/Variants/CQC/LA B 330 CQC</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1.05</drawSize>
+    </graphicData>
+    <soundInteract>MWP_Interact_LAB330</soundInteract>
+	<techLevel>Industrial</techLevel>
+	  <thingCategories>
+    <li>MWP_ThingCategory_SR_CQC</li>
+  </thingCategories>
+    <statBases>
+      <WorkToMake>500</WorkToMake>
+      <Mass>5.8</Mass>
+      <AccuracyTouch>0.4</AccuracyTouch>
+      <AccuracyShort>0.8</AccuracyShort>
+      <AccuracyMedium>0.7</AccuracyMedium>
+      <AccuracyLong>0.6</AccuracyLong>
+      <RangedWeapon_Cooldown>1.4</RangedWeapon_Cooldown>
+    </statBases>
+<recipeMaker>
+    <researchPrerequisites>
+<li>GOG_Research_ACOGs</li>
+</researchPrerequisites>
+  <skillRequirements>
+    <Crafting>9</Crafting>
+  </skillRequirements>
+  <recipeUsers Inherit="False">
+    <li>MWP_CraftingTable</li>
+  </recipeUsers>
+</recipeMaker>
+<smeltable>true</smeltable>
+<costList>
+    <Steel>3</Steel>
+    <MW2_Gun_LAB330_SR>1</MW2_Gun_LAB330_SR>
+    <ComponentIndustrial>1</ComponentIndustrial>
+  </costList>
+
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+		<hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>GOG_300Winchester_Bullet</defaultProjectile>
+        <warmupTime>3.5</warmupTime>
+        <range>40</range>
+        <burstShotCount>1</burstShotCount>
+        <ticksBetweenBurstShots>1</ticksBetweenBurstShots>
+        <soundCast>MWP_Shot_LAB330</soundCast>
+        <muzzleFlashScale>8</muzzleFlashScale>
+      </li>
+    </verbs>
+
+    <tools>
+      <li>
+        <label>stock</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>6</power>
+        <cooldownTime>1.2</cooldownTime>
+      </li>
+      <li>
+        <label>barrel</label>
+        <capacities>
+          <li>Poke</li>
+        </capacities>
+        <power>7</power>
+        <cooldownTime>1.3</cooldownTime>
+      </li>
+    </tools>
+	<modExtensions>
+			<li Class="MuzzleFlash.MuzzleFlashProps" MayRequire="IssacZhuang.MuzzleFlash">
+				<def>MF_StandardMuzzleFalshThree</def>
+				<drawSize>(0.6,0.6)</drawSize>
+				<offsets>
+					<li>(0.50,0.064)</li>
+				</offsets>
+			</li>
+		</modExtensions>
+                  <equippedStatOffsets>
+  <MoveSpeed>-0.15</MoveSpeed>
+</equippedStatOffsets>
+
+    <weaponTags>
+      <li>SniperRifle</li>
+      <li>IndustrialGunAdvanced</li>
+	  <li>IndustrialGun</li>
+	  <li>MWPSR</li>
+	  <li>MWP</li>
+    <li>MWPUSA</li>
+    <li>MWPNEUTRAL</li>
+    </weaponTags>
+
+  </ThingDef>	
+  <!-- LA B 330  SF -->
+<ThingDef ParentName="GOGWeaponGun">
+    <defName>MW2_Gun_LAB330_SF_SR</defName>
+    <label>LA-B 330 SF (MK13 MOD 0)</label>
+    <description>A bolt-action precision rifle configured for long-range accuracy with a focus on consistency and shot placement. Its setup supports stable firing and dependable performance, making it suited for deliberate engagement at extended distances.</description>
+    <graphicData>
+      <texPath>Things/Weapons/Variants/SF/LA B 330 SF</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1.05</drawSize>
+    </graphicData>
+    <soundInteract>MWP_Interact_LAB330</soundInteract>
+	<techLevel>Industrial</techLevel>
+	  <thingCategories>
+    <li>MWP_ThingCategory_SR_SF</li>
+  </thingCategories>
+    <statBases>
+      <WorkToMake>1000</WorkToMake>
+      <Mass>5.9</Mass>
+      <AccuracyTouch>0.5</AccuracyTouch>
+      <AccuracyShort>0.6</AccuracyShort>
+      <AccuracyMedium>0.65</AccuracyMedium>
+      <AccuracyLong>0.6</AccuracyLong>
+      <RangedWeapon_Cooldown>1.4</RangedWeapon_Cooldown>
+    </statBases>
+<recipeMaker>
+    <researchPrerequisites>
+<li>GOG_Research_QuickSup</li>
+</researchPrerequisites>
+  <skillRequirements>
+    <Crafting>9</Crafting>
+  </skillRequirements>
+  <recipeUsers Inherit="False">
+    <li>MWP_CraftingTable</li>
+  </recipeUsers>
+</recipeMaker>
+<smeltable>true</smeltable>
+<costList>
+    <Steel>10</Steel>
+    <MW2_Gun_LAB330_SR>1</MW2_Gun_LAB330_SR>
+    <ComponentIndustrial>2</ComponentIndustrial>
+  </costList>
+
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+		<hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>GOG_300Winchester_Bullet</defaultProjectile>
+        <warmupTime>3.5</warmupTime>
+        <range>40</range>
+        <burstShotCount>1</burstShotCount>
+        <ticksBetweenBurstShots>1</ticksBetweenBurstShots>
+        <soundCast>MWP_Shot_LAB330_Sup</soundCast>
+        <muzzleFlashScale>8</muzzleFlashScale>
+      </li>
+    </verbs>
+
+    <tools>
+      <li>
+        <label>stock</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>6</power>
+        <cooldownTime>1.2</cooldownTime>
+      </li>
+      <li>
+        <label>barrel</label>
+        <capacities>
+          <li>Poke</li>
+        </capacities>
+        <power>7</power>
+        <cooldownTime>1.3</cooldownTime>
+      </li>
+    </tools>
+                  <equippedStatOffsets>
+  <MoveSpeed>-0.15</MoveSpeed>
+</equippedStatOffsets>
+
+    <weaponTags>
+      <li>SniperRifle</li>
+      <li>IndustrialGunAdvanced</li>
+	  <li>IndustrialGun</li>
+	  <li>MWPSR</li>
+	  <li>MWP</li>
+    <li>MWPUSAStealth</li>
+    <li>MWPNEUTRALStealth</li>
+    </weaponTags>
+
+  </ThingDef>	
+  <!-- LA B 330  THM -->
+    <ThingDef ParentName="GOGWeaponGun">
+    <defName>MW2_Gun_LAB330_THM_SR</defName>
+    <label>LA-B 330 THM (MK13 MOD 0)</label>
+    <description>A bolt-action precision rifle configured for long-range accuracy with a focus on consistency and shot placement. Its setup supports stable firing and dependable performance, making it suited for deliberate engagement at extended distances. THM stands for Thermals. This variant is equipped with a Thermal Scope. Being able to see your target lit up like a Christmas Tree makes target acquisition easier. However, when the target gets closer it becomes harder to see.</description>
+    <graphicData>
+      <texPath>Things/Weapons/Variants/THM/LA B 330 THM</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1.05</drawSize>
+    </graphicData>
+    <soundInteract>MWP_Interact_LAB330</soundInteract>
+	<techLevel>Industrial</techLevel>
+	  <thingCategories>
+    <li>MWP_ThingCategory_SR_THM</li>
+  </thingCategories>
+    <statBases>
+      <WorkToMake>50000</WorkToMake>
+      <Mass>5.8</Mass>
+      <AccuracyTouch>0.3</AccuracyTouch>
+      <AccuracyShort>0.6</AccuracyShort>
+      <AccuracyMedium>0.7</AccuracyMedium>
+      <AccuracyLong>0.7</AccuracyLong>
+      <RangedWeapon_Cooldown>1.4</RangedWeapon_Cooldown>
+    </statBases>
+<recipeMaker>
+    <researchPrerequisites>
+<li>GOG_Research_THMScopes</li>
+</researchPrerequisites>
+  <skillRequirements>
+    <Crafting>9</Crafting>
+  </skillRequirements>
+  <recipeUsers Inherit="False">
+    <li>MWP_CraftingTable</li>
+  </recipeUsers>
+</recipeMaker>
+<smeltable>true</smeltable>
+<costList>
+    <Steel>10</Steel>
+    <MW2_Gun_LAB330_SR>1</MW2_Gun_LAB330_SR>
+    <ComponentIndustrial>3</ComponentIndustrial>
+  </costList>
+
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+		<hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>GOG_300Winchester_Bullet</defaultProjectile>
+        <warmupTime>3.5</warmupTime>
+        <range>41</range>
+        <burstShotCount>1</burstShotCount>
+        <ticksBetweenBurstShots>1</ticksBetweenBurstShots>
+        <soundCast>MWP_Shot_LAB330</soundCast>
+        <muzzleFlashScale>8</muzzleFlashScale>
+      </li>
+    </verbs>
+
+    <tools>
+      <li>
+        <label>stock</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>6</power>
+        <cooldownTime>1.2</cooldownTime>
+      </li>
+      <li>
+        <label>barrel</label>
+        <capacities>
+          <li>Poke</li>
+        </capacities>
+        <power>7</power>
+        <cooldownTime>1.3</cooldownTime>
+      </li>
+    </tools>
+	<modExtensions>
+			<li Class="MuzzleFlash.MuzzleFlashProps" MayRequire="IssacZhuang.MuzzleFlash">
+				<def>MF_StandardMuzzleFalshThree</def>
+				<drawSize>(0.6,0.6)</drawSize>
+				<offsets>
+					<li>(0.50,0.064)</li>
+				</offsets>
+			</li>
+		</modExtensions>
+                  <equippedStatOffsets>
+  <MoveSpeed>-0.15</MoveSpeed>
+</equippedStatOffsets>
+
+    <weaponTags>
+      <li>SniperRifle</li>
+      <li>IndustrialGunAdvanced</li>
+	  <li>IndustrialGun</li>
+	  <li>MWPSR</li>
+	  <li>MWP</li>
+    <li>MWPUSA</li>
+    <li>MWPNEUTRAL</li>
+    </weaponTags>
+
+  </ThingDef>	
+  <!-- LA B 330  RF -->
+<ThingDef ParentName="GOGWeaponGun">
+    <defName>MW2_Gun_LAB330_RF_SR</defName>
+    <label>LA-B 330 RF (MK13 MOD 0)</label>
+    <description>A bolt-action precision rifle configured for long-range accuracy with a focus on consistency and shot placement. Its setup supports stable firing and dependable performance, making it suited for deliberate engagement at extended distances. RF stands for Range Finder. This variant adds a Range Finding Device on the Scope that lase down a target and gives a range making for quicker target acquisition and better accuracy at the cost of... Cost.</description>
+    <graphicData>
+      <texPath>Things/Weapons/Variants/RF/LA B 330 RF</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1.05</drawSize>
+    </graphicData>
+    <soundInteract>MWP_Interact_LAB330</soundInteract>
+	<techLevel>Industrial</techLevel>
+	  <thingCategories>
+    <li>MWP_ThingCategory_SR_RF</li>
+  </thingCategories>
+    <statBases>
+      <WorkToMake>500</WorkToMake>
+      <Mass>5.9</Mass>
+      <AccuracyTouch>0.1</AccuracyTouch>
+      <AccuracyShort>0.4</AccuracyShort>
+      <AccuracyMedium>0.9</AccuracyMedium>
+      <AccuracyLong>0.9</AccuracyLong>
+      <RangedWeapon_Cooldown>1.2</RangedWeapon_Cooldown>
+    </statBases>
+<recipeMaker>
+    <researchPrerequisites>
+<li>GOG_Research_RangeFinders</li>
+</researchPrerequisites>
+  <skillRequirements>
+    <Crafting>9</Crafting>
+  </skillRequirements>
+  <recipeUsers Inherit="False">
+    <li>MWP_CraftingTable</li>
+  </recipeUsers>
+</recipeMaker>
+<smeltable>true</smeltable>
+<costList>
+    <Steel>10</Steel>
+    <MW2_Gun_LAB330_SNP_SR>1</MW2_Gun_LAB330_SNP_SR>
+    <ComponentIndustrial>3</ComponentIndustrial>
+  </costList>
+
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+		<hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>GOG_300Winchester_Bullet</defaultProjectile>
+        <warmupTime>3.5</warmupTime>
+        <range>47</range>
+        <burstShotCount>1</burstShotCount>
+        <ticksBetweenBurstShots>1</ticksBetweenBurstShots>
+        <soundCast>MWP_Shot_LAB330</soundCast>
+        <muzzleFlashScale>8</muzzleFlashScale>
+      </li>
+    </verbs>
+
+    <tools>
+      <li>
+        <label>stock</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>6</power>
+        <cooldownTime>1.2</cooldownTime>
+      </li>
+      <li>
+        <label>barrel</label>
+        <capacities>
+          <li>Poke</li>
+        </capacities>
+        <power>7</power>
+        <cooldownTime>1.3</cooldownTime>
+      </li>
+    </tools>
+	<modExtensions>
+			<li Class="MuzzleFlash.MuzzleFlashProps" MayRequire="IssacZhuang.MuzzleFlash">
+				<def>MF_StandardMuzzleFalshThree</def>
+				<drawSize>(0.6,0.6)</drawSize>
+				<offsets>
+					<li>(0.50,0.064)</li>
+				</offsets>
+			</li>
+		</modExtensions>
+                  <equippedStatOffsets>
+  <MoveSpeed>-0.15</MoveSpeed>
+</equippedStatOffsets>
+
+    <weaponTags>
+      <li>SniperRifle</li>
+      <li>IndustrialGunAdvanced</li>
+	  <li>IndustrialGun</li>
+	  <li>MWPSR</li>
+	  <li>MWP</li>
+    <li>MWPUSA</li>
+    <li>MWPNEUTRAL</li>
+    </weaponTags>
+
+  </ThingDef>	
+  <!-- LA B 330  SNP -->
+   <ThingDef ParentName="GOGWeaponGun">
+    <defName>MW2_Gun_LAB330_SNP_SR</defName>
+    <label>LA-B 330 SNP (MK13 MOD 0)</label>
+    <description>A bolt-action precision rifle configured for long-range accuracy with a focus on consistency and shot placement. Its setup supports stable firing and dependable performance, making it suited for deliberate engagement at extended distances. SNP stands for Sniper. Now you may be asking. Why is there a sniper variant when the thing is already a sniper? You still have to put a scope on otherwise it is just a regular rifle. This variants places a highpowered scope ontop of the weapon that excels at long range.</description>
+    <graphicData>
+      <texPath>Things/Weapons/Variants/SNP/LA B 330 SNP</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1.05</drawSize>
+    </graphicData>
+    <soundInteract>MWP_Interact_LAB330</soundInteract>
+	<techLevel>Industrial</techLevel>
+	  <thingCategories>
+    <li>MWP_ThingCategory_SR_SNP</li>
+  </thingCategories>
+    <statBases>
+      <WorkToMake>1000</WorkToMake>
+      <Mass>5.8</Mass>
+      <AccuracyTouch>0.1</AccuracyTouch>
+      <AccuracyShort>0.3</AccuracyShort>
+      <AccuracyMedium>0.8</AccuracyMedium>
+      <AccuracyLong>0.9</AccuracyLong>
+      <RangedWeapon_Cooldown>1.6</RangedWeapon_Cooldown>
+    </statBases>
+<recipeMaker>
+    <researchPrerequisites>
+<li>GOG_Research_VariScopes</li>
+</researchPrerequisites>
+  <skillRequirements>
+    <Crafting>9</Crafting>
+  </skillRequirements>
+  <recipeUsers Inherit="False">
+    <li>TableMachining</li>
+    <li>MWP_CraftingTable</li>
+  </recipeUsers>
+</recipeMaker>
+<smeltable>true</smeltable>
+<costList>
+    <Steel>10</Steel>
+    <MW2_Gun_LAB330_SR>1</MW2_Gun_LAB330_SR>
+    <ComponentIndustrial>1</ComponentIndustrial>
+  </costList>
+
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+		<hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>GOG_300Winchester_Bullet</defaultProjectile>
+        <warmupTime>3.7</warmupTime>
+        <range>46</range>
+        <burstShotCount>1</burstShotCount>
+        <ticksBetweenBurstShots>1</ticksBetweenBurstShots>
+        <soundCast>MWP_Shot_LAB330</soundCast>
+        <muzzleFlashScale>8</muzzleFlashScale>
+      </li>
+    </verbs>
+
+    <tools>
+      <li>
+        <label>stock</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>6</power>
+        <cooldownTime>1.2</cooldownTime>
+      </li>
+      <li>
+        <label>barrel</label>
+        <capacities>
+          <li>Poke</li>
+        </capacities>
+        <power>7</power>
+        <cooldownTime>1.3</cooldownTime>
+      </li>
+    </tools>
+	<modExtensions>
+			<li Class="MuzzleFlash.MuzzleFlashProps" MayRequire="IssacZhuang.MuzzleFlash">
+				<def>MF_StandardMuzzleFalshThree</def>
+				<drawSize>(0.6,0.6)</drawSize>
+				<offsets>
+					<li>(0.50,0.064)</li>
+				</offsets>
+			</li>
+		</modExtensions>
+                  <equippedStatOffsets>
+  <MoveSpeed>-0.15</MoveSpeed>
+</equippedStatOffsets>
+
+    <weaponTags>
+      <li>SniperRifle</li>
+      <li>IndustrialGunAdvanced</li>
+	  <li>IndustrialGun</li>
+	  <li>MWPSR</li>
+	  <li>MWP</li>
+    <li>MWPUSA</li>
+    <li>MWPNEUTRAL</li>
+    </weaponTags>
+
+  </ThingDef>	
+ 
+                                                                               <!-- M2010, SP-X 80  -->
+		<ThingDef ParentName="GOGWeaponGun">
+    <defName>MW2_Gun_SPX80_SR</defName>
+    <label>SP-X 80 (M2010)</label>
+    <description>A long-range rifle tuned for reach and impact, pushing past standard engagement distances with a heavier cartridge. It favors deliberate, hard-hitting shots, trading speed for authority with every trigger pull.</description>
+    <graphicData>
+      <texPath>Things/Weapons/SP X 80</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1.088</drawSize>
+    </graphicData>
+    <soundInteract>MWP_Interact_SPX80</soundInteract>
+	<techLevel>Industrial</techLevel>
+	  <thingCategories>
+    <li>MWP_ThingCategory_SR_STK</li>
+  </thingCategories>
+    <statBases>
+      <WorkToMake>50500</WorkToMake>
+      <Mass>5.7</Mass>
+      <AccuracyTouch>0.4</AccuracyTouch>
+      <AccuracyShort>0.7</AccuracyShort>
+      <AccuracyMedium>0.6</AccuracyMedium>
+      <AccuracyLong>0.7</AccuracyLong>
+      <RangedWeapon_Cooldown>1.2</RangedWeapon_Cooldown>
+    </statBases>
+<recipeMaker>
+    <researchPrerequisites>
+<li>GOG_Research_Futurism</li>
+</researchPrerequisites>
+  <skillRequirements>
+    <Crafting>9</Crafting>
+  </skillRequirements>
+  <recipeUsers Inherit="False">
+    <li>TableMachining</li>
+  </recipeUsers>
+</recipeMaker>
+<smeltable>true</smeltable>
+<costList>
+    <Steel>65</Steel>
+    <Chemfuel>20</Chemfuel>
+    <ComponentIndustrial>8</ComponentIndustrial>
+  </costList>
+
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+		<hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>GOG_300Winchester_Bullet</defaultProjectile>
+        <warmupTime>3.0</warmupTime>
+        <range>39</range>
+        <burstShotCount>1</burstShotCount>
+        <ticksBetweenBurstShots>1</ticksBetweenBurstShots>
+        <soundCast>MWP_Shot_SPX80</soundCast>
+        <muzzleFlashScale>8</muzzleFlashScale>
+      </li>
+    </verbs>
+
+    <tools>
+      <li>
+        <label>stock</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>6</power>
+        <cooldownTime>1.2</cooldownTime>
+      </li>
+      <li>
+        <label>barrel</label>
+        <capacities>
+          <li>Poke</li>
+        </capacities>
+        <power>7</power>
+        <cooldownTime>1.3</cooldownTime>
+      </li>
+    </tools>
+	<modExtensions>
+			<li Class="MuzzleFlash.MuzzleFlashProps" MayRequire="IssacZhuang.MuzzleFlash">
+				<def>MF_StandardMuzzleFalshThree</def>
+				<drawSize>(0.6,0.6)</drawSize>
+				<offsets>
+					<li>(0.50,0.064)</li>
+				</offsets>
+			</li>
+		</modExtensions>
+                  <equippedStatOffsets>
+  <MoveSpeed>-0.15</MoveSpeed>
+</equippedStatOffsets>
+
+    <weaponTags>
+      <li>SniperRifle</li>
+      <li>IndustrialGunAdvanced</li>
+	  <li>IndustrialGun</li>
+	  <li>MWPSR</li>
+	  <li>MWP</li>
+    <li>MWPUSA</li>
+    <li>MWPUKR</li>
+    </weaponTags>
+
+  </ThingDef>																  
+															  
+															  
+  <!-- SP-X 80 MK2 INF -->
+  <ThingDef ParentName="GOGWeaponGun">
+    <defName>MW2_Gun_SPX80_INF_SR</defName>
+    <label>SP-X 80 INF (M2010)</label>
+    <description>A long-range rifle tuned for reach and impact, pushing past standard engagement distances with a heavier cartridge. It favors deliberate, hard-hitting shots, trading speed for authority with every trigger pull. INF stands for Infantry. This variant represents the standardise weapon used by a soldier. It's good in build and good at medium to long range. INF stands for Infantry. This variant represents the standardise weapon used by a soldier. It's good in build and good at medium to long range.</description>
+    <graphicData>
+      <texPath>Things/Weapons/Variants/INF/SP X 80 INF</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1.088</drawSize>
+    </graphicData>
+    <soundInteract>MWP_Interact_SPX80</soundInteract>
+	<techLevel>Industrial</techLevel>
+	  <thingCategories>
+    <li>MWP_ThingCategory_SR_INF</li>
+  </thingCategories>
+    <statBases>
+      <WorkToMake>500</WorkToMake>
+      <Mass>5.7</Mass>
+      <AccuracyTouch>0.3</AccuracyTouch>
+      <AccuracyShort>0.7</AccuracyShort>
+      <AccuracyMedium>0.7</AccuracyMedium>
+      <AccuracyLong>0.85</AccuracyLong>
+      <RangedWeapon_Cooldown>1.2</RangedWeapon_Cooldown>
+    </statBases>
+<recipeMaker>
+    <researchPrerequisites>
+<li>GOG_Research_Futurism</li>
+<li>GOG_Research_VariScopes</li>
+</researchPrerequisites>
+  <skillRequirements>
+    <Crafting>9</Crafting>
+  </skillRequirements>
+  <recipeUsers Inherit="False">
+    <li>MWP_CraftingTable</li>
+  </recipeUsers>
+</recipeMaker>
+<smeltable>true</smeltable>
+<costList>
+    <Steel>5</Steel>
+    <MW2_Gun_SPX80_SR>1</MW2_Gun_SPX80_SR>
+    <ComponentIndustrial>1</ComponentIndustrial>
+  </costList>
+
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+		<hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>GOG_300Winchester_Bullet</defaultProjectile>
+        <warmupTime>3.0</warmupTime>
+        <range>44</range>
+        <burstShotCount>1</burstShotCount>
+        <ticksBetweenBurstShots>1</ticksBetweenBurstShots>
+        <soundCast>MWP_Shot_SPX80</soundCast>
+        <muzzleFlashScale>8</muzzleFlashScale>
+      </li>
+    </verbs>
+
+    <tools>
+      <li>
+        <label>stock</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>6</power>
+        <cooldownTime>1.2</cooldownTime>
+      </li>
+      <li>
+        <label>barrel</label>
+        <capacities>
+          <li>Poke</li>
+        </capacities>
+        <power>7</power>
+        <cooldownTime>1.3</cooldownTime>
+      </li>
+    </tools>
+	<modExtensions>
+			<li Class="MuzzleFlash.MuzzleFlashProps" MayRequire="IssacZhuang.MuzzleFlash">
+				<def>MF_StandardMuzzleFalshThree</def>
+				<drawSize>(0.6,0.6)</drawSize>
+				<offsets>
+					<li>(0.50,0.064)</li>
+				</offsets>
+			</li>
+		</modExtensions>
+                  <equippedStatOffsets>
+  <MoveSpeed>-0.15</MoveSpeed>
+</equippedStatOffsets>
+
+    <weaponTags>
+      <li>SniperRifle</li>
+      <li>IndustrialGunAdvanced</li>
+	  <li>IndustrialGun</li>
+	  <li>MWPSR</li>
+	  <li>MWP</li>
+    <li>MWPUSA</li>
+    <li>MWPUKR</li>
+    </weaponTags>
+
+  </ThingDef>	
+  <!-- SP-X 80 MK2  CQC -->
+  <ThingDef ParentName="GOGWeaponGun">
+    <defName>MW2_Gun_SPX80_CQC_SR</defName>
+    <label>SP-X 80 CQC (M2010)</label>
+    <description>A long-range rifle tuned for reach and impact, pushing past standard engagement distances with a heavier cartridge. It favors deliberate, hard-hitting shots, trading speed for authority with every trigger pull.</description>
+    <graphicData>
+      <texPath>Things/Weapons/Variants/CQC/SP X 80 CQC</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1.088</drawSize>
+    </graphicData>
+    <soundInteract>MWP_Interact_SPX80</soundInteract>
+	<techLevel>Industrial</techLevel>
+	  <thingCategories>
+    <li>MWP_ThingCategory_SR_CQC</li>
+  </thingCategories>
+    <statBases>
+      <WorkToMake>500</WorkToMake>
+      <Mass>5.7</Mass>
+      <AccuracyTouch>0.5</AccuracyTouch>
+      <AccuracyShort>0.9</AccuracyShort>
+      <AccuracyMedium>0.6</AccuracyMedium>
+      <AccuracyLong>0.6</AccuracyLong>
+      <RangedWeapon_Cooldown>1.2</RangedWeapon_Cooldown>
+    </statBases>
+<recipeMaker>
+    <researchPrerequisites>
+<li>GOG_Research_Futurism</li>
+<li>GOG_Research_ACOGs</li>
+</researchPrerequisites>
+  <skillRequirements>
+    <Crafting>9</Crafting>
+  </skillRequirements>
+  <recipeUsers Inherit="False">
+    <li>MWP_CraftingTable</li>
+  </recipeUsers>
+</recipeMaker>
+<smeltable>true</smeltable>
+<costList>
+    <Steel>3</Steel>
+    <MW2_Gun_SPX80_SR>1</MW2_Gun_SPX80_SR>
+    <ComponentIndustrial>1</ComponentIndustrial>
+  </costList>
+
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+		<hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>GOG_300Winchester_Bullet</defaultProjectile>
+        <warmupTime>3.0</warmupTime>
+        <range>41</range>
+        <burstShotCount>1</burstShotCount>
+        <ticksBetweenBurstShots>1</ticksBetweenBurstShots>
+        <soundCast>MWP_Shot_SPX80</soundCast>
+        <muzzleFlashScale>8</muzzleFlashScale>
+      </li>
+    </verbs>
+
+    <tools>
+      <li>
+        <label>stock</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>6</power>
+        <cooldownTime>1.2</cooldownTime>
+      </li>
+      <li>
+        <label>barrel</label>
+        <capacities>
+          <li>Poke</li>
+        </capacities>
+        <power>7</power>
+        <cooldownTime>1.3</cooldownTime>
+      </li>
+    </tools>
+	<modExtensions>
+			<li Class="MuzzleFlash.MuzzleFlashProps" MayRequire="IssacZhuang.MuzzleFlash">
+				<def>MF_StandardMuzzleFalshThree</def>
+				<drawSize>(0.6,0.6)</drawSize>
+				<offsets>
+					<li>(0.50,0.064)</li>
+				</offsets>
+			</li>
+		</modExtensions>
+                  <equippedStatOffsets>
+  <MoveSpeed>-0.15</MoveSpeed>
+</equippedStatOffsets>
+
+    <weaponTags>
+      <li>SniperRifle</li>
+      <li>IndustrialGunAdvanced</li>
+	  <li>IndustrialGun</li>
+	  <li>MWPSR</li>
+	  <li>MWP</li>
+    <li>MWPUSA</li>
+    <li>MWPUKR</li>
+    </weaponTags>
+
+  </ThingDef>			
+  <!-- SP-X 80 MK2  SF -->
+<ThingDef ParentName="GOGWeaponGun">
+    <defName>MW2_Gun_SPX80_SF_SR</defName>
+    <label>SP-X 80 SF (M2010)</label>
+    <description>A long-range rifle tuned for reach and impact, pushing past standard engagement distances with a heavier cartridge. It favors deliberate, hard-hitting shots, trading speed for authority with every trigger pull. SF stands for Special Forces. This variant is equipped with a supressor and more quality teched gear. Perfect for anyone who needs to be stealthy and efficent.</description>
+    <graphicData>
+      <texPath>Things/Weapons/Variants/SF/SP X 80 SF</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1.038</drawSize>
+    </graphicData>
+    <soundInteract>MWP_Interact_SPX80</soundInteract>
+	<techLevel>Industrial</techLevel>
+	  <thingCategories>
+    <li>MWP_ThingCategory_SR_SF</li>
+  </thingCategories>
+    <statBases>
+      <WorkToMake>1000</WorkToMake>
+      <Mass>5.8</Mass>
+      <AccuracyTouch>0.6</AccuracyTouch>
+      <AccuracyShort>0.8</AccuracyShort>
+      <AccuracyMedium>0.55</AccuracyMedium>
+      <AccuracyLong>0.5</AccuracyLong>
+      <RangedWeapon_Cooldown>1.2</RangedWeapon_Cooldown>
+    </statBases>
+<recipeMaker>
+    <researchPrerequisites>
+<li>GOG_Research_Futurism</li>
+<li>GOG_Research_QuickSup</li>
+</researchPrerequisites>
+  <skillRequirements>
+    <Crafting>9</Crafting>
+  </skillRequirements>
+  <recipeUsers Inherit="False">
+    <li>MWP_CraftingTable</li>
+  </recipeUsers>
+</recipeMaker>
+<smeltable>true</smeltable>
+<costList>
+    <Steel>10</Steel>
+    <MW2_Gun_SPX80_SR>1</MW2_Gun_SPX80_SR>
+    <ComponentIndustrial>2</ComponentIndustrial>
+  </costList>
+
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+		<hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>GOG_300Winchester_Bullet</defaultProjectile>
+        <warmupTime>3.0</warmupTime>
+        <range>41</range>
+        <burstShotCount>1</burstShotCount>
+        <ticksBetweenBurstShots>1</ticksBetweenBurstShots>
+        <soundCast>MWP_Shot_SPX80_Sup</soundCast>
+        <muzzleFlashScale>8</muzzleFlashScale>
+      </li>
+    </verbs>
+
+    <tools>
+      <li>
+        <label>stock</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>6</power>
+        <cooldownTime>1.2</cooldownTime>
+      </li>
+      <li>
+        <label>barrel</label>
+        <capacities>
+          <li>Poke</li>
+        </capacities>
+        <power>7</power>
+        <cooldownTime>1.3</cooldownTime>
+      </li>
+    </tools>
+
+                  <equippedStatOffsets>
+  <MoveSpeed>-0.15</MoveSpeed>
+</equippedStatOffsets>
+
+    <weaponTags>
+      <li>SniperRifle</li>
+      <li>IndustrialGunAdvanced</li>
+	  <li>IndustrialGun</li>
+	  <li>MWPSR</li>
+	  <li>MWP</li>
+    <li>MWPUSA</li>
+    <li>MWPUKR</li>
+    </weaponTags>
+
+  </ThingDef>			
+  <!-- SP-X 80 MK2  THM -->
+    <ThingDef ParentName="GOGWeaponGun">
+    <defName>MW2_Gun_SPX80_THM_SR</defName>
+    <label>SP-X 80 THM (M2010)</label>
+    <description>A long-range rifle tuned for reach and impact, pushing past standard engagement distances with a heavier cartridge. It favors deliberate, hard-hitting shots, trading speed for authority with every trigger pull. THM stands for Thermals. This variant is equipped with a Thermal Scope. Being able to see your target lit up like a Christmas Tree makes target acquisition easier. However, when the target gets closer it becomes harder to see.</description>
+    <graphicData>
+      <texPath>Things/Weapons/Variants/THM/SP X 80 THM</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1.088</drawSize>
+    </graphicData>
+    <soundInteract>MWP_Interact_SPX80</soundInteract>
+	<techLevel>Industrial</techLevel>
+	  <thingCategories>
+    <li>MWP_ThingCategory_SR_THM</li>
+  </thingCategories>
+    <statBases>
+      <WorkToMake>1000</WorkToMake>
+      <Mass>5.8</Mass>
+      <AccuracyTouch>0.1</AccuracyTouch>
+      <AccuracyShort>0.6</AccuracyShort>
+      <AccuracyMedium>0.9</AccuracyMedium>
+      <AccuracyLong>0.75</AccuracyLong>
+      <RangedWeapon_Cooldown>1.2</RangedWeapon_Cooldown>
+    </statBases>
+<recipeMaker>
+    <researchPrerequisites>
+<li>GOG_Research_Futurism</li>
+<li>GOG_Research_THMScopes</li>
+</researchPrerequisites>
+  <skillRequirements>
+    <Crafting>9</Crafting>
+  </skillRequirements>
+  <recipeUsers Inherit="False">
+    <li>TableMachining</li>
+  </recipeUsers>
+</recipeMaker>
+<smeltable>true</smeltable>
+<costList>
+    <Steel>10</Steel>
+    <MW2_Gun_SPX80_SR>1</MW2_Gun_SPX80_SR>
+    <ComponentIndustrial>3</ComponentIndustrial>
+  </costList>
+
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+		<hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>GOG_300Winchester_Bullet</defaultProjectile>
+        <warmupTime>3.0</warmupTime>
+        <range>42</range>
+        <burstShotCount>1</burstShotCount>
+        <ticksBetweenBurstShots>1</ticksBetweenBurstShots>
+        <soundCast>MWP_Shot_SPX80</soundCast>
+        <muzzleFlashScale>8</muzzleFlashScale>
+      </li>
+    </verbs>
+
+    <tools>
+      <li>
+        <label>stock</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>6</power>
+        <cooldownTime>1.2</cooldownTime>
+      </li>
+      <li>
+        <label>barrel</label>
+        <capacities>
+          <li>Poke</li>
+        </capacities>
+        <power>7</power>
+        <cooldownTime>1.3</cooldownTime>
+      </li>
+    </tools>
+	<modExtensions>
+			<li Class="MuzzleFlash.MuzzleFlashProps" MayRequire="IssacZhuang.MuzzleFlash">
+				<def>MF_StandardMuzzleFalshThree</def>
+				<drawSize>(0.6,0.6)</drawSize>
+				<offsets>
+					<li>(0.50,0.064)</li>
+				</offsets>
+			</li>
+		</modExtensions>
+                  <equippedStatOffsets>
+  <MoveSpeed>-0.15</MoveSpeed>
+</equippedStatOffsets>
+
+    <weaponTags>
+      <li>SniperRifle</li>
+      <li>IndustrialGunAdvanced</li>
+	  <li>IndustrialGun</li>
+	  <li>MWPSR</li>
+	  <li>MWP</li>
+    <li>MWPUSA</li>
+    <li>MWPUKR</li>
+    </weaponTags>
+
+  </ThingDef>		
+  <!-- SP-X 80 MK2  RF -->
+<ThingDef ParentName="GOGWeaponGun">
+    <defName>MW2_Gun_SPX80_RF_SR</defName>
+    <label>SP-X 80 RF (M2010)</label>
+    <description>A long-range rifle tuned for reach and impact, pushing past standard engagement distances with a heavier cartridge. It favors deliberate, hard-hitting shots, trading speed for authority with every trigger pull. RF stands for Range Finder. This variant adds a Range Finding Device on the Scope that lase down a target and gives a range making for quicker target acquisition and better accuracy at the cost of... Cost.</description>
+    <graphicData>
+      <texPath>Things/Weapons/Variants/RF/SP X 80 RF</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1.088</drawSize>
+    </graphicData>
+    <soundInteract>MWP_Interact_SPX80</soundInteract>
+	<techLevel>Industrial</techLevel>
+	  <thingCategories>
+    <li>MWP_ThingCategory_SR_RF</li>
+  </thingCategories>
+    <statBases>
+      <WorkToMake>1000</WorkToMake>
+      <Mass>5.8</Mass>
+      <AccuracyTouch>0.1</AccuracyTouch>
+      <AccuracyShort>0.5</AccuracyShort>
+      <AccuracyMedium>0.8</AccuracyMedium>
+      <AccuracyLong>0.9</AccuracyLong>
+      <RangedWeapon_Cooldown>1.2</RangedWeapon_Cooldown>
+    </statBases>
+<recipeMaker>
+    <researchPrerequisites>
+<li>GOG_Research_Futurism</li>
+<li>GOG_Research_RangeFinders</li>
+</researchPrerequisites>
+  <skillRequirements>
+    <Crafting>9</Crafting>
+  </skillRequirements>
+  <recipeUsers Inherit="False">
+    <li>TableMachining</li>
+  </recipeUsers>
+</recipeMaker>
+<smeltable>true</smeltable>
+<costList>
+    <Steel>10</Steel>
+    <MW2_Gun_SPX80_SNP_SR>1</MW2_Gun_SPX80_SNP_SR>
+    <ComponentIndustrial>3</ComponentIndustrial>
+  </costList>
+
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+		<hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>GOG_300Winchester_Bullet</defaultProjectile>
+        <warmupTime>2.8</warmupTime>
+        <range>48</range>
+        <burstShotCount>1</burstShotCount>
+        <ticksBetweenBurstShots>1</ticksBetweenBurstShots>
+        <soundCast>MWP_Shot_SPX80</soundCast>
+        <muzzleFlashScale>8</muzzleFlashScale>
+      </li>
+    </verbs>
+
+    <tools>
+      <li>
+        <label>stock</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>6</power>
+        <cooldownTime>1.2</cooldownTime>
+      </li>
+      <li>
+        <label>barrel</label>
+        <capacities>
+          <li>Poke</li>
+        </capacities>
+        <power>7</power>
+        <cooldownTime>1.3</cooldownTime>
+      </li>
+    </tools>
+	<modExtensions>
+			<li Class="MuzzleFlash.MuzzleFlashProps" MayRequire="IssacZhuang.MuzzleFlash">
+				<def>MF_StandardMuzzleFalshThree</def>
+				<drawSize>(0.6,0.6)</drawSize>
+				<offsets>
+					<li>(0.50,0.064)</li>
+				</offsets>
+			</li>
+		</modExtensions>
+                  <equippedStatOffsets>
+  <MoveSpeed>-0.15</MoveSpeed>
+</equippedStatOffsets>
+
+    <weaponTags>
+      <li>SniperRifle</li>
+      <li>IndustrialGunAdvanced</li>
+	  <li>IndustrialGun</li>
+	  <li>MWPSR</li>
+	  <li>MWP</li>
+    <li>MWPUSA</li>
+    <li>MWPUKR</li>
+    </weaponTags>
+
+  </ThingDef>		
+  <!-- SP-X 80  SNP -->	
+<ThingDef ParentName="GOGWeaponGun">
+    <defName>MW2_Gun_SPX80_SNP_SR</defName>
+    <label>SP-X 80 SNP (M2010)</label>
+    <description>A long-range rifle tuned for reach and impact, pushing past standard engagement distances with a heavier cartridge. It favors deliberate, hard-hitting shots, trading speed for authority with every trigger pull. SNP stands for Sniper. Now you may be asking. Why is there a sniper variant when the thing is already a sniper? You still have to put a scope on otherwise it is just a regular rifle. This variants places a highpowered scope ontop of the weapon that excels at long range.</description>
+    <graphicData>
+      <texPath>Things/Weapons/Variants/SNP/SP X 80 SNP</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1.088</drawSize>
+    </graphicData>
+    <soundInteract>MWP_Interact_SPX80</soundInteract>
+	<techLevel>Industrial</techLevel>
+	  <thingCategories>
+    <li>MWP_ThingCategory_SR_SNP</li>
+  </thingCategories>
+    <statBases>
+      <WorkToMake>1000</WorkToMake>
+      <Mass>5.7</Mass>
+      <AccuracyTouch>0.1</AccuracyTouch>
+      <AccuracyShort>0.4</AccuracyShort>
+      <AccuracyMedium>0.7</AccuracyMedium>
+      <AccuracyLong>0.9</AccuracyLong>
+      <RangedWeapon_Cooldown>1.2</RangedWeapon_Cooldown>
+    </statBases>
+<recipeMaker>
+    <researchPrerequisites>
+<li>GOG_Research_Futurism</li>
+<li>GOG_Research_VariScopes</li>
+</researchPrerequisites>
+  <skillRequirements>
+    <Crafting>9</Crafting>
+  </skillRequirements>
+  <recipeUsers Inherit="False">
+    <li>TableMachining</li>
+  </recipeUsers>
+</recipeMaker>
+<smeltable>true</smeltable>
+<costList>
+    <Steel>10</Steel>
+    <MW2_Gun_SPX80_SR>1</MW2_Gun_SPX80_SR>
+    <ComponentIndustrial>1</ComponentIndustrial>
+  </costList>
+
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+		<hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>GOG_300Winchester_Bullet</defaultProjectile>
+        <warmupTime>3.2</warmupTime>
+        <range>47</range>
+        <burstShotCount>1</burstShotCount>
+        <ticksBetweenBurstShots>1</ticksBetweenBurstShots>
+        <soundCast>MWP_Shot_SPX80</soundCast>
+        <muzzleFlashScale>8</muzzleFlashScale>
+      </li>
+    </verbs>
+
+    <tools>
+      <li>
+        <label>stock</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>6</power>
+        <cooldownTime>1.2</cooldownTime>
+      </li>
+      <li>
+        <label>barrel</label>
+        <capacities>
+          <li>Poke</li>
+        </capacities>
+        <power>7</power>
+        <cooldownTime>1.3</cooldownTime>
+      </li>
+    </tools>
+	<modExtensions>
+			<li Class="MuzzleFlash.MuzzleFlashProps" MayRequire="IssacZhuang.MuzzleFlash">
+				<def>MF_StandardMuzzleFalshThree</def>
+				<drawSize>(0.6,0.6)</drawSize>
+				<offsets>
+					<li>(0.50,0.064)</li>
+				</offsets>
+			</li>
+		</modExtensions>
+                  <equippedStatOffsets>
+  <MoveSpeed>-0.15</MoveSpeed>
+</equippedStatOffsets>
+
+    <weaponTags>
+      <li>SniperRifle</li>
+      <li>IndustrialGunAdvanced</li>
+	  <li>IndustrialGun</li>
+	  <li>MWPSR</li>
+	  <li>MWP</li>
+    <li>MWPUSA</li>
+    <li>MWPUKR</li>
+    </weaponTags>
+
+  </ThingDef>		
+ 
+                                                                               <!-- AW50, Victus XMR  -->
+															  
+		<ThingDef ParentName="GOGWeaponGun">
+    <defName>MW2_Gun_VictusXMR_SR</defName>
+    <label>Victus XMR (AW50)</label>
+    <description>A heavy anti-materiel rifle designed to deliver extreme impact at long range. Its large-caliber rounds are intended to defeat hardened targets and equipment, with significant recoil that reflects its raw power and single-shot emphasis.</description>
+    <graphicData>
+      <texPath>Things/Weapons/Victus XMR</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1.12</drawSize>
+    </graphicData>
+    <soundInteract>MWP_Interact_VictusXMR</soundInteract>
+	<techLevel>Industrial</techLevel>
+	  <thingCategories>
+    <li>MWP_ThingCategory_SR_STK</li>
+  </thingCategories>
+    <statBases>
+      <WorkToMake>56500</WorkToMake>
+      <Mass>6.8</Mass>
+      <AccuracyTouch>0.3</AccuracyTouch>
+      <AccuracyShort>0.6</AccuracyShort>
+      <AccuracyMedium>0.6</AccuracyMedium>
+      <AccuracyLong>0.7</AccuracyLong>
+      <RangedWeapon_Cooldown>1.5</RangedWeapon_Cooldown>
+    </statBases>
+<recipeMaker>
+    <researchPrerequisites>
+<li>GOG_Research_PicRails</li>
+</researchPrerequisites>
+  <skillRequirements>
+    <Crafting>9</Crafting>
+  </skillRequirements>
+  <recipeUsers Inherit="False">
+    <li>TableMachining</li>
+  </recipeUsers>
+</recipeMaker>
+<smeltable>true</smeltable>
+<costList>
+    <Steel>75</Steel>
+    <Chemfuel>35</Chemfuel>
+    <ComponentIndustrial>8</ComponentIndustrial>
+  </costList>
+
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+		<hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>GOG_50BMG_Bullet</defaultProjectile>
+        <warmupTime>3.5</warmupTime>
+        <range>39</range>
+        <burstShotCount>1</burstShotCount>
+        <ticksBetweenBurstShots>1</ticksBetweenBurstShots>
+        <soundCast>MWP_Shot_VictusXMR</soundCast>
+        <muzzleFlashScale>8</muzzleFlashScale>
+      </li>
+    </verbs>
+
+    <tools>
+      <li>
+        <label>stock</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>6</power>
+        <cooldownTime>1.2</cooldownTime>
+      </li>
+      <li>
+        <label>barrel</label>
+        <capacities>
+          <li>Poke</li>
+        </capacities>
+        <power>7</power>
+        <cooldownTime>1.3</cooldownTime>
+      </li>
+    </tools>
+	<modExtensions>
+			<li Class="MuzzleFlash.MuzzleFlashProps" MayRequire="IssacZhuang.MuzzleFlash">
+				<def>MF_StandardMuzzleFalshThree</def>
+				<drawSize>(0.6,0.6)</drawSize>
+				<offsets>
+					<li>(0.50,0.064)</li>
+				</offsets>
+			</li>
+		</modExtensions>
+                  <equippedStatOffsets>
+  <MoveSpeed>-0.2</MoveSpeed>
+</equippedStatOffsets>
+
+    <weaponTags>
+      <li>SniperRifle</li>
+      <li>IndustrialGunAdvanced</li>
+	  <li>IndustrialGun</li>
+	  <li>MWPSR</li>
+	  <li>MWP</li>
+    <li>MWPAUS</li>
+    <li>MWPUK</li>
+    <li>MWPNEUTRAL</li>
+    </weaponTags>
+
+  </ThingDef>																		  
+															  
+  <!-- Victus XMR INF -->
+  <ThingDef ParentName="GOGWeaponGun">
+    <defName>MW2_Gun_VictusXMR_INF_SR</defName>
+    <label>Victus XMR INF (AW50)</label>
+    <description>A heavy anti-materiel rifle designed to deliver extreme impact at long range. Its large-caliber rounds are intended to defeat hardened targets and equipment, with significant recoil that reflects its raw power and single-shot emphasis. INF stands for Infantry. This variant represents the standardise weapon used by a soldier. It's good in build and good at medium to long range.</description>
+    <graphicData>
+      <texPath>Things/Weapons/Variants/INF/Victus XMR INF</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1.12</drawSize>
+    </graphicData>
+    <soundInteract>MWP_Interact_VictusXMR</soundInteract>
+	<techLevel>Industrial</techLevel>
+	  <thingCategories>
+    <li>MWP_ThingCategory_SR_INF</li>
+  </thingCategories>
+    <statBases>
+      <WorkToMake>500</WorkToMake>
+      <Mass>6.8</Mass>
+      <AccuracyTouch>0.25</AccuracyTouch>
+      <AccuracyShort>0.6</AccuracyShort>
+      <AccuracyMedium>0.7</AccuracyMedium>
+      <AccuracyLong>0.8</AccuracyLong>
+      <RangedWeapon_Cooldown>1.5</RangedWeapon_Cooldown>
+    </statBases>
+<recipeMaker>
+    <researchPrerequisites>
+<li>GOG_Research_VariScopes</li>
+</researchPrerequisites>
+  <skillRequirements>
+    <Crafting>9</Crafting>
+  </skillRequirements>
+  <recipeUsers Inherit="False">
+    <li>MWP_CraftingTable</li>
+  </recipeUsers>
+</recipeMaker>
+<smeltable>true</smeltable>
+<costList>
+    <Steel>5</Steel>
+    <MW2_Gun_VictusXMR_SR>1</MW2_Gun_VictusXMR_SR>
+    <ComponentIndustrial>1</ComponentIndustrial>
+  </costList>
+
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+		<hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>GOG_50BMG_Bullet</defaultProjectile>
+        <warmupTime>3.5</warmupTime>
+        <range>44</range>
+        <burstShotCount>1</burstShotCount>
+        <ticksBetweenBurstShots>1</ticksBetweenBurstShots>
+        <soundCast>MWP_Shot_VictusXMR</soundCast>
+        <muzzleFlashScale>8</muzzleFlashScale>
+      </li>
+    </verbs>
+
+    <tools>
+      <li>
+        <label>stock</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>6</power>
+        <cooldownTime>1.2</cooldownTime>
+      </li>
+      <li>
+        <label>barrel</label>
+        <capacities>
+          <li>Poke</li>
+        </capacities>
+        <power>7</power>
+        <cooldownTime>1.3</cooldownTime>
+      </li>
+    </tools>
+	<modExtensions>
+			<li Class="MuzzleFlash.MuzzleFlashProps" MayRequire="IssacZhuang.MuzzleFlash">
+				<def>MF_StandardMuzzleFalshThree</def>
+				<drawSize>(0.6,0.6)</drawSize>
+				<offsets>
+					<li>(0.50,0.064)</li>
+				</offsets>
+			</li>
+		</modExtensions>
+                  <equippedStatOffsets>
+  <MoveSpeed>-0.2</MoveSpeed>
+</equippedStatOffsets>
+
+    <weaponTags>
+      <li>SniperRifle</li>
+      <li>IndustrialGunAdvanced</li>
+	  <li>IndustrialGun</li>
+	  <li>MWPSR</li>
+	  <li>MWP</li>
+    <li>MWPAUS</li>
+    <li>MWPUK</li>
+    <li>MWPNEUTRAL</li>
+    </weaponTags>
+
+  </ThingDef>		
+  <!-- Victus XMR  CQC -->
+  <ThingDef ParentName="GOGWeaponGun">
+    <defName>MW2_Gun_VictusXMR_CQC_SR</defName>
+    <label>Victus XMR CQC (AW50)</label>
+    <description>A heavy anti-materiel rifle designed to deliver extreme impact at long range. Its large-caliber rounds are intended to defeat hardened targets and equipment, with significant recoil that reflects its raw power and single-shot emphasis. CQC stands for Close Quaters Combat. This variant is designed for upclose encounters like room clearing and urban warfare. Sacrifices long range for better short range accuracy.</description>
+    <graphicData>
+      <texPath>Things/Weapons/Variants/CQC/Victus XMR CQC</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1.12</drawSize>
+    </graphicData>
+    <soundInteract>MWP_Interact_VictusXMR</soundInteract>
+	<techLevel>Industrial</techLevel>
+	  <thingCategories>
+    <li>MWP_ThingCategory_SR_CQC</li>
+  </thingCategories>
+    <statBases>
+      <WorkToMake>500</WorkToMake>
+      <Mass>6.8</Mass>
+      <AccuracyTouch>0.4</AccuracyTouch>
+      <AccuracyShort>0.8</AccuracyShort>
+      <AccuracyMedium>0.6</AccuracyMedium>
+      <AccuracyLong>0.6</AccuracyLong>
+      <RangedWeapon_Cooldown>1.5</RangedWeapon_Cooldown>
+    </statBases>
+<recipeMaker>
+    <researchPrerequisites>
+<li>GOG_Research_ACOGs</li>
+</researchPrerequisites>
+  <skillRequirements>
+    <Crafting>9</Crafting>
+  </skillRequirements>
+  <recipeUsers Inherit="False">
+    <li>TableMachining</li>
+  </recipeUsers>
+</recipeMaker>
+<smeltable>true</smeltable>
+<costList>
+    <Steel>3</Steel>
+    <MW2_Gun_VictusXMR_SR>1</MW2_Gun_VictusXMR_SR>
+    <ComponentIndustrial>1</ComponentIndustrial>
+  </costList>
+
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+		<hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>GOG_50BMG_Bullet</defaultProjectile>
+        <warmupTime>3.5</warmupTime>
+        <range>41</range>
+        <burstShotCount>1</burstShotCount>
+        <ticksBetweenBurstShots>1</ticksBetweenBurstShots>
+        <soundCast>MWP_Shot_VictusXMR</soundCast>
+        <muzzleFlashScale>8</muzzleFlashScale>
+      </li>
+    </verbs>
+
+    <tools>
+      <li>
+        <label>stock</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>6</power>
+        <cooldownTime>1.2</cooldownTime>
+      </li>
+      <li>
+        <label>barrel</label>
+        <capacities>
+          <li>Poke</li>
+        </capacities>
+        <power>7</power>
+        <cooldownTime>1.3</cooldownTime>
+      </li>
+    </tools>
+	<modExtensions>
+			<li Class="MuzzleFlash.MuzzleFlashProps" MayRequire="IssacZhuang.MuzzleFlash">
+				<def>MF_StandardMuzzleFalshThree</def>
+				<drawSize>(0.6,0.6)</drawSize>
+				<offsets>
+					<li>(0.50,0.064)</li>
+				</offsets>
+			</li>
+		</modExtensions>
+                  <equippedStatOffsets>
+  <MoveSpeed>-0.2</MoveSpeed>
+</equippedStatOffsets>
+
+    <weaponTags>
+      <li>SniperRifle</li>
+      <li>IndustrialGunAdvanced</li>
+	  <li>IndustrialGun</li>
+	  <li>MWPSR</li>
+	  <li>MWP</li>
+    <li>MWPAUS</li>
+    <li>MWPUK</li>
+    <li>MWPNEUTRAL</li>
+    </weaponTags>
+
+  </ThingDef>		
+  <!-- Victus XMR  SF -->
+<ThingDef ParentName="GOGWeaponGun">
+    <defName>MW2_Gun_VictusXMR_SF_SR</defName>
+    <label>Victus XMR SF (AW50)</label>
+    <description>A heavy anti-materiel rifle designed to deliver extreme impact at long range. Its large-caliber rounds are intended to defeat hardened targets and equipment, with significant recoil that reflects its raw power and single-shot emphasis.</description>
+    <graphicData>
+      <texPath>Things/Weapons/Variants/SF/Victus XMR SF</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1.14</drawSize>
+    </graphicData>
+    <soundInteract>MWP_Interact_VictusXMR</soundInteract>
+	<techLevel>Industrial</techLevel>
+	  <thingCategories>
+    <li>MWP_ThingCategory_SR_SF</li>
+  </thingCategories>
+    <statBases>
+      <WorkToMake>1000</WorkToMake>
+      <Mass>6.9</Mass>
+      <AccuracyTouch>0.5</AccuracyTouch>
+      <AccuracyShort>0.7</AccuracyShort>
+      <AccuracyMedium>0.55</AccuracyMedium>
+      <AccuracyLong>0.5</AccuracyLong>
+      <RangedWeapon_Cooldown>1.5</RangedWeapon_Cooldown>
+    </statBases>
+<recipeMaker>
+    <researchPrerequisites>
+<li>GOG_Research_QuickSup</li>
+</researchPrerequisites>
+  <skillRequirements>
+    <Crafting>9</Crafting>
+  </skillRequirements>
+  <recipeUsers Inherit="False">
+    <li>MWP_CraftingTable</li>
+  </recipeUsers>
+</recipeMaker>
+<smeltable>true</smeltable>
+<costList>
+    <Steel>10</Steel>
+    <MW2_Gun_VictusXMR_SR>1</MW2_Gun_VictusXMR_SR>
+    <ComponentIndustrial>2</ComponentIndustrial>
+  </costList>
+
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+		<hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>GOG_50BMG_Bullet</defaultProjectile>
+        <warmupTime>3.5</warmupTime>
+        <range>41</range>
+        <burstShotCount>1</burstShotCount>
+        <ticksBetweenBurstShots>1</ticksBetweenBurstShots>
+        <soundCast>MWP_Shot_VictusXMR_Sup</soundCast>
+        <muzzleFlashScale>8</muzzleFlashScale>
+      </li>
+    </verbs>
+
+    <tools>
+      <li>
+        <label>stock</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>6</power>
+        <cooldownTime>1.2</cooldownTime>
+      </li>
+      <li>
+        <label>barrel</label>
+        <capacities>
+          <li>Poke</li>
+        </capacities>
+        <power>7</power>
+        <cooldownTime>1.3</cooldownTime>
+      </li>
+    </tools>
+
+                  <equippedStatOffsets>
+  <MoveSpeed>-0.2</MoveSpeed>
+</equippedStatOffsets>
+
+    <weaponTags>
+      <li>SniperRifle</li>
+      <li>IndustrialGunAdvanced</li>
+	  <li>IndustrialGun</li>
+	  <li>MWPSR</li>
+	  <li>MWP</li>
+    <li>MWPAUSStealth</li>
+    <li>MWPUKStealth</li>
+    <li>MWPNEUTRALStealth</li>
+    </weaponTags>
+
+  </ThingDef>		
+  <!-- Victus XMR  THM -->
+    <ThingDef ParentName="GOGWeaponGun">
+    <defName>MW2_Gun_VictusXMR_THM_SR</defName>
+    <label>Victus XMR THM (AW50)</label>
+    <description>A heavy anti-materiel rifle designed to deliver extreme impact at long range. Its large-caliber rounds are intended to defeat hardened targets and equipment, with significant recoil that reflects its raw power and single-shot emphasis. THM stands for Thermals. This variant is equipped with a Thermal Scope. Being able to see your target lit up like a Christmas Tree makes target acquisition easier. However, when the target gets closer it becomes harder to see.</description>
+    <graphicData>
+      <texPath>Things/Weapons/Variants/THM/Victus XMR THM</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1.12</drawSize>
+    </graphicData>
+    <soundInteract>MWP_Interact_VictusXMR</soundInteract>
+	<techLevel>Industrial</techLevel>
+	  <thingCategories>
+    <li>MWP_ThingCategory_SR_THM</li>
+  </thingCategories>
+    <statBases>
+      <WorkToMake>2000</WorkToMake>
+      <Mass>6.9</Mass>
+      <AccuracyTouch>0.1</AccuracyTouch>
+      <AccuracyShort>0.5</AccuracyShort>
+      <AccuracyMedium>0.9</AccuracyMedium>
+      <AccuracyLong>0.75</AccuracyLong>
+      <RangedWeapon_Cooldown>1.5</RangedWeapon_Cooldown>
+    </statBases>
+<recipeMaker>
+    <researchPrerequisites>
+<li>GOG_Research_THMScopes</li>
+</researchPrerequisites>
+  <skillRequirements>
+    <Crafting>9</Crafting>
+  </skillRequirements>
+  <recipeUsers Inherit="False">
+    <li>TableMachining</li>
+  </recipeUsers>
+</recipeMaker>
+<smeltable>true</smeltable>
+<costList>
+    <Steel>10</Steel>
+    <MW2_Gun_VictusXMR_SR>1</MW2_Gun_VictusXMR_SR>
+    <ComponentIndustrial>3</ComponentIndustrial>
+  </costList>
+
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+		<hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>GOG_50BMG_Bullet</defaultProjectile>
+        <warmupTime>3.5</warmupTime>
+        <range>32</range>
+        <burstShotCount>1</burstShotCount>
+        <ticksBetweenBurstShots>1</ticksBetweenBurstShots>
+        <soundCast>MWP_Shot_VictusXMR</soundCast>
+        <muzzleFlashScale>8</muzzleFlashScale>
+      </li>
+    </verbs>
+
+    <tools>
+      <li>
+        <label>stock</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>6</power>
+        <cooldownTime>1.2</cooldownTime>
+      </li>
+      <li>
+        <label>barrel</label>
+        <capacities>
+          <li>Poke</li>
+        </capacities>
+        <power>7</power>
+        <cooldownTime>1.3</cooldownTime>
+      </li>
+    </tools>
+	<modExtensions>
+			<li Class="MuzzleFlash.MuzzleFlashProps" MayRequire="IssacZhuang.MuzzleFlash">
+				<def>MF_StandardMuzzleFalshThree</def>
+				<drawSize>(0.6,0.6)</drawSize>
+				<offsets>
+					<li>(0.50,0.064)</li>
+				</offsets>
+			</li>
+		</modExtensions>
+                  <equippedStatOffsets>
+  <MoveSpeed>-0.2</MoveSpeed>
+</equippedStatOffsets>
+
+    <weaponTags>
+      <li>SniperRifle</li>
+      <li>IndustrialGunAdvanced</li>
+	  <li>IndustrialGun</li>
+	  <li>MWPSR</li>
+	  <li>MWP</li>
+    <li>MWPAUS</li>
+    <li>MWPUK</li>
+    <li>MWPNEUTRAL</li>
+    </weaponTags>
+
+  </ThingDef>		
+  <!-- Victus XMR  RF -->
+<ThingDef ParentName="GOGWeaponGun">
+    <defName>MW2_Gun_VictusXMR_RF_SR</defName>
+    <label>Victus XMR RF (AW50)</label>
+    <description>A heavy anti-materiel rifle designed to deliver extreme impact at long range. Its large-caliber rounds are intended to defeat hardened targets and equipment, with significant recoil that reflects its raw power and single-shot emphasis. RF stands for Range Finder. This variant adds a Range Finding Device on the Scope that lase down a target and gives a range making for quicker target acquisition and better accuracy at the cost of... Cost.</description>
+    <graphicData>
+      <texPath>Things/Weapons/Variants/RF/Victus XMR RF</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1.12</drawSize>
+    </graphicData>
+    <soundInteract>MWP_Interact_VictusXMR</soundInteract>
+	<techLevel>Industrial</techLevel>
+	  <thingCategories>
+    <li>MWP_ThingCategory_SR_RF</li>
+  </thingCategories>
+    <statBases>
+      <WorkToMake>1000</WorkToMake>
+      <Mass>6.9</Mass>
+      <AccuracyTouch>0.1</AccuracyTouch>
+      <AccuracyShort>0.4</AccuracyShort>
+      <AccuracyMedium>0.8</AccuracyMedium>
+      <AccuracyLong>0.9</AccuracyLong>
+      <RangedWeapon_Cooldown>1.5</RangedWeapon_Cooldown>
+    </statBases>
+<recipeMaker>
+    <researchPrerequisites>
+<li>GOG_Research_RangeFinders</li>
+</researchPrerequisites>
+  <skillRequirements>
+    <Crafting>9</Crafting>
+  </skillRequirements>
+  <recipeUsers Inherit="False">
+    <li>TableMachining</li>
+  </recipeUsers>
+</recipeMaker>
+<smeltable>true</smeltable>
+<costList>
+    <Steel>10</Steel>
+    <MW2_Gun_VictusXMR_SNP_SR>1</MW2_Gun_VictusXMR_SNP_SR>
+    <ComponentIndustrial>3</ComponentIndustrial>
+  </costList>
+
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+		<hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>GOG_50BMG_Bullet</defaultProjectile>
+        <warmupTime>3.3</warmupTime>
+        <range>48</range>
+        <burstShotCount>1</burstShotCount>
+        <ticksBetweenBurstShots>1</ticksBetweenBurstShots>
+        <soundCast>MWP_Shot_VictusXMR</soundCast>
+        <muzzleFlashScale>8</muzzleFlashScale>
+      </li>
+    </verbs>
+
+    <tools>
+      <li>
+        <label>stock</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>6</power>
+        <cooldownTime>1.2</cooldownTime>
+      </li>
+      <li>
+        <label>barrel</label>
+        <capacities>
+          <li>Poke</li>
+        </capacities>
+        <power>7</power>
+        <cooldownTime>1.3</cooldownTime>
+      </li>
+    </tools>
+	<modExtensions>
+			<li Class="MuzzleFlash.MuzzleFlashProps" MayRequire="IssacZhuang.MuzzleFlash">
+				<def>MF_StandardMuzzleFalshThree</def>
+				<drawSize>(0.6,0.6)</drawSize>
+				<offsets>
+					<li>(0.50,0.064)</li>
+				</offsets>
+			</li>
+		</modExtensions>
+                  <equippedStatOffsets>
+  <MoveSpeed>-0.2</MoveSpeed>
+</equippedStatOffsets>
+
+    <weaponTags>
+      <li>SniperRifle</li>
+      <li>IndustrialGunAdvanced</li>
+	  <li>IndustrialGun</li>
+	  <li>MWPSR</li>
+	  <li>MWP</li>
+    <li>MWPAUS</li>
+    <li>MWPUK</li>
+    <li>MWPNEUTRAL</li>
+    </weaponTags>
+
+  </ThingDef>		
+  <!-- Victus XMR  SNP -->	
+<ThingDef ParentName="GOGWeaponGun">
+    <defName>MW2_Gun_VictusXMR_SNP_SR</defName>
+    <label>Victus XMR SNP (AW50)</label>
+    <description>A heavy anti-materiel rifle designed to deliver extreme impact at long range. Its large-caliber rounds are intended to defeat hardened targets and equipment, with significant recoil that reflects its raw power and single-shot emphasis. SNP stands for Sniper. Now you may be asking. Why is there a sniper variant when the thing is already a sniper? You still have to put a scope on otherwise it is just a regular rifle. This variants places a highpowered scope ontop of the weapon that excels at long range.</description>
+    <graphicData>
+      <texPath>Things/Weapons/Variants/SNP/Victus XMR SNP</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1.12</drawSize>
+    </graphicData>
+    <soundInteract>MWP_Interact_VictusXMR</soundInteract>
+	<techLevel>Industrial</techLevel>
+	  <thingCategories>
+    <li>MWP_ThingCategory_SR_SNP</li>
+  </thingCategories>
+    <statBases>
+      <WorkToMake>1000</WorkToMake>
+      <Mass>6.8</Mass>
+      <AccuracyTouch>0.1</AccuracyTouch>
+      <AccuracyShort>0.3</AccuracyShort>
+      <AccuracyMedium>0.7</AccuracyMedium>
+      <AccuracyLong>0.9</AccuracyLong>
+      <RangedWeapon_Cooldown>1.5</RangedWeapon_Cooldown>
+    </statBases>
+<recipeMaker>
+    <researchPrerequisites>
+<li>GOG_Research_VariScopes</li>
+</researchPrerequisites>
+  <skillRequirements>
+    <Crafting>9</Crafting>
+  </skillRequirements>
+  <recipeUsers Inherit="False">
+    <li>TableMachining</li>
+    <li>MWP_CraftingTable</li>
+  </recipeUsers>
+</recipeMaker>
+<smeltable>true</smeltable>
+<costList>
+    <Steel>10</Steel>
+    <MW2_Gun_VictusXMR_SR>1</MW2_Gun_VictusXMR_SR>
+    <ComponentIndustrial>1</ComponentIndustrial>
+  </costList>
+
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+		<hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>GOG_50BMG_Bullet</defaultProjectile>
+        <warmupTime>3.5</warmupTime>
+        <range>47</range>
+        <burstShotCount>1</burstShotCount>
+        <ticksBetweenBurstShots>1</ticksBetweenBurstShots>
+        <soundCast>MWP_Shot_VictusXMR</soundCast>
+        <muzzleFlashScale>8</muzzleFlashScale>
+      </li>
+    </verbs>
+
+    <tools>
+      <li>
+        <label>stock</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>6</power>
+        <cooldownTime>1.2</cooldownTime>
+      </li>
+      <li>
+        <label>barrel</label>
+        <capacities>
+          <li>Poke</li>
+        </capacities>
+        <power>7</power>
+        <cooldownTime>1.3</cooldownTime>
+      </li>
+    </tools>
+	<modExtensions>
+			<li Class="MuzzleFlash.MuzzleFlashProps" MayRequire="IssacZhuang.MuzzleFlash">
+				<def>MF_StandardMuzzleFalshThree</def>
+				<drawSize>(0.6,0.6)</drawSize>
+				<offsets>
+					<li>(0.50,0.064)</li>
+				</offsets>
+			</li>
+		</modExtensions>
+                  <equippedStatOffsets>
+  <MoveSpeed>-0.2</MoveSpeed>
+</equippedStatOffsets>
+
+    <weaponTags>
+      <li>SniperRifle</li>
+      <li>IndustrialGunAdvanced</li>
+	  <li>IndustrialGun</li>
+	  <li>MWPSR</li>
+	  <li>MWP</li>
+    <li>MWPAUS</li>
+    <li>MWPUK</li>
+    <li>MWPNEUTRAL</li>
+    </weaponTags>
+
+  </ThingDef>		
+ 		
+                                                                               <!-- M200 Intervention, FJX Imperium  -->
+															  
+		<ThingDef ParentName="GOGWeaponGun">
+    <defName>MW2_Gun_FJXImperium_SR</defName>
+    <label>FJX Imperium (M200 Intervention)</label>
+    <description>A bolt-action rifle built for long-range precision with a focus on clean, decisive shots. Its high-velocity cartridge and stable platform reward careful aim, delivering strong performance at extended distances with a deliberate firing rhythm. Or you can just quick scope things.</description>
+    <graphicData>
+      <texPath>Things/Weapons/FJX Imperium</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1.01</drawSize>
+    </graphicData>
+    <soundInteract>MWP_Interact_FJXImperium</soundInteract>
+	<techLevel>Industrial</techLevel>
+	  <thingCategories>
+    <li>MWP_ThingCategory_SR_STK</li>
+  </thingCategories>
+    <statBases>
+      <WorkToMake>58000</WorkToMake>
+      <Mass>7</Mass>
+      <AccuracyTouch>0.6</AccuracyTouch>
+      <AccuracyShort>0.4</AccuracyShort>
+      <AccuracyMedium>0.7</AccuracyMedium>
+      <AccuracyLong>0.7</AccuracyLong>
+      <RangedWeapon_Cooldown>1.5</RangedWeapon_Cooldown>
+    </statBases>
+<recipeMaker>
+    <researchPrerequisites>
+<li>GOG_Research_AntiMaterial</li>
+</researchPrerequisites>
+  <skillRequirements>
+    <Crafting>10</Crafting>
+  </skillRequirements>
+  <recipeUsers Inherit="False">
+    <li>TableMachining</li>
+  </recipeUsers>
+</recipeMaker>
+<smeltable>true</smeltable>
+<costList>
+    <Steel>70</Steel>
+    <Chemfuel>25</Chemfuel>
+    <ComponentIndustrial>7</ComponentIndustrial>
+  </costList>
+
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+		<hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>GOG_50BMG_Bullet</defaultProjectile>
+        <warmupTime>4.0</warmupTime>
+        <range>40</range>
+        <burstShotCount>1</burstShotCount>
+        <ticksBetweenBurstShots>1</ticksBetweenBurstShots>
+        <soundCast>MWP_Shot_FJXImperium</soundCast>
+        <muzzleFlashScale>8</muzzleFlashScale>
+      </li>
+    </verbs>
+
+    <tools>
+      <li>
+        <label>stock</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>6</power>
+        <cooldownTime>1.2</cooldownTime>
+      </li>
+      <li>
+        <label>barrel</label>
+        <capacities>
+          <li>Poke</li>
+        </capacities>
+        <power>7</power>
+        <cooldownTime>1.3</cooldownTime>
+      </li>
+    </tools>
+	<modExtensions>
+			<li Class="MuzzleFlash.MuzzleFlashProps" MayRequire="IssacZhuang.MuzzleFlash">
+				<def>MF_StandardMuzzleFalshThree</def>
+				<drawSize>(0.6,0.6)</drawSize>
+				<offsets>
+					<li>(0.508,0.064)</li>
+				</offsets>
+			</li>
+		</modExtensions>
+                  <equippedStatOffsets>
+  <MoveSpeed>-0.2</MoveSpeed>
+</equippedStatOffsets>
+
+    <weaponTags>
+      <li>SniperRifle</li>
+      <li>IndustrialGunAdvanced</li>
+	  <li>IndustrialGun</li>
+	  <li>MWPSR</li>
+	  <li>MWP</li>
+    <li>MWPUS</li>
+    <li>MWPCIV</li>
+    <li>MWPNEUTRAL</li>
+    </weaponTags>
+
+  </ThingDef>															  
+															  
+  <!-- FJX Imperium INF -->
+  <ThingDef ParentName="GOGWeaponGun">
+    <defName>MW2_Gun_FJXImperium_INF_SR</defName>
+    <label>FJX Imperium INF (M200 Intervention)</label>
+    <description>A bolt-action rifle built for long-range precision with a focus on clean, decisive shots. Its high-velocity cartridge and stable platform reward careful aim, delivering strong performance at extended distances with a deliberate firing rhythm. Or you can just quick scope things. INF stands for Infantry. This variant represents the standardise weapon used by a soldier. It's good in build and good at medium to long range.</description>
+    <graphicData>
+      <texPath>Things/Weapons/Variants/INF/FJX Imperium INF</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1.01</drawSize>
+    </graphicData>
+    <soundInteract>MWP_Interact_FJXImperium</soundInteract>
+	<techLevel>Industrial</techLevel>
+	  <thingCategories>
+    <li>MWP_ThingCategory_SR_INF</li>
+  </thingCategories>
+    <statBases>
+      <WorkToMake>500</WorkToMake>
+      <Mass>7</Mass>
+      <AccuracyTouch>0.55</AccuracyTouch>
+      <AccuracyShort>0.4</AccuracyShort>
+      <AccuracyMedium>0.8</AccuracyMedium>
+      <AccuracyLong>0.85</AccuracyLong>
+      <RangedWeapon_Cooldown>1.5</RangedWeapon_Cooldown>
+    </statBases>
+<recipeMaker>
+    <researchPrerequisites>
+<li>GOG_Research_AntiMaterial</li>
+</researchPrerequisites>
+  <skillRequirements>
+    <Crafting>10</Crafting>
+  </skillRequirements>
+  <recipeUsers Inherit="False">
+    <li>TableMachining</li>
+  </recipeUsers>
+</recipeMaker>
+<smeltable>true</smeltable>
+<costList>
+    <Steel>5</Steel>
+    <MW2_Gun_FJXImperium_SR>1</MW2_Gun_FJXImperium_SR>
+    <ComponentIndustrial>1</ComponentIndustrial>
+  </costList>
+
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+		<hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>GOG_50BMG_Bullet</defaultProjectile>
+        <warmupTime>4.0</warmupTime>
+        <range>45</range>
+        <burstShotCount>1</burstShotCount>
+        <ticksBetweenBurstShots>1</ticksBetweenBurstShots>
+        <soundCast>MWP_Shot_FJXImperium</soundCast>
+        <muzzleFlashScale>8</muzzleFlashScale>
+      </li>
+    </verbs>
+
+    <tools>
+      <li>
+        <label>stock</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>6</power>
+        <cooldownTime>1.2</cooldownTime>
+      </li>
+      <li>
+        <label>barrel</label>
+        <capacities>
+          <li>Poke</li>
+        </capacities>
+        <power>7</power>
+        <cooldownTime>1.3</cooldownTime>
+      </li>
+    </tools>
+	<modExtensions>
+			<li Class="MuzzleFlash.MuzzleFlashProps" MayRequire="IssacZhuang.MuzzleFlash">
+				<def>MF_StandardMuzzleFalshThree</def>
+				<drawSize>(0.6,0.6)</drawSize>
+				<offsets>
+					<li>(0.508,0.064)</li>
+				</offsets>
+			</li>
+		</modExtensions>
+                  <equippedStatOffsets>
+  <MoveSpeed>-0.2</MoveSpeed>
+</equippedStatOffsets>
+
+    <weaponTags>
+      <li>SniperRifle</li>
+      <li>IndustrialGunAdvanced</li>
+	  <li>IndustrialGun</li>
+	  <li>MWPSR</li>
+	  <li>MWP</li>
+    <li>MWPUS</li>
+    <li>MWPCIV</li>
+    <li>MWPNEUTRAL</li>
+    </weaponTags>
+
+  </ThingDef>	
+  <!-- FJX Imperium  CQC -->
+  <ThingDef ParentName="GOGWeaponGun">
+    <defName>MW2_Gun_FJXImperium_CQC_SR</defName>
+    <label>FJX Imperium CQC (M200 Intervention)</label>
+    <description>A bolt-action rifle built for long-range precision with a focus on clean, decisive shots. Its high-velocity cartridge and stable platform reward careful aim, delivering strong performance at extended distances with a deliberate firing rhythm. Or you can just quick scope things.</description>
+    <graphicData>
+      <texPath>Things/Weapons/Variants/CQC/FJX Imperium CQC</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1.01</drawSize>
+    </graphicData>
+    <soundInteract>MWP_Interact_FJXImperium</soundInteract>
+	<techLevel>Industrial</techLevel>
+	  <thingCategories>
+    <li>MWP_ThingCategory_SR_CQC</li>
+  </thingCategories>
+    <statBases>
+      <WorkToMake>500</WorkToMake>
+      <Mass>7</Mass>
+      <AccuracyTouch>0.7</AccuracyTouch>
+      <AccuracyShort>0.6</AccuracyShort>
+      <AccuracyMedium>0.7</AccuracyMedium>
+      <AccuracyLong>0.6</AccuracyLong>
+      <RangedWeapon_Cooldown>1.5</RangedWeapon_Cooldown>
+    </statBases>
+<recipeMaker>
+    <researchPrerequisites>
+<li>GOG_Research_AntiMaterial</li>
+<li>GOG_Research_ACOGs</li>
+</researchPrerequisites>
+  <skillRequirements>
+    <Crafting>10</Crafting>
+  </skillRequirements>
+  <recipeUsers Inherit="False">
+    <li>TableMachining</li>
+  </recipeUsers>
+</recipeMaker>
+<smeltable>true</smeltable>
+<costList>
+    <Steel>3</Steel>
+    <MW2_Gun_FJXImperium_SR>1</MW2_Gun_FJXImperium_SR>
+    <ComponentIndustrial>1</ComponentIndustrial>
+  </costList>
+
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+		<hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>GOG_50BMG_Bullet</defaultProjectile>
+        <warmupTime>4.0</warmupTime>
+        <range>42</range>
+        <burstShotCount>1</burstShotCount>
+        <ticksBetweenBurstShots>1</ticksBetweenBurstShots>
+        <soundCast>MWP_Shot_FJXImperium</soundCast>
+        <muzzleFlashScale>8</muzzleFlashScale>
+      </li>
+    </verbs>
+
+    <tools>
+      <li>
+        <label>stock</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>6</power>
+        <cooldownTime>1.2</cooldownTime>
+      </li>
+      <li>
+        <label>barrel</label>
+        <capacities>
+          <li>Poke</li>
+        </capacities>
+        <power>7</power>
+        <cooldownTime>1.3</cooldownTime>
+      </li>
+    </tools>
+	<modExtensions>
+			<li Class="MuzzleFlash.MuzzleFlashProps" MayRequire="IssacZhuang.MuzzleFlash">
+				<def>MF_StandardMuzzleFalshThree</def>
+				<drawSize>(0.6,0.6)</drawSize>
+				<offsets>
+					<li>(0.508,0.064)</li>
+				</offsets>
+			</li>
+		</modExtensions>
+                  <equippedStatOffsets>
+  <MoveSpeed>-0.2</MoveSpeed>
+</equippedStatOffsets>
+
+    <weaponTags>
+      <li>SniperRifle</li>
+      <li>IndustrialGunAdvanced</li>
+	  <li>IndustrialGun</li>
+	  <li>MWPSR</li>
+	  <li>MWP</li>
+    <li>MWPUS</li>
+    <li>MWPCIV</li>
+    <li>MWPNEUTRAL</li>
+    </weaponTags>
+
+  </ThingDef>	
+  <!-- FJX Imperium  SF -->
+<ThingDef ParentName="GOGWeaponGun">
+    <defName>MW2_Gun_FJXImperium_SF_SR</defName>
+    <label>FJX Imperium SF (M200 Intervention)</label>
+    <description>A bolt-action rifle built for long-range precision with a focus on clean, decisive shots. Its high-velocity cartridge and stable platform reward careful aim, delivering strong performance at extended distances with a deliberate firing rhythm. Or you can just quick scope things. SF stands for Special Forces. This variant is equipped with a supressor and more quality teched gear. Perfect for anyone who needs to be stealthy and efficent.</description>
+    <graphicData>
+      <texPath>Things/Weapons/Variants/SF/FJX Imperium SF</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1.01</drawSize>
+    </graphicData>
+    <soundInteract>MWP_Interact_FJXImperium</soundInteract>
+	<techLevel>Industrial</techLevel>
+	  <thingCategories>
+    <li>MWP_ThingCategory_SR_SF</li>
+  </thingCategories>
+    <statBases>
+      <WorkToMake>1000</WorkToMake>
+      <Mass>7.1</Mass>
+      <AccuracyTouch>0.8</AccuracyTouch>
+      <AccuracyShort>0.6</AccuracyShort>
+      <AccuracyMedium>0.65</AccuracyMedium>
+      <AccuracyLong>0.5</AccuracyLong>
+      <RangedWeapon_Cooldown>1.5</RangedWeapon_Cooldown>
+    </statBases>
+<recipeMaker>
+    <researchPrerequisites>
+<li>GOG_Research_AntiMaterial</li>
+<li>GOG_Research_QuickSup</li>
+</researchPrerequisites>
+  <skillRequirements>
+    <Crafting>10</Crafting>
+  </skillRequirements>
+  <recipeUsers Inherit="False">
+    <li>TableMachining</li>
+  </recipeUsers>
+</recipeMaker>
+<smeltable>true</smeltable>
+<costList>
+    <Steel>10</Steel>
+    <MW2_Gun_FJXImperium_SR>1</MW2_Gun_FJXImperium_SR>
+    <ComponentIndustrial>2</ComponentIndustrial>
+  </costList>
+
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+		<hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>GOG_50BMG_Bullet</defaultProjectile>
+        <warmupTime>4.0</warmupTime>
+        <range>42</range>
+        <burstShotCount>1</burstShotCount>
+        <ticksBetweenBurstShots>1</ticksBetweenBurstShots>
+        <soundCast>MWP_Shot_FJXImperium</soundCast>
+        <muzzleFlashScale>8</muzzleFlashScale>
+      </li>
+    </verbs>
+
+    <tools>
+      <li>
+        <label>stock</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>6</power>
+        <cooldownTime>1.2</cooldownTime>
+      </li>
+      <li>
+        <label>barrel</label>
+        <capacities>
+          <li>Poke</li>
+        </capacities>
+        <power>7</power>
+        <cooldownTime>1.3</cooldownTime>
+      </li>
+    </tools>
+	<modExtensions>
+			<li Class="MuzzleFlash.MuzzleFlashProps" MayRequire="IssacZhuang.MuzzleFlash">
+				<def>MF_StandardMuzzleFalshThree</def>
+				<drawSize>(0.6,0.6)</drawSize>
+				<offsets>
+					<li>(0.50,0.064)</li>
+				</offsets>
+			</li>
+		</modExtensions>
+                  <equippedStatOffsets>
+  <MoveSpeed>-0.2</MoveSpeed>
+</equippedStatOffsets>
+
+    <weaponTags>
+      <li>SniperRifle</li>
+      <li>IndustrialGunAdvanced</li>
+	  <li>IndustrialGun</li>
+	  <li>MWPSR</li>
+	  <li>MWP</li>
+    <li>MWPUSStealth</li>
+    <li>MWPCIVStealth</li>
+    <li>MWPNEUTRALStealth</li>
+    </weaponTags>
+
+  </ThingDef>	
+  <!-- FJX Imperium  THM -->
+    <ThingDef ParentName="GOGWeaponGun">
+    <defName>MW2_Gun_FJXImperium_THM_SR</defName>
+    <label>FJX Imperium THM (M200 Intervention)</label>
+    <description>A bolt-action rifle built for long-range precision with a focus on clean, decisive shots. Its high-velocity cartridge and stable platform reward careful aim, delivering strong performance at extended distances with a deliberate firing rhythm. Or you can just quick scope things. THM stands for Thermals. This variant is equipped with a Thermal Scope. Being able to see your target lit up like a Christmas Tree makes target acquisition easier. However, when the target gets closer it becomes harder to see.</description>
+    <graphicData>
+      <texPath>Things/Weapons/Variants/THM/FJX Imperium THM</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1.01</drawSize>
+    </graphicData>
+    <soundInteract>MWP_Interact_FJXImperium</soundInteract>
+	<techLevel>Industrial</techLevel>
+	  <thingCategories>
+    <li>MWP_ThingCategory_SR_THM</li>
+  </thingCategories>
+    <statBases>
+      <WorkToMake>2000</WorkToMake>
+      <Mass>7.1</Mass>
+      <AccuracyTouch>0.1</AccuracyTouch>
+      <AccuracyShort>0.3</AccuracyShort>
+      <AccuracyMedium>0.9</AccuracyMedium>
+      <AccuracyLong>0.8</AccuracyLong>
+      <RangedWeapon_Cooldown>1.5</RangedWeapon_Cooldown>
+    </statBases>
+<recipeMaker>
+    <researchPrerequisites>
+<li>GOG_Research_AntiMaterial</li>
+</researchPrerequisites>
+  <skillRequirements>
+    <Crafting>10</Crafting>
+  </skillRequirements>
+  <recipeUsers Inherit="False">
+    <li>MWP_CraftingTable</li>
+  </recipeUsers>
+</recipeMaker>
+<smeltable>true</smeltable>
+<costList>
+    <Steel>10</Steel>
+    <MW2_Gun_FJXImperium_SR>1</MW2_Gun_FJXImperium_SR>
+    <ComponentIndustrial>3</ComponentIndustrial>
+  </costList>
+
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+		<hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>GOG_50BMG_Bullet</defaultProjectile>
+        <warmupTime>4.0</warmupTime>
+        <range>43</range>
+        <burstShotCount>1</burstShotCount>
+        <ticksBetweenBurstShots>1</ticksBetweenBurstShots>
+        <soundCast>MWP_Shot_FJXImperium</soundCast>
+        <muzzleFlashScale>8</muzzleFlashScale>
+      </li>
+    </verbs>
+
+    <tools>
+      <li>
+        <label>stock</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>6</power>
+        <cooldownTime>1.2</cooldownTime>
+      </li>
+      <li>
+        <label>barrel</label>
+        <capacities>
+          <li>Poke</li>
+        </capacities>
+        <power>7</power>
+        <cooldownTime>1.3</cooldownTime>
+      </li>
+    </tools>
+                  <equippedStatOffsets>
+  <MoveSpeed>-0.2</MoveSpeed>
+</equippedStatOffsets>
+
+    <weaponTags>
+      <li>SniperRifle</li>
+      <li>IndustrialGunAdvanced</li>
+	  <li>IndustrialGun</li>
+	  <li>MWPSR</li>
+	  <li>MWP</li>
+    <li>MWPUS</li>
+    <li>MWPCIV</li>
+    <li>MWPNEUTRAL</li>
+    </weaponTags>
+
+  </ThingDef>	
+  <!-- FJX Imperium  RF -->
+<ThingDef ParentName="GOGWeaponGun">
+    <defName>MW2_Gun_FJXImperium_RF_SR</defName>
+    <label>FJX Imperium RF (M200 Intervention)</label>
+    <description>A bolt-action rifle built for long-range precision with a focus on clean, decisive shots. Its high-velocity cartridge and stable platform reward careful aim, delivering strong performance at extended distances with a deliberate firing rhythm. Or you can just quick scope things. RF stands for Range Finder. This variants add a Range Finding Device on the Scope that lase down a target and gives a range making for quicker target acquisition and better accuracy at the cost of... Cost.</description>
+    <graphicData>
+      <texPath>Things/Weapons/Variants/RF/FJX Imperium RF</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1.01</drawSize>
+    </graphicData>
+    <soundInteract>MWP_Interact_FJXImperium</soundInteract>
+	<techLevel>Industrial</techLevel>
+	  <thingCategories>
+    <li>MWP_ThingCategory_SR_RF</li>
+  </thingCategories>
+    <statBases>
+      <WorkToMake>1000</WorkToMake>
+      <Mass>7.1</Mass>
+      <AccuracyTouch>0.1</AccuracyTouch>
+      <AccuracyShort>0.2</AccuracyShort>
+      <AccuracyMedium>0.9</AccuracyMedium>
+      <AccuracyLong>0.9</AccuracyLong>
+      <RangedWeapon_Cooldown>1.5</RangedWeapon_Cooldown>
+    </statBases>
+<recipeMaker>
+    <researchPrerequisites>
+<li>GOG_Research_AntiMaterial</li>
+<li>GOG_Research_RangeFinders</li>
+</researchPrerequisites>
+  <skillRequirements>
+    <Crafting>10</Crafting>
+  </skillRequirements>
+  <recipeUsers Inherit="False">
+    <li>MWP_CraftingTable</li>
+  </recipeUsers>
+</recipeMaker>
+<smeltable>true</smeltable>
+<costList>
+    <Steel>10</Steel>
+    <MW2_Gun_FJXImperium_SNP_SR>1</MW2_Gun_FJXImperium_SNP_SR>
+    <ComponentIndustrial>3</ComponentIndustrial>
+  </costList>
+
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+		<hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>GOG_50BMG_Bullet</defaultProjectile>
+        <warmupTime>3.8</warmupTime>
+        <range>49</range>
+        <burstShotCount>1</burstShotCount>
+        <ticksBetweenBurstShots>1</ticksBetweenBurstShots>
+        <soundCast>MWP_Shot_FJXImperium</soundCast>
+        <muzzleFlashScale>8</muzzleFlashScale>
+      </li>
+    </verbs>
+
+    <tools>
+      <li>
+        <label>stock</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>6</power>
+        <cooldownTime>1.2</cooldownTime>
+      </li>
+      <li>
+        <label>barrel</label>
+        <capacities>
+          <li>Poke</li>
+        </capacities>
+        <power>7</power>
+        <cooldownTime>1.3</cooldownTime>
+      </li>
+    </tools>
+	<modExtensions>
+			<li Class="MuzzleFlash.MuzzleFlashProps" MayRequire="IssacZhuang.MuzzleFlash">
+				<def>MF_StandardMuzzleFalshThree</def>
+				<drawSize>(0.6,0.6)</drawSize>
+				<offsets>
+					<li>(0.508,0.064)</li>
+				</offsets>
+			</li>
+		</modExtensions>
+                  <equippedStatOffsets>
+  <MoveSpeed>-0.2</MoveSpeed>
+</equippedStatOffsets>
+
+    <weaponTags>
+      <li>SniperRifle</li>
+      <li>IndustrialGunAdvanced</li>
+	  <li>IndustrialGun</li>
+	  <li>MWPSR</li>
+	  <li>MWP</li>
+    <li>MWPUS</li>
+    <li>MWPCIV</li>
+    <li>MWPNEUTRAL</li>
+    </weaponTags>
+
+  </ThingDef>	
+  <!-- FJX Imperium  SNP -->	
+<ThingDef ParentName="GOGWeaponGun">
+    <defName>MW2_Gun_FJXImperium_SNP_SR</defName>
+    <label>FJX Imperium SNP (M200 Intervention)</label>
+    <description>A bolt-action rifle built for long-range precision with a focus on clean, decisive shots. Its high-velocity cartridge and stable platform reward careful aim, delivering strong performance at extended distances with a deliberate firing rhythm. Or you can just quick scope things. SNP stands for Sniper. Now you may be asking. Why is there a sniper variant when the thing is already a sniper? You still have to put a scope on otherwise it is just a regular rifle. This variants places a highpowered scope ontop of the weapon that excels at long range.</description>
+    <graphicData>
+      <texPath>Things/Weapons/Variants/SNP/FJX Imperium SNP</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1.01</drawSize>
+    </graphicData>
+    <soundInteract>MWP_Interact_FJXImperium</soundInteract>
+	<techLevel>Industrial</techLevel>
+	  <thingCategories>
+    <li>MWP_ThingCategory_SR_SNP</li>
+  </thingCategories>
+    <statBases>
+      <WorkToMake>1000</WorkToMake>
+      <Mass>7</Mass>
+      <AccuracyTouch>0.1</AccuracyTouch>
+      <AccuracyShort>0.1</AccuracyShort>
+      <AccuracyMedium>0.8</AccuracyMedium>
+      <AccuracyLong>0.9</AccuracyLong>
+      <RangedWeapon_Cooldown>1.5</RangedWeapon_Cooldown>
+    </statBases>
+<recipeMaker>
+    <researchPrerequisites>
+<li>GOG_Research_AntiMaterial</li>
+</researchPrerequisites>
+  <skillRequirements>
+    <Crafting>10</Crafting>
+  </skillRequirements>
+  <recipeUsers Inherit="False">
+    <li>TableMachining</li>
+  </recipeUsers>
+</recipeMaker>
+<smeltable>true</smeltable>
+<costList>
+    <Steel>10</Steel>
+    <MW2_Gun_FJXImperium_SR>1</MW2_Gun_FJXImperium_SR>
+    <ComponentIndustrial>1</ComponentIndustrial>
+  </costList>
+
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+		<hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>GOG_50BMG_Bullet</defaultProjectile>
+        <warmupTime>4.2</warmupTime>
+        <range>48</range>
+        <burstShotCount>1</burstShotCount>
+        <ticksBetweenBurstShots>1</ticksBetweenBurstShots>
+        <soundCast>MWP_Shot_FJXImperium</soundCast>
+        <muzzleFlashScale>8</muzzleFlashScale>
+      </li>
+    </verbs>
+
+    <tools>
+      <li>
+        <label>stock</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>6</power>
+        <cooldownTime>1.2</cooldownTime>
+      </li>
+      <li>
+        <label>barrel</label>
+        <capacities>
+          <li>Poke</li>
+        </capacities>
+        <power>7</power>
+        <cooldownTime>1.3</cooldownTime>
+      </li>
+    </tools>
+	<modExtensions>
+			<li Class="MuzzleFlash.MuzzleFlashProps" MayRequire="IssacZhuang.MuzzleFlash">
+				<def>MF_StandardMuzzleFalshThree</def>
+				<drawSize>(0.6,0.6)</drawSize>
+				<offsets>
+					<li>(0.508,0.064)</li>
+				</offsets>
+			</li>
+		</modExtensions>
+                  <equippedStatOffsets>
+  <MoveSpeed>-0.2</MoveSpeed>
+</equippedStatOffsets>
+
+    <weaponTags>
+      <li>SniperRifle</li>
+      <li>IndustrialGunAdvanced</li>
+	  <li>IndustrialGun</li>
+	  <li>MWPSR</li>
+	  <li>MWP</li>
+    <li>MWPUS</li>
+    <li>MWPCIV</li>
+    <li>MWPNEUTRAL</li>
+    </weaponTags>
+
+  </ThingDef>	
+  
+
+                                                                               <!-- WA2000, Carrack 300 -->
+	<ThingDef ParentName="GOGWeaponGun">
+    <defName>MW2_Gun_Carrack300_SR</defName>
+    <label>Carrack 300 (WA2000)</label>
+    <description>A compact bullpup sniper rifle built for precision shooting in a reduced overall length package. Its design concentrates weight toward the rear for stability, supporting controlled, deliberate shots at long range without sacrificing maneuverability.</description>
+    <graphicData>
+      <texPath>Things/Weapons/Carrick 300</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1</drawSize>
+    </graphicData>
+    <soundInteract>MWP_Interact_Carrack300</soundInteract>
+	<techLevel>Industrial</techLevel>
+	  <thingCategories>
+    <li>MWP_ThingCategory_SR_STK</li>
+  </thingCategories>
+    <statBases>
+      <WorkToMake>55000</WorkToMake>
+      <Mass>6.1</Mass>
+      <AccuracyTouch>0.4</AccuracyTouch>
+      <AccuracyShort>0.5</AccuracyShort>
+      <AccuracyMedium>0.6</AccuracyMedium>
+      <AccuracyLong>0.7</AccuracyLong>
+      <RangedWeapon_Cooldown>1.5</RangedWeapon_Cooldown>
+    </statBases>
+<recipeMaker>
+    <researchPrerequisites>
+<li>GOG_Research_Modernisation</li>
+</researchPrerequisites>
+  <skillRequirements>
+    <Crafting>8</Crafting>
+  </skillRequirements>
+  <recipeUsers Inherit="False">
+    <li>TableMachining</li>
+  </recipeUsers>
+</recipeMaker>
+<smeltable>true</smeltable>
+<costList>
+    <Steel>55</Steel>
+    <WoodLog>15</WoodLog>
+    <ComponentIndustrial>8</ComponentIndustrial>
+  </costList>
+
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+		<hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>GOG_300Winchester_Bullet</defaultProjectile>
+        <warmupTime>4.0</warmupTime>
+        <range>37</range>
+        <burstShotCount>1</burstShotCount>
+        <ticksBetweenBurstShots>1</ticksBetweenBurstShots>
+        <soundCast>MWP_Shot_Carrack300</soundCast>
+        <muzzleFlashScale>8</muzzleFlashScale>
+      </li>
+    </verbs>
+
+    <tools>
+      <li>
+        <label>stock</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>6</power>
+        <cooldownTime>1.2</cooldownTime>
+      </li>
+      <li>
+        <label>barrel</label>
+        <capacities>
+          <li>Poke</li>
+        </capacities>
+        <power>7</power>
+        <cooldownTime>1.3</cooldownTime>
+      </li>
+    </tools>
+	<modExtensions>
+			<li Class="MuzzleFlash.MuzzleFlashProps" MayRequire="IssacZhuang.MuzzleFlash">
+				<def>MF_StandardMuzzleFalshThree</def>
+				<drawSize>(0.6,0.6)</drawSize>
+				<offsets>
+					<li>(0.50,0.064)</li>
+				</offsets>
+			</li>
+		</modExtensions>
+                  <equippedStatOffsets>
+  <MoveSpeed>-0.1</MoveSpeed>
+</equippedStatOffsets>
+
+    <weaponTags>
+      <li>SniperRifle</li>
+      <li>IndustrialGunAdvanced</li>
+	  <li>IndustrialGun</li>
+	  <li>MWPSR</li>
+	  <li>MWP</li>
+    <li>MWPDEU</li>
+    <li>MWPCIV</li>
+    </weaponTags>
+
+  </ThingDef>																  
+															  
+															  
+  <!-- Carrack 300 INF -->
+  <ThingDef ParentName="GOGWeaponGun">
+    <defName>MW2_Gun_Carrack300_INF_SR</defName>
+    <label>Carrack 300 INF (WA2000)</label>
+    <description>A compact bullpup sniper rifle built for precision shooting in a reduced overall length package. Its design concentrates weight toward the rear for stability, supporting controlled, deliberate shots at long range without sacrificing maneuverability. INF stands for Infantry. This variant represents the standardise weapon used by a soldier. It's good in build and good at medium to long range.</description>
+    <graphicData>
+      <texPath>Things/Weapons/Variants/INF/Carrick 300 INF</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1</drawSize>
+    </graphicData>
+    <soundInteract>MWP_Interact_Carrack300</soundInteract>
+	<techLevel>Industrial</techLevel>
+	  <thingCategories>
+    <li>MWP_ThingCategory_SR_INF</li>
+  </thingCategories>
+    <statBases>
+      <WorkToMake>500</WorkToMake>
+      <Mass>6.1</Mass>
+      <AccuracyTouch>0.35</AccuracyTouch>
+      <AccuracyShort>0.5</AccuracyShort>
+      <AccuracyMedium>0.7</AccuracyMedium>
+      <AccuracyLong>0.85</AccuracyLong>
+      <RangedWeapon_Cooldown>1.5</RangedWeapon_Cooldown>
+    </statBases>
+<recipeMaker>
+    <researchPrerequisites>
+<li>GOG_Research_VariScopes</li>
+</researchPrerequisites>
+  <skillRequirements>
+    <Crafting>8</Crafting>
+  </skillRequirements>
+  <recipeUsers Inherit="False">
+    <li>MWP_CraftingTable</li>
+  </recipeUsers>
+</recipeMaker>
+<smeltable>true</smeltable>
+<costList>
+    <Steel>5</Steel>
+    <MW2_Gun_Carrack300_SR>1</MW2_Gun_Carrack300_SR>
+    <ComponentIndustrial>1</ComponentIndustrial>
+  </costList>
+
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+		<hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>GOG_300Winchester_Bullet</defaultProjectile>
+        <warmupTime>4.0</warmupTime>
+        <range>42</range>
+        <burstShotCount>1</burstShotCount>
+        <ticksBetweenBurstShots>1</ticksBetweenBurstShots>
+        <soundCast>MWP_Shot_Carrack300</soundCast>
+        <muzzleFlashScale>8</muzzleFlashScale>
+      </li>
+    </verbs>
+
+    <tools>
+      <li>
+        <label>stock</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>6</power>
+        <cooldownTime>1.2</cooldownTime>
+      </li>
+      <li>
+        <label>barrel</label>
+        <capacities>
+          <li>Poke</li>
+        </capacities>
+        <power>7</power>
+        <cooldownTime>1.3</cooldownTime>
+      </li>
+    </tools>
+	<modExtensions>
+			<li Class="MuzzleFlash.MuzzleFlashProps" MayRequire="IssacZhuang.MuzzleFlash">
+				<def>MF_StandardMuzzleFalshThree</def>
+				<drawSize>(0.6,0.6)</drawSize>
+				<offsets>
+					<li>(0.50,0.064)</li>
+				</offsets>
+			</li>
+		</modExtensions>
+                  <equippedStatOffsets>
+  <MoveSpeed>-0.1</MoveSpeed>
+</equippedStatOffsets>
+
+    <weaponTags>
+      <li>SniperRifle</li>
+      <li>IndustrialGunAdvanced</li>
+	  <li>IndustrialGun</li>
+	  <li>MWPSR</li>
+	  <li>MWP</li>
+    <li>MWPDEU</li>
+    <li>MWPCIV</li>
+    </weaponTags>
+
+  </ThingDef>	
+  <!-- Carrack 300  CQC -->
+  <ThingDef ParentName="GOGWeaponGun">
+    <defName>MW2_Gun_Carrack300_CQC_SR</defName>
+    <label>Carrack 300 CQC (WA2000)</label>
+    <description>A compact bullpup sniper rifle built for precision shooting in a reduced overall length package. Its design concentrates weight toward the rear for stability, supporting controlled, deliberate shots at long range without sacrificing maneuverability. CQC stands for Close Quaters Combat. This variant is designed for upclose encounters like room clearing and urban warfare. Sacrifices long range for better short range accuracy.</description>
+    <graphicData>
+      <texPath>Things/Weapons/Variants/CQC/Carrick 300 CQC</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1</drawSize>
+    </graphicData>
+    <soundInteract>MWP_Interact_Carrack300</soundInteract>
+	<techLevel>Industrial</techLevel>
+	  <thingCategories>
+    <li>MWP_ThingCategory_SR_CQC</li>
+  </thingCategories>
+    <statBases>
+      <WorkToMake>500</WorkToMake>
+      <Mass>6.1</Mass>
+      <AccuracyTouch>0.5</AccuracyTouch>
+      <AccuracyShort>0.7</AccuracyShort>
+      <AccuracyMedium>0.6</AccuracyMedium>
+      <AccuracyLong>0.6</AccuracyLong>
+      <RangedWeapon_Cooldown>1.5</RangedWeapon_Cooldown>
+    </statBases>
+<recipeMaker>
+    <researchPrerequisites>
+<li>GOG_Research_ACOGs</li>
+</researchPrerequisites>
+  <skillRequirements>
+    <Crafting>8</Crafting>
+  </skillRequirements>
+  <recipeUsers Inherit="False">
+    <li>MWP_CraftingTable</li>
+  </recipeUsers>
+</recipeMaker>
+<smeltable>true</smeltable>
+<costList>
+    <Steel>3</Steel>
+    <MW2_Gun_Carrack300_SR>1</MW2_Gun_Carrack300_SR>
+    <ComponentIndustrial>1</ComponentIndustrial>
+  </costList>
+
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+		<hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>GOG_300Winchester_Bullet</defaultProjectile>
+        <warmupTime>4.0</warmupTime>
+        <range>39</range>
+        <burstShotCount>1</burstShotCount>
+        <ticksBetweenBurstShots>1</ticksBetweenBurstShots>
+        <soundCast>MWP_Shot_Carrack300</soundCast>
+        <muzzleFlashScale>8</muzzleFlashScale>
+      </li>
+    </verbs>
+
+    <tools>
+      <li>
+        <label>stock</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>6</power>
+        <cooldownTime>1.2</cooldownTime>
+      </li>
+      <li>
+        <label>barrel</label>
+        <capacities>
+          <li>Poke</li>
+        </capacities>
+        <power>7</power>
+        <cooldownTime>1.3</cooldownTime>
+      </li>
+    </tools>
+	<modExtensions>
+			<li Class="MuzzleFlash.MuzzleFlashProps" MayRequire="IssacZhuang.MuzzleFlash">
+				<def>MF_StandardMuzzleFalshThree</def>
+				<drawSize>(0.6,0.6)</drawSize>
+				<offsets>
+					<li>(0.50,0.064)</li>
+				</offsets>
+			</li>
+		</modExtensions>
+                  <equippedStatOffsets>
+  <MoveSpeed>-0.1</MoveSpeed>
+</equippedStatOffsets>
+
+    <weaponTags>
+      <li>SniperRifle</li>
+      <li>IndustrialGunAdvanced</li>
+	  <li>IndustrialGun</li>
+	  <li>MWPSR</li>
+	  <li>MWP</li>
+    <li>MWPDEU</li>
+    <li>MWPCIV</li>
+    </weaponTags>
+
+  </ThingDef>	
+  <!-- Carrack 300  SF -->
+<ThingDef ParentName="GOGWeaponGun">
+    <defName>MW2_Gun_Carrack300_SF_SR</defName>
+    <label>Carrack 300 SF(WA2000)</label>
+    <description>A compact bullpup sniper rifle built for precision shooting in a reduced overall length package. Its design concentrates weight toward the rear for stability, supporting controlled, deliberate shots at long range without sacrificing maneuverability. SF stands for Special Forces. This variant is equipped with a supressor and more quality teched gear. Perfect for anyone who needs to be stealthy and efficent.</description>
+    <graphicData>
+      <texPath>Things/Weapons/Variants/SF/Carrick 300 SF</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1.103</drawSize>
+    </graphicData>
+    <soundInteract>MWP_Interact_Carrack300</soundInteract>
+	<techLevel>Industrial</techLevel>
+	  <thingCategories>
+    <li>MWP_ThingCategory_SR_SF</li>
+  </thingCategories>
+    <statBases>
+      <WorkToMake>1000</WorkToMake>
+      <Mass>6.2</Mass>
+      <AccuracyTouch>0.6</AccuracyTouch>
+      <AccuracyShort>0.6</AccuracyShort>
+      <AccuracyMedium>0.55</AccuracyMedium>
+      <AccuracyLong>0.5</AccuracyLong>
+      <RangedWeapon_Cooldown>1.5</RangedWeapon_Cooldown>
+    </statBases>
+<recipeMaker>
+    <researchPrerequisites>
+<li>GOG_Research_QuickSup</li>
+</researchPrerequisites>
+  <skillRequirements>
+    <Crafting>8</Crafting>
+  </skillRequirements>
+  <recipeUsers Inherit="False">
+    <li>MWP_CraftingTable</li>
+  </recipeUsers>
+</recipeMaker>
+<smeltable>true</smeltable>
+<costList>
+    <Steel>10</Steel>
+    <MW2_Gun_Carrack300_SR>1</MW2_Gun_Carrack300_SR>
+    <ComponentIndustrial>2</ComponentIndustrial>
+  </costList>
+
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+		<hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>GOG_300Winchester_Bullet</defaultProjectile>
+        <warmupTime>4.0</warmupTime>
+        <range>39</range>
+        <burstShotCount>1</burstShotCount>
+        <ticksBetweenBurstShots>1</ticksBetweenBurstShots>
+        <soundCast>MWP_Shot_Carrack300_Sup</soundCast>
+        <muzzleFlashScale>8</muzzleFlashScale>
+      </li>
+    </verbs>
+
+    <tools>
+      <li>
+        <label>stock</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>6</power>
+        <cooldownTime>1.2</cooldownTime>
+      </li>
+      <li>
+        <label>barrel</label>
+        <capacities>
+          <li>Poke</li>
+        </capacities>
+        <power>7</power>
+        <cooldownTime>1.3</cooldownTime>
+      </li>
+    </tools>
+
+                  <equippedStatOffsets>
+  <MoveSpeed>-0.1</MoveSpeed>
+</equippedStatOffsets>
+
+    <weaponTags>
+      <li>SniperRifle</li>
+      <li>IndustrialGunAdvanced</li>
+	  <li>IndustrialGun</li>
+	  <li>MWPSR</li>
+	  <li>MWP</li>
+    <li>MWPDEUStealth</li>
+    <li>MWPCIVStealth</li>
+    </weaponTags>
+
+  </ThingDef>	
+  <!-- Carrack 300  THM -->
+    <ThingDef ParentName="GOGWeaponGun">
+    <defName>MW2_Gun_Carrack300_THM_SR</defName>
+    <label>Carrack 300 THM (WA2000)</label>
+    <description>A compact bullpup sniper rifle built for precision shooting in a reduced overall length package. Its design concentrates weight toward the rear for stability, supporting controlled, deliberate shots at long range without sacrificing maneuverability. THM stands for Thermals. This variant is equipped with a Thermal Scope. Being able to see your target lit up like a Christmas Tree makes target acquisition easier. However, when the target gets closer it becomes harder to see.</description>
+    <graphicData>
+      <texPath>Things/Weapons/Variants/THM/Carrick 300 THM</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1</drawSize>
+    </graphicData>
+    <soundInteract>MWP_Interact_Carrack300</soundInteract>
+	<techLevel>Industrial</techLevel>
+	  <thingCategories>
+    <li>MWP_ThingCategory_SR_THM</li>
+  </thingCategories>
+    <statBases>
+      <WorkToMake>2000</WorkToMake>
+      <Mass>6.2</Mass>
+      <AccuracyTouch>0.1</AccuracyTouch>
+      <AccuracyShort>0.4</AccuracyShort>
+      <AccuracyMedium>0.85</AccuracyMedium>
+      <AccuracyLong>0.8</AccuracyLong>
+      <RangedWeapon_Cooldown>1.5</RangedWeapon_Cooldown>
+    </statBases>
+<recipeMaker>
+    <researchPrerequisites>
+<li>GOG_Research_THMScopes</li>
+</researchPrerequisites>
+  <skillRequirements>
+    <Crafting>8</Crafting>
+  </skillRequirements>
+  <recipeUsers Inherit="False">
+    <li>MWP_CraftingTable</li>
+  </recipeUsers>
+</recipeMaker>
+<smeltable>true</smeltable>
+<costList>
+    <Steel>10</Steel>
+    <MW2_Gun_Carrack300_SR>1</MW2_Gun_Carrack300_SR>
+    <ComponentIndustrial>3</ComponentIndustrial>
+  </costList>
+
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+		<hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>GOG_300Winchester_Bullet</defaultProjectile>
+        <warmupTime>4.0</warmupTime>
+        <range>40</range>
+        <burstShotCount>1</burstShotCount>
+        <ticksBetweenBurstShots>1</ticksBetweenBurstShots>
+        <soundCast>MWP_Shot_Carrack300</soundCast>
+        <muzzleFlashScale>8</muzzleFlashScale>
+      </li>
+    </verbs>
+
+    <tools>
+      <li>
+        <label>stock</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>6</power>
+        <cooldownTime>1.2</cooldownTime>
+      </li>
+      <li>
+        <label>barrel</label>
+        <capacities>
+          <li>Poke</li>
+        </capacities>
+        <power>7</power>
+        <cooldownTime>1.3</cooldownTime>
+      </li>
+    </tools>
+	<modExtensions>
+			<li Class="MuzzleFlash.MuzzleFlashProps" MayRequire="IssacZhuang.MuzzleFlash">
+				<def>MF_StandardMuzzleFalshThree</def>
+				<drawSize>(0.6,0.6)</drawSize>
+				<offsets>
+					<li>(0.50,0.064)</li>
+				</offsets>
+			</li>
+		</modExtensions>
+                  <equippedStatOffsets>
+  <MoveSpeed>-0.1</MoveSpeed>
+</equippedStatOffsets>
+
+    <weaponTags>
+      <li>SniperRifle</li>
+      <li>IndustrialGunAdvanced</li>
+	  <li>IndustrialGun</li>
+	  <li>MWPSR</li>
+	  <li>MWP</li>
+    <li>MWPDEU</li>
+    <li>MWPCIV</li>
+    </weaponTags>
+
+  </ThingDef>		
+  <!-- Carrack 300  RF -->
+	<ThingDef ParentName="GOGWeaponGun">
+    <defName>MW2_Gun_Carrack300_RF_SR</defName>
+    <label>Carrack 300 RF (WA2000)</label>
+    <description>A compact bullpup sniper rifle built for precision shooting in a reduced overall length package. Its design concentrates weight toward the rear for stability, supporting controlled, deliberate shots at long range without sacrificing maneuverability. RF stands for Range Finder. This variant adds a Range Finding Device on the Scope that lase down a target and gives a range making for quicker target acquisition and better accuracy at the cost of... Cost.</description>
+    <graphicData>
+      <texPath>Things/Weapons/Variants/RF/Carrick 300 RF</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1</drawSize>
+    </graphicData>
+    <soundInteract>MWP_Interact_Carrack300</soundInteract>
+	<techLevel>Industrial</techLevel>
+	  <thingCategories>
+    <li>MWP_ThingCategory_SR_RF</li>
+  </thingCategories>
+    <statBases>
+      <WorkToMake>1000</WorkToMake>
+      <Mass>6.2</Mass>
+      <AccuracyTouch>0.1</AccuracyTouch>
+      <AccuracyShort>0.4</AccuracyShort>
+      <AccuracyMedium>0.8</AccuracyMedium>
+      <AccuracyLong>0.9</AccuracyLong>
+      <RangedWeapon_Cooldown>1.5</RangedWeapon_Cooldown>
+    </statBases>
+<recipeMaker>
+    <researchPrerequisites>
+<li>GOG_Research_RangeFinders</li>
+</researchPrerequisites>
+  <skillRequirements>
+    <Crafting>8</Crafting>
+  </skillRequirements>
+  <recipeUsers Inherit="False">
+    <li>MWP_CraftingTable</li>
+  </recipeUsers>
+</recipeMaker>
+<smeltable>true</smeltable>
+<costList>
+    <Steel>10</Steel>
+    <MW2_Gun_Carrack300_SNP_SR>1</MW2_Gun_Carrack300_SNP_SR>
+    <ComponentIndustrial>3</ComponentIndustrial>
+  </costList>
+
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+		<hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>GOG_300Winchester_Bullet</defaultProjectile>
+        <warmupTime>3.8</warmupTime>
+        <range>46</range>
+        <burstShotCount>1</burstShotCount>
+        <ticksBetweenBurstShots>1</ticksBetweenBurstShots>
+        <soundCast>MWP_Shot_Carrack300</soundCast>
+        <muzzleFlashScale>8</muzzleFlashScale>
+      </li>
+    </verbs>
+
+    <tools>
+      <li>
+        <label>stock</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>6</power>
+        <cooldownTime>1.2</cooldownTime>
+      </li>
+      <li>
+        <label>barrel</label>
+        <capacities>
+          <li>Poke</li>
+        </capacities>
+        <power>7</power>
+        <cooldownTime>1.3</cooldownTime>
+      </li>
+    </tools>
+	<modExtensions>
+			<li Class="MuzzleFlash.MuzzleFlashProps" MayRequire="IssacZhuang.MuzzleFlash">
+				<def>MF_StandardMuzzleFalshThree</def>
+				<drawSize>(0.6,0.6)</drawSize>
+				<offsets>
+					<li>(0.50,0.064)</li>
+				</offsets>
+			</li>
+		</modExtensions>
+                  <equippedStatOffsets>
+  <MoveSpeed>-0.1</MoveSpeed>
+</equippedStatOffsets>
+
+    <weaponTags>
+      <li>SniperRifle</li>
+      <li>IndustrialGunAdvanced</li>
+	  <li>IndustrialGun</li>
+	  <li>MWPSR</li>
+	  <li>MWP</li>
+    <li>MWPDEU</li>
+    <li>MWPCIV</li>
+    </weaponTags>
+
+  </ThingDef>		
+  <!-- Carrack 300  SNP -->	
+	<ThingDef ParentName="GOGWeaponGun">
+    <defName>MW2_Gun_Carrack300_SNP_SR</defName>
+    <label>Carrack 300 SNP (WA2000)</label>
+    <description>A compact bullpup sniper rifle built for precision shooting in a reduced overall length package. Its design concentrates weight toward the rear for stability, supporting controlled, deliberate shots at long range without sacrificing maneuverability. SNP stands for Sniper. Now you may be asking. Why is there a sniper variant when the thing is already a sniper? You still have to put a scope on otherwise it is just a regular rifle. This variants places a highpowered scope ontop of the weapon that excels at long range.</description>
+    <graphicData>
+      <texPath>Things/Weapons/Variants/SNP/Carrick 300 SNP</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1</drawSize>
+    </graphicData>
+    <soundInteract>MWP_Interact_Carrack300</soundInteract>
+	<techLevel>Industrial</techLevel>
+	  <thingCategories>
+    <li>MWP_ThingCategory_SR_SNP</li>
+  </thingCategories>
+    <statBases>
+      <WorkToMake>1000</WorkToMake>
+      <Mass>6.2</Mass>
+      <AccuracyTouch>0.1</AccuracyTouch>
+      <AccuracyShort>0.1</AccuracyShort>
+      <AccuracyMedium>0.7</AccuracyMedium>
+      <AccuracyLong>0.9</AccuracyLong>
+      <RangedWeapon_Cooldown>1.5</RangedWeapon_Cooldown>
+    </statBases>
+<recipeMaker>
+    <researchPrerequisites>
+<li>GOG_Research_VariScopes</li>
+</researchPrerequisites>
+  <skillRequirements>
+    <Crafting>8</Crafting>
+  </skillRequirements>
+  <recipeUsers Inherit="False">
+    <li>TableMachining</li>
+    <li>MWP_CraftingTable</li>
+  </recipeUsers>
+</recipeMaker>
+<smeltable>true</smeltable>
+<costList>
+    <Steel>10</Steel>
+    <MW2_Gun_Carrack300_SR>1</MW2_Gun_Carrack300_SR>
+    <ComponentIndustrial>1</ComponentIndustrial>
+  </costList>
+
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+		<hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>GOG_300Winchester_Bullet</defaultProjectile>
+        <warmupTime>4.2</warmupTime>
+        <range>45</range>
+        <burstShotCount>1</burstShotCount>
+        <ticksBetweenBurstShots>1</ticksBetweenBurstShots>
+        <soundCast>MWP_Shot_Carrack300</soundCast>
+        <muzzleFlashScale>8</muzzleFlashScale>
+      </li>
+    </verbs>
+
+    <tools>
+      <li>
+        <label>stock</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>6</power>
+        <cooldownTime>1.2</cooldownTime>
+      </li>
+      <li>
+        <label>barrel</label>
+        <capacities>
+          <li>Poke</li>
+        </capacities>
+        <power>7</power>
+        <cooldownTime>1.3</cooldownTime>
+      </li>
+    </tools>
+	<modExtensions>
+			<li Class="MuzzleFlash.MuzzleFlashProps" MayRequire="IssacZhuang.MuzzleFlash">
+				<def>MF_StandardMuzzleFalshThree</def>
+				<drawSize>(0.6,0.6)</drawSize>
+				<offsets>
+					<li>(0.50,0.064)</li>
+				</offsets>
+			</li>
+		</modExtensions>
+                  <equippedStatOffsets>
+  <MoveSpeed>-0.1</MoveSpeed>
+</equippedStatOffsets>
+
+    <weaponTags>
+      <li>SniperRifle</li>
+      <li>IndustrialGunAdvanced</li>
+	  <li>IndustrialGun</li>
+	  <li>MWPSR</li>
+	  <li>MWP</li>
+    <li>MWPDEU</li>
+    <li>MWPCIV</li>
+    </weaponTags>
+
+  </ThingDef>		
+  
+  <!-- Carrack 300  Polymer -->	
+	<ThingDef ParentName="GOGWeaponGun">
+    <defName>MW2_Gun_Carrack300_Polymer_SR</defName>
+    <label>Carrack 300 Polymer (WA2000)</label>
+    <description>A compact bullpup sniper rifle built for precision shooting in a reduced overall length package. Its design concentrates weight toward the rear for stability, supporting controlled, deliberate shots at long range without sacrificing maneuverability. Special Variant. Wood? Too heavy. Replace Wood with Polymer to make your rifle lighter and more maneuverable. Good buisness. This variants removes the Wood cost for Chemfuel.</description>
+    <graphicData>
+      <texPath>Things/Weapons/Variants/SPL/Carrick 300 Polymer</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1</drawSize>
+    </graphicData>
+    <soundInteract>MWP_Interact_Carrack300</soundInteract>
+	<techLevel>Industrial</techLevel>
+	  <thingCategories>
+    <li>MWP_ThingCategory_SR_SPL</li>
+  </thingCategories>
+    <statBases>
+      <WorkToMake>55500</WorkToMake>
+      <Mass>6.0</Mass>
+      <AccuracyTouch>0.1</AccuracyTouch>
+      <AccuracyShort>0.1</AccuracyShort>
+      <AccuracyMedium>0.7</AccuracyMedium>
+      <AccuracyLong>0.9</AccuracyLong>
+      <RangedWeapon_Cooldown>1.5</RangedWeapon_Cooldown>
+    </statBases>
+<recipeMaker>
+    <researchPrerequisites>
+<li>GOG_Research_VariScopes</li>
+</researchPrerequisites>
+  <skillRequirements>
+    <Crafting>9</Crafting>
+  </skillRequirements>
+  <recipeUsers Inherit="False">
+    <li>TableMachining</li>
+    <li>MWP_CraftingTable</li>
+  </recipeUsers>
+</recipeMaker>
+<smeltable>true</smeltable>
+<costList>
+    <Steel>65</Steel>
+    <Chemfuel>15</Chemfuel>
+    <ComponentIndustrial>9</ComponentIndustrial>
+  </costList>
+
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+		<hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>GOG_300Winchester_Bullet</defaultProjectile>
+        <warmupTime>4.2</warmupTime>
+        <range>45</range>
+        <burstShotCount>1</burstShotCount>
+        <ticksBetweenBurstShots>1</ticksBetweenBurstShots>
+        <soundCast>MWP_Shot_Carrack300</soundCast>
+        <muzzleFlashScale>8</muzzleFlashScale>
+      </li>
+    </verbs>
+
+    <tools>
+      <li>
+        <label>stock</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>6</power>
+        <cooldownTime>1.2</cooldownTime>
+      </li>
+      <li>
+        <label>barrel</label>
+        <capacities>
+          <li>Poke</li>
+        </capacities>
+        <power>7</power>
+        <cooldownTime>1.3</cooldownTime>
+      </li>
+    </tools>
+	<modExtensions>
+			<li Class="MuzzleFlash.MuzzleFlashProps" MayRequire="IssacZhuang.MuzzleFlash">
+				<def>MF_StandardMuzzleFalshThree</def>
+				<drawSize>(0.6,0.6)</drawSize>
+				<offsets>
+					<li>(0.50,0.064)</li>
+				</offsets>
+			</li>
+		</modExtensions>
+                  <equippedStatOffsets>
+  <MoveSpeed>-0.05</MoveSpeed>
+</equippedStatOffsets>
+
+    <weaponTags>
+      <li>SniperRifle</li>
+      <li>IndustrialGunAdvanced</li>
+	  <li>IndustrialGun</li>
+	  <li>MWPSR</li>
+	  <li>MWP</li>
+    <li>MWPDEU</li>
+    <li>MWPCIV</li>
+    </weaponTags>
+</ThingDef>
+  </Defs>
