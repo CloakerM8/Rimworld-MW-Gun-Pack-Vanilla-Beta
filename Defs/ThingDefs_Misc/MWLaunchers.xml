@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Defs>
-                                                                                       <!-- MW2 2022 -->
+                                                                                       <!-- MWII 2022 -->
 <!-- RPG-7 -->
   <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_RPG7_LCH</defName>
+    <defName>MWII_Gun_RPG7_LCH</defName>
     <label>RPG-7</label>
     <description>A reusable launcher that fires unguided rockets, relying on operator aim rather than onboard guidance. Its simple construction and variety of warheads allow it to engage armored targets and fortified positions with direct, high-impact strikes.</description>
     <graphicData>
@@ -95,7 +95,7 @@
 
 <!-- Strela (M3E1) -->
   <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_StrelaP_LCH</defName>
+    <defName>MWII_Gun_StrelaP_LCH</defName>
     <label>Strela-P (M3E1)</label>
     <description>A lightweight recoilless weapon system designed for versatility, capable of firing a wide range of munitions for different targets. Its reusable design and adaptable ammunition types allow it to engage armor, structures, and area targets with flexible, mission-driven use.</description>
     <graphicData>
@@ -187,7 +187,7 @@
   
   <!-- PILA (SA-25) -->
   <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_PILA_LCH</defName>
+    <defName>MWII_Gun_PILA_LCH</defName>
     <label>PILA (SA-25)</label>
     <description>Penetrating Infantry Launcher Armament (PILA). A shoulder-fired missile system designed to engage aerial targets using advanced tracking and guidance. Its portable design allows operators to quickly respond to airborne threats, delivering precise strikes against fast-moving targets with minimal setup time.</description>
     <graphicData>
@@ -279,7 +279,7 @@
   
   <!-- JOKR -->
   <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_JOKR_LCH</defName>
+    <defName>MWII_Gun_JOKR_LCH</defName>
     <label>JOKR (FGM-148 Javelin)</label>
     <description>A fire-and-forget anti-armor system that locks onto targets before launch and guides itself after firing. Its top-attack profile allows it to strike armored vehicles at their weakest point, enabling operators to engage and relocate without maintaining line of sight.</description>
     <graphicData>

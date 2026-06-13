@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Defs>
-                                                                                       <!-- MW2 2022 -->
+                                                                                       <!-- MWII 2022 -->
   
                                                                            <!-- M14 EBR, EBR-14 -->
  <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_EBR14_DMR</defName>
+    <defName>MWII_Gun_EBR14_DMR</defName>
     <label>EBR-14 (M14 EBR)</label>
     <description>A modernized rifle built around a reinforced chassis system, improving stability and modularity. Its upgraded frame and enhanced ergonomics support controlled fire and consistent performance, adapting the platform for more demanding combat roles.</description>
       <graphicData>
@@ -53,7 +53,7 @@
         <range>35</range>
         <burstShotCount>2</burstShotCount>
         <ticksBetweenBurstShots>9</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_EBR14</soundCast>
+        <soundCast>MWP_Shot_SemiDMR</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -98,7 +98,7 @@
   </ThingDef>
   <!-- EBR-14 INF -->
   <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_EBR14_INF_DMR</defName>
+    <defName>MWII_Gun_EBR14_INF_DMR</defName>
     <label>EBR-14 INF (M14 EBR)</label>
     <description>A modernized rifle built around a reinforced chassis system, improving stability and modularity. Its upgraded frame and enhanced ergonomics support controlled fire and consistent performance, adapting the platform for more demanding combat roles. INF stands for Infantry. This variant represents the standardise weapon used by a soldier. It's good in build and good at medium to long range.</description>
           <graphicData>
@@ -134,7 +134,7 @@
 <smeltable>true</smeltable>
 <costList>
     <Steel>5</Steel>
-    <MW2_Gun_EBR14_DMR>1</MW2_Gun_EBR14_DMR>
+    <MWII_Gun_EBR14_DMR>1</MWII_Gun_EBR14_DMR>
     <ComponentIndustrial>1</ComponentIndustrial>
   </costList>
 
@@ -147,7 +147,7 @@
         <range>40</range>
         <burstShotCount>2</burstShotCount>
         <ticksBetweenBurstShots>9</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_EBR14</soundCast>
+        <soundCast>MWP_Shot_SemiDMR</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -193,7 +193,7 @@
   </ThingDef>	
   <!-- EBR-14  CQC -->
   <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_EBR14_CQC_DMR</defName>
+    <defName>MWII_Gun_EBR14_CQC_DMR</defName>
     <label>EBR-14 CQC (M14 EBR)</label>
     <description>A modernized rifle built around a reinforced chassis system, improving stability and modularity. Its upgraded frame and enhanced ergonomics support controlled fire and consistent performance, adapting the platform for more demanding combat roles. CQC stands for Close Quaters Combat. This variant is designed for upclose encounters like room clearing and urban warfare. Sacrifices long range for better short range accuracy.</description>
          <graphicData>
@@ -229,7 +229,7 @@
 <smeltable>true</smeltable>
 <costList>
     <Steel>3</Steel>
-    <MW2_Gun_EBR14_DMR>1</MW2_Gun_EBR14_DMR>
+    <MWII_Gun_EBR14_DMR>1</MWII_Gun_EBR14_DMR>
     <ComponentIndustrial>1</ComponentIndustrial>
   </costList>
 
@@ -242,7 +242,7 @@
         <range>37</range>
         <burstShotCount>2</burstShotCount>
         <ticksBetweenBurstShots>9</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_EBR14</soundCast>
+        <soundCast>MWP_Shot_SemiDMR</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -288,7 +288,7 @@
   </ThingDef>	
   <!-- EBR-14  SF -->
 <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_EBR14_SF_DMR</defName>
+    <defName>MWII_Gun_EBR14_SF_DMR</defName>
     <label>EBR-14 SF (M14 EBR)</label>
     <description>A modernized rifle built around a reinforced chassis system, improving stability and modularity. Its upgraded frame and enhanced ergonomics support controlled fire and consistent performance, adapting the platform for more demanding combat roles. SF stands for Special Forces. This variant is equipped with a suppressor and more quality teched gear. Perfect for anyone who needs to be stealthy and efficient.</description>
          <graphicData>
@@ -324,7 +324,7 @@
 <smeltable>true</smeltable>
 <costList>
     <Steel>10</Steel>
-    <MW2_Gun_EBR14_DMR>1</MW2_Gun_EBR14_DMR>
+    <MWII_Gun_EBR14_DMR>1</MWII_Gun_EBR14_DMR>
     <ComponentIndustrial>2</ComponentIndustrial>
   </costList>
 
@@ -337,7 +337,7 @@
         <range>37</range>
         <burstShotCount>2</burstShotCount>
         <ticksBetweenBurstShots>9</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_EBR14_Sup</soundCast>
+        <soundCast>MWP_Shot_SemiDMRSup</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -374,7 +374,7 @@
   </ThingDef>	
   <!-- EBR-14  THM -->
    <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_EBR14_THM_DMR</defName>
+    <defName>MWII_Gun_EBR14_THM_DMR</defName>
     <label>EBR-14 THM (M14 EBR)</label>
     <description>A modernized rifle built around a reinforced chassis system, improving stability and modularity. Its upgraded frame and enhanced ergonomics support controlled fire and consistent performance, adapting the platform for more demanding combat roles. THM stands for Thermals. This variant is equipped with a Thermal Scope. Being able to see your target lit up like a Christmas Tree makes target acquisition easier. However, when the target gets closer it becomes harder to see.</description>
          <graphicData>
@@ -410,7 +410,7 @@
 <smeltable>true</smeltable>
 <costList>
     <Steel>10</Steel>
-    <MW2_Gun_EBR14_DMR>1</MW2_Gun_EBR14_DMR>
+    <MWII_Gun_EBR14_DMR>1</MWII_Gun_EBR14_DMR>
     <ComponentIndustrial>3</ComponentIndustrial>
   </costList>
 
@@ -423,7 +423,7 @@
         <range>38</range>
         <burstShotCount>2</burstShotCount>
         <ticksBetweenBurstShots>9</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_EBR14</soundCast>
+        <soundCast>MWP_Shot_SemiDMR</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -470,7 +470,7 @@
 
   <!-- EBR-14  RF -->
 <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_EBR14_RF_DMR</defName>
+    <defName>MWII_Gun_EBR14_RF_DMR</defName>
     <label>EBR-14 RF (M14 EBR)</label>
     <description>A modernized rifle built around a reinforced chassis system, improving stability and modularity. Its upgraded frame and enhanced ergonomics support controlled fire and consistent performance, adapting the platform for more demanding combat roles. RF stands for Range Finder. This variant adds a Range Finding Device on the Scope that lase down a target and gives a range making for quicker target acquisition and better accuracy at the cost of... Cost.</description>
           <graphicData>
@@ -506,7 +506,7 @@
 <smeltable>true</smeltable>
 <costList>
     <Steel>10</Steel>
-    <MW2_Gun_EBR14_SNP_DMR>1</MW2_Gun_EBR14_SNP_DMR>
+    <MWII_Gun_EBR14_SNP_DMR>1</MWII_Gun_EBR14_SNP_DMR>
     <ComponentIndustrial>3</ComponentIndustrial>
   </costList>
 
@@ -519,7 +519,7 @@
         <range>44</range>
         <burstShotCount>2</burstShotCount>
         <ticksBetweenBurstShots>9</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_EBR14</soundCast>
+        <soundCast>MWP_Shot_SemiDMR</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -568,7 +568,7 @@
   </ThingDef>	
   <!-- EBR-14  SNP -->														  
  <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_EBR14_SNP_DMR</defName>
+    <defName>MWII_Gun_EBR14_SNP_DMR</defName>
     <label>EBR-14 SNP (M14 EBR)</label>
     <description>A modernized rifle built around a reinforced chassis system, improving stability and modularity. Its upgraded frame and enhanced ergonomics support controlled fire and consistent performance, adapting the platform for more demanding combat roles. SNP stands for Sniper. Now you may be asking. Why is there a sniper variant when the thing is already a sniper? You still have to put a scope on otherwise it is just a regular rifle. This variants places a highpowered scope ontop of the weapon that excels at long range.</description>
     <graphicData>
@@ -605,7 +605,7 @@
 <smeltable>true</smeltable>
 <costList>
     <Steel>10</Steel>
-    <MW2_Gun_EBR14_DMR>1</MW2_Gun_EBR14_DMR>
+    <MWII_Gun_EBR14_DMR>1</MWII_Gun_EBR14_DMR>
     <ComponentIndustrial>1</ComponentIndustrial>
   </costList>
 
@@ -618,7 +618,7 @@
         <range>43</range>
         <burstShotCount>2</burstShotCount>
         <ticksBetweenBurstShots>9</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_EBR14</soundCast>
+        <soundCast>MWP_Shot_SemiDMR</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -669,7 +669,7 @@
                                                                            <!-- M24 SWS, SP-R 208  -->
 															  
 			<ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_SPR208_DMR</defName>
+    <defName>MWII_Gun_SPR208_DMR</defName>
     <label>SP-R 208 (M24 SWS)</label>
     <description>Built for deliberate, methodical shooting, this bolt-action rifle rewards patience and precision. Its operation is slower by design, trading volume of fire for exact shot placement and dependable performance at extended distances.</description>
     <graphicData>
@@ -718,7 +718,7 @@
         <range>37</range>
         <burstShotCount>1</burstShotCount>
         <ticksBetweenBurstShots>1</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_SPR208</soundCast>
+        <soundCast>MWP_Shot_LightBolt</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -765,7 +765,7 @@
 															  
   <!-- SP-R 208 INF -->
   	<ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_SPR208_INF_DMR</defName>
+    <defName>MWII_Gun_SPR208_INF_DMR</defName>
     <label>SP-R 208 INF (M24 SWS)</label>
     <description>Built for deliberate, methodical shooting, this bolt-action rifle rewards patience and precision. Its operation is slower by design, trading volume of fire for exact shot placement and dependable performance at extended distances. INF stands for Infantry. This variant represents the standardise weapon used by a soldier. It's good in build and good at medium to long range.</description>
     <graphicData>
@@ -801,7 +801,7 @@
 <smeltable>true</smeltable>
 <costList>
     <Steel>5</Steel>
-    <MW2_Gun_SPR208_DMR>1</MW2_Gun_SPR208_DMR>
+    <MWII_Gun_SPR208_DMR>1</MWII_Gun_SPR208_DMR>
     <ComponentIndustrial>1</ComponentIndustrial>
   </costList>
 
@@ -814,7 +814,7 @@
         <range>42</range>
         <burstShotCount>1</burstShotCount>
         <ticksBetweenBurstShots>1</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_SPR208</soundCast>
+        <soundCast>MWP_Shot_LightBolt</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -860,7 +860,7 @@
   </ThingDef>				
   <!-- SP-R 208  CQC -->
   	<ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_SPR208_CQC_DMR</defName>
+    <defName>MWII_Gun_SPR208_CQC_DMR</defName>
     <label>SP-R 208 CQC (M24 SWS)</label>
     <description>Built for deliberate, methodical shooting, this bolt-action rifle rewards patience and precision. Its operation is slower by design, trading volume of fire for exact shot placement and dependable performance at extended distances.</description>
     <graphicData>
@@ -896,7 +896,7 @@
 <smeltable>true</smeltable>
 <costList>
     <Steel>3</Steel>
-    <MW2_Gun_SPR208_DMR>1</MW2_Gun_SPR208_DMR>
+    <MWII_Gun_SPR208_DMR>1</MWII_Gun_SPR208_DMR>
     <ComponentIndustrial>1</ComponentIndustrial>
   </costList>
 
@@ -909,7 +909,7 @@
         <range>39</range>
         <burstShotCount>1</burstShotCount>
         <ticksBetweenBurstShots>1</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_SPR208</soundCast>
+        <soundCast>MWP_Shot_LightBolt</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -955,7 +955,7 @@
   </ThingDef>				
   <!-- SP-R 208  SF -->
 		<ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_SPR208_SF_DMR</defName>
+    <defName>MWII_Gun_SPR208_SF_DMR</defName>
     <label>SP-R 208 SF (M24 SWS)</label>
     <description>Built for deliberate, methodical shooting, this bolt-action rifle rewards patience and precision. Its operation is slower by design, trading volume of fire for exact shot placement and dependable performance at extended distances. SF stands for Special Forces. This variant is equipped with a suppressor and more quality teched gear. Perfect for anyone who needs to be stealthy and efficient.</description>
     <graphicData>
@@ -991,7 +991,7 @@
 <smeltable>true</smeltable>
 <costList>
     <Steel>10</Steel>
-    <MW2_Gun_SPR208_DMR>1</MW2_Gun_SPR208_DMR>
+    <MWII_Gun_SPR208_DMR>1</MWII_Gun_SPR208_DMR>
     <ComponentIndustrial>2</ComponentIndustrial>
   </costList>
 
@@ -1004,7 +1004,7 @@
         <range>39</range>
         <burstShotCount>1</burstShotCount>
         <ticksBetweenBurstShots>1</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_SPR208_Sup</soundCast>
+        <soundCast>MWP_Shot_LightBoltSup</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -1041,7 +1041,7 @@
   </ThingDef>				
   <!-- SP-R 208  THM -->
     		<ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_SPR208_THM_DMR</defName>
+    <defName>MWII_Gun_SPR208_THM_DMR</defName>
     <label>SP-R 208 THM (M24 SWS)</label>
     <description>Built for deliberate, methodical shooting, this bolt-action rifle rewards patience and precision. Its operation is slower by design, trading volume of fire for exact shot placement and dependable performance at extended distances. THM stands for Thermals. This variant is equipped with a Thermal Scope. Being able to see your target lit up like a Christmas Tree makes target acquisition easier. However, when the target gets closer it becomes harder to see.</description>
     <graphicData>
@@ -1077,7 +1077,7 @@
 <smeltable>true</smeltable>
 <costList>
     <Steel>10</Steel>
-    <MW2_Gun_SPR208_DMR>1</MW2_Gun_SPR208_DMR>
+    <MWII_Gun_SPR208_DMR>1</MWII_Gun_SPR208_DMR>
     <ComponentIndustrial>3</ComponentIndustrial>
   </costList>
 
@@ -1090,7 +1090,7 @@
         <range>40</range>
         <burstShotCount>1</burstShotCount>
         <ticksBetweenBurstShots>1</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_SPR208</soundCast>
+        <soundCast>MWP_Shot_LightBolt</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -1136,7 +1136,7 @@
   </ThingDef>				
   <!-- SP-R 208  RF -->
 	<ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_SPR208_RF_DMR</defName>
+    <defName>MWII_Gun_SPR208_RF_DMR</defName>
     <label>SP-R 208 RF (M24 SWS)</label>
     <description>Built for deliberate, methodical shooting, this bolt-action rifle rewards patience and precision. Its operation is slower by design, trading volume of fire for exact shot placement and dependable performance at extended distances. RF stands for Range Finder. This variant adds a Range Finding Device on the Scope that lase down a target and gives a range making for quicker target acquisition and better accuracy at the cost of... Cost.</description>
     <graphicData>
@@ -1172,7 +1172,7 @@
 <smeltable>true</smeltable>
 <costList>
     <Steel>10</Steel>
-    <MW2_Gun_SPR208_SNP_DMR>1</MW2_Gun_SPR208_SNP_DMR>
+    <MWII_Gun_SPR208_SNP_DMR>1</MWII_Gun_SPR208_SNP_DMR>
     <ComponentIndustrial>3</ComponentIndustrial>
   </costList>
 
@@ -1185,7 +1185,7 @@
         <range>45</range>
         <burstShotCount>1</burstShotCount>
         <ticksBetweenBurstShots>1</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_SPR208</soundCast>
+        <soundCast>MWP_Shot_LightBolt</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -1234,7 +1234,7 @@
   </ThingDef>				
   <!-- SP-R 208  SNP -->															  
  	<ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_SPR208_SNP_DMR</defName>
+    <defName>MWII_Gun_SPR208_SNP_DMR</defName>
     <label>SP-R 208 SNP (M24 SWS)</label>
     <description>Built for deliberate, methodical shooting, this bolt-action rifle rewards patience and precision. Its operation is slower by design, trading volume of fire for exact shot placement and dependable performance at extended distances. SNP stands for Sniper. Now you may be asking. Why is there a sniper variant when the thing is already a sniper? You still have to put a scope on otherwise it is just a regular rifle. This variants places a highpowered scope ontop of the weapon that excels at long range.</description>
     <graphicData>
@@ -1271,7 +1271,7 @@
 <smeltable>true</smeltable>
 <costList>
     <Steel>10</Steel>
-    <MW2_Gun_SPR208_DMR>1</MW2_Gun_SPR208_DMR>
+    <MWII_Gun_SPR208_DMR>1</MWII_Gun_SPR208_DMR>
     <ComponentIndustrial>1</ComponentIndustrial>
   </costList>
 
@@ -1284,7 +1284,7 @@
         <range>44</range>
         <burstShotCount>1</burstShotCount>
         <ticksBetweenBurstShots>1</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_SPR208</soundCast>
+        <soundCast>MWP_Shot_LightBolt</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -1336,7 +1336,7 @@
                                                                              <!-- Model 1885, Lockwood MK2  -->
 															  
 		<ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_LockwoodMK2_DMR</defName>
+    <defName>MWII_Gun_LockwoodMK2_DMR</defName>
     <label>Lockwood MK2 (Model 1885)</label>
     <description>A single-shot rifle centered on simplicity and precision, requiring a full reload after every round. Its deliberate operation rewards careful aim, emphasizing accuracy and discipline over sustained fire.</description>
     <graphicData>
@@ -1385,7 +1385,7 @@
         <range>34</range>
         <burstShotCount>1</burstShotCount>
         <ticksBetweenBurstShots>1</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_LockwoodMK2</soundCast>
+        <soundCast>MWP_Shot_LeverAction</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -1432,7 +1432,7 @@
 															  
   <!-- Lockwood MK2 INF -->
   <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_LockwoodMK2_INF_DMR</defName>
+    <defName>MWII_Gun_LockwoodMK2_INF_DMR</defName>
     <label>Lockwood MK2 INF (Model 1885)</label>
     <description>A single-shot rifle centered on simplicity and precision, requiring a full reload after every round. Its deliberate operation rewards careful aim, emphasizing accuracy and discipline over sustained fire.</description>
     <graphicData>
@@ -1468,7 +1468,7 @@
 <smeltable>true</smeltable>
 <costList>
     <Steel>5</Steel>
-    <MW2_Gun_LockwoodMK2_DMR>1</MW2_Gun_LockwoodMK2_DMR>
+    <MWII_Gun_LockwoodMK2_DMR>1</MWII_Gun_LockwoodMK2_DMR>
     <ComponentIndustrial>1</ComponentIndustrial>
   </costList>
 
@@ -1481,7 +1481,7 @@
         <range>39</range>
         <burstShotCount>1</burstShotCount>
         <ticksBetweenBurstShots>1</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_LockwoodMK2</soundCast>
+        <soundCast>MWP_Shot_LeverAction</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -1527,7 +1527,7 @@
   </ThingDef>		
   <!-- Lockwood MK2  CQC -->
  <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_LockwoodMK2_CQC_DMR</defName>
+    <defName>MWII_Gun_LockwoodMK2_CQC_DMR</defName>
     <label>Lockwood MK2 CQC (Model 1885)</label>
     <description>A single-shot rifle centered on simplicity and precision, requiring a full reload after every round. Its deliberate operation rewards careful aim, emphasizing accuracy and discipline over sustained fire. CQC stands for Close Quaters Combat. This variant is designed for upclose encounters like room clearing and urban warfare. Sacrifices long range for better short range accuracy.</description>
     <graphicData>
@@ -1563,7 +1563,7 @@
 <smeltable>true</smeltable>
 <costList>
     <Steel>3</Steel>
-    <MW2_Gun_LockwoodMK2_DMR>1</MW2_Gun_LockwoodMK2_DMR>
+    <MWII_Gun_LockwoodMK2_DMR>1</MWII_Gun_LockwoodMK2_DMR>
     <ComponentIndustrial>1</ComponentIndustrial>
   </costList>
 
@@ -1576,7 +1576,7 @@
         <range>36</range>
         <burstShotCount>1</burstShotCount>
         <ticksBetweenBurstShots>1</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_LockwoodMK2</soundCast>
+        <soundCast>MWP_Shot_LeverAction</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -1622,7 +1622,7 @@
   </ThingDef>	
   <!-- Lockwood MK2  SF -->
 <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_LockwoodMK2_SF_DMR</defName>
+    <defName>MWII_Gun_LockwoodMK2_SF_DMR</defName>
     <label>Lockwood MK2 SF (Model 1885)</label>
     <description>A single-shot rifle centered on simplicity and precision, requiring a full reload after every round. Its deliberate operation rewards careful aim, emphasizing accuracy and discipline over sustained fire. SF stands for Special Forces. This variant is equipped with a suppressor and more quality teched gear. Perfect for anyone who needs to be stealthy and efficient.</description>
     <graphicData>
@@ -1658,7 +1658,7 @@
 <smeltable>true</smeltable>
 <costList>
     <Steel>10</Steel>
-    <MW2_Gun_LockwoodMK2_DMR>1</MW2_Gun_LockwoodMK2_DMR>
+    <MWII_Gun_LockwoodMK2_DMR>1</MWII_Gun_LockwoodMK2_DMR>
     <ComponentIndustrial>2</ComponentIndustrial>
   </costList>
 
@@ -1671,7 +1671,7 @@
         <range>36</range>
         <burstShotCount>1</burstShotCount>
         <ticksBetweenBurstShots>1</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_LockwoodMK2_Sup</soundCast>
+        <soundCast>MWP_Shot_LeverActionSup</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -1708,7 +1708,7 @@
   </ThingDef>	
   <!-- Lockwood MK2  THM -->
     <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_LockwoodMK2_THM_DMR</defName>
+    <defName>MWII_Gun_LockwoodMK2_THM_DMR</defName>
     <label>Lockwood MK2 THM (Model 1885)</label>
     <description>A single-shot rifle centered on simplicity and precision, requiring a full reload after every round. Its deliberate operation rewards careful aim, emphasizing accuracy and discipline over sustained fire. THM stands for Thermals. This variant is equipped with a Thermal Scope. Being able to see your target lit up like a Christmas Tree makes target acquisition easier. However, when the target gets closer it becomes harder to see.</description>
     <graphicData>
@@ -1744,7 +1744,7 @@
 <smeltable>true</smeltable>
 <costList>
     <Steel>10</Steel>
-    <MW2_Gun_LockwoodMK2_DMR>1</MW2_Gun_LockwoodMK2_DMR>
+    <MWII_Gun_LockwoodMK2_DMR>1</MWII_Gun_LockwoodMK2_DMR>
     <ComponentIndustrial>3</ComponentIndustrial>
   </costList>
 
@@ -1757,7 +1757,7 @@
         <range>37</range>
         <burstShotCount>1</burstShotCount>
         <ticksBetweenBurstShots>1</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_LockwoodMK2</soundCast>
+        <soundCast>MWP_Shot_LeverAction</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -1803,7 +1803,7 @@
   </ThingDef>		
   <!-- Lockwood MK2  RF -->
 <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_LockwoodMK2_RF_DMR</defName>
+    <defName>MWII_Gun_LockwoodMK2_RF_DMR</defName>
     <label>Lockwood MK2 RF (Model 1885)</label>
     <description>A single-shot rifle centered on simplicity and precision, requiring a full reload after every round. Its deliberate operation rewards careful aim, emphasizing accuracy and discipline over sustained fire. RF stands for Range Finder. This variant adds a Range Finding Device on the Scope that lase down a target and gives a range making for quicker target acquisition and better accuracy at the cost of... Cost.</description>
     <graphicData>
@@ -1839,7 +1839,7 @@
 <smeltable>true</smeltable>
 <costList>
     <Steel>10</Steel>
-    <MW2_Gun_LockwoodMK2_SNP_DMR>1</MW2_Gun_LockwoodMK2_SNP_DMR>
+    <MWII_Gun_LockwoodMK2_SNP_DMR>1</MWII_Gun_LockwoodMK2_SNP_DMR>
     <ComponentIndustrial>3</ComponentIndustrial>
   </costList>
 
@@ -1852,7 +1852,7 @@
         <range>43</range>
         <burstShotCount>1</burstShotCount>
         <ticksBetweenBurstShots>1</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_LockwoodMK2</soundCast>
+        <soundCast>MWP_Shot_LeverAction</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -1902,7 +1902,7 @@
   <!-- Lockwood MK2  SNP -->			
    
   <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_LockwoodMK2_SNP_DMR</defName>
+    <defName>MWII_Gun_LockwoodMK2_SNP_DMR</defName>
     <label>Lockwood MK2 SNP (Model 1885)</label>
     <description>A single-shot rifle centered on simplicity and precision, requiring a full reload after every round. Its deliberate operation rewards careful aim, emphasizing accuracy and discipline over sustained fire. SNP stands for Sniper. Now you may be asking. Why is there a sniper variant when the thing is already a sniper? You still have to put a scope on otherwise it is just a regular rifle. This variants places a highpowered scope ontop of the weapon that excels at long range.</description>
     <graphicData>
@@ -1939,7 +1939,7 @@
 <smeltable>true</smeltable>
 <costList>
     <Steel>10</Steel>
-    <MW2_Gun_LockwoodMK2_DMR>1</MW2_Gun_LockwoodMK2_DMR>
+    <MWII_Gun_LockwoodMK2_DMR>1</MWII_Gun_LockwoodMK2_DMR>
     <ComponentIndustrial>1</ComponentIndustrial>
   </costList>
 
@@ -1952,7 +1952,7 @@
         <range>42</range>
         <burstShotCount>1</burstShotCount>
         <ticksBetweenBurstShots>1</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_LockwoodMK2</soundCast>
+        <soundCast>MWP_Shot_LeverAction</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -2002,7 +2002,7 @@
 
   <!-- Lockwood MK2 Polymer -->
  <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_LockwoodMK2_Polymer_DMR</defName>
+    <defName>MWII_Gun_LockwoodMK2_Polymer_DMR</defName>
     <label>Lockwood MK2 Polymer (Model 1885)</label>
     <description>A single-shot rifle centered on simplicity and precision, requiring a full reload after every round. Its deliberate operation rewards careful aim, emphasizing accuracy and discipline over sustained fire.</description>
     <graphicData>
@@ -2051,7 +2051,7 @@
         <range>36</range>
         <burstShotCount>1</burstShotCount>
         <ticksBetweenBurstShots>1</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_LockwoodMK2</soundCast>
+        <soundCast>MWP_Shot_LeverAction</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -2098,7 +2098,7 @@
  
                                                                                <!-- PSG-1, LM-S  -->
 			<ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_LMS_DMR</defName>
+    <defName>MWII_Gun_LMS_DMR</defName>
     <label>LM-S (PSG-1)</label>
     <description>Engineered for precision above all else, this semi-automatic rifle focuses on stability and refined trigger control. Its design favors careful, measured shots, delivering consistent accuracy without relying on rapid follow-up fire.</description>
     <graphicData>
@@ -2147,7 +2147,7 @@
         <range>36</range>
         <burstShotCount>2</burstShotCount>
         <ticksBetweenBurstShots>10</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_LMS</soundCast>
+        <soundCast>MWP_Shot_SemiDMR</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -2194,7 +2194,7 @@
 															  
   <!-- LM-S  INF -->
  <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_LMS_INF_DMR</defName>
+    <defName>MWII_Gun_LMS_INF_DMR</defName>
     <label>LM-S INF (PSG-1)</label>
     <description>Engineered for precision above all else, this semi-automatic rifle focuses on stability and refined trigger control. Its design favors careful, measured shots, delivering consistent accuracy without relying on rapid follow-up fire. INF stands for Infantry. This variant represents the standardise weapon used by a soldier. It's good in build and good at medium to long range.</description>
     <graphicData>
@@ -2230,7 +2230,7 @@
 <smeltable>true</smeltable> 
 <costList>
     <Steel>5</Steel>
-    <MW2_Gun_LMS_DMR>1</MW2_Gun_LMS_DMR>
+    <MWII_Gun_LMS_DMR>1</MWII_Gun_LMS_DMR>
     <ComponentIndustrial>1</ComponentIndustrial>
   </costList>
 
@@ -2243,7 +2243,7 @@
         <range>41</range>
         <burstShotCount>2</burstShotCount>
         <ticksBetweenBurstShots>10</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_LMS</soundCast>
+        <soundCast>MWP_Shot_SemiDMR</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -2289,7 +2289,7 @@
   </ThingDef>						
   <!-- LM-S  CQC -->
   <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_LMS_CQC_DMR</defName>
+    <defName>MWII_Gun_LMS_CQC_DMR</defName>
     <label>LM-S CQC (PSG-1)</label>
     <description>Engineered for precision above all else, this semi-automatic rifle focuses on stability and refined trigger control. Its design favors careful, measured shots, delivering consistent accuracy without relying on rapid follow-up fire.</description>
     <graphicData>
@@ -2325,7 +2325,7 @@
 <smeltable>true</smeltable> 
 <costList>
     <Steel>3</Steel>
-    <MW2_Gun_LMS_DMR>1</MW2_Gun_LMS_DMR>
+    <MWII_Gun_LMS_DMR>1</MWII_Gun_LMS_DMR>
     <ComponentIndustrial>1</ComponentIndustrial>
   </costList>
 
@@ -2338,7 +2338,7 @@
         <range>38</range>
         <burstShotCount>2</burstShotCount>
         <ticksBetweenBurstShots>10</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_LMS</soundCast>
+        <soundCast>MWP_Shot_SemiDMR</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -2384,7 +2384,7 @@
   </ThingDef>						
   <!-- LM-S  SF -->
    <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_LMS_SF_DMR</defName>
+    <defName>MWII_Gun_LMS_SF_DMR</defName>
     <label>LM-S SF (PSG-1)</label>
     <description>Engineered for precision above all else, this semi-automatic rifle focuses on stability and refined trigger control. Its design favors careful, measured shots, delivering consistent accuracy without relying on rapid follow-up fire. SF stands for Special Forces. This variant is equipped with a suppressor and more quality teched gear. Perfect for anyone who needs to be stealthy and efficient.</description>
     <graphicData>
@@ -2420,7 +2420,7 @@
 <smeltable>true</smeltable> 
 <costList>
     <Steel>10</Steel>
-    <MW2_Gun_LMS_DMR>1</MW2_Gun_LMS_DMR>
+    <MWII_Gun_LMS_DMR>1</MWII_Gun_LMS_DMR>
     <ComponentIndustrial>2</ComponentIndustrial>
   </costList>
 
@@ -2433,7 +2433,7 @@
         <range>38</range>
         <burstShotCount>2</burstShotCount>
         <ticksBetweenBurstShots>10</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_LMS_Sup</soundCast>
+        <soundCast>MWP_Shot_SemiDMRSup</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -2470,7 +2470,7 @@
   </ThingDef>				
   <!-- LM-S  THM -->
     <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_LMS_THM_CQC_DMR</defName>
+    <defName>MWII_Gun_LMS_THM_CQC_DMR</defName>
     <label>LM-S THM (PSG-1)</label>
     <description>Engineered for precision above all else, this semi-automatic rifle focuses on stability and refined trigger control. Its design favors careful, measured shots, delivering consistent accuracy without relying on rapid follow-up fire. THM stands for Thermals. This variant is equipped with a Thermal Scope. Being able to see your target lit up like a Christmas Tree makes target acquisition easier. However, when the target gets closer it becomes harder to see.</description>
     <graphicData>
@@ -2506,7 +2506,7 @@
 <smeltable>true</smeltable> 
 <costList>
     <Steel>10</Steel>
-    <MW2_Gun_LMS_DMR>1</MW2_Gun_LMS_DMR>
+    <MWII_Gun_LMS_DMR>1</MWII_Gun_LMS_DMR>
     <ComponentIndustrial>3</ComponentIndustrial>
   </costList>
 
@@ -2519,7 +2519,7 @@
         <range>36</range>
         <burstShotCount>2</burstShotCount>
         <ticksBetweenBurstShots>10</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_LMS</soundCast>
+        <soundCast>MWP_Shot_SemiDMR</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -2565,7 +2565,7 @@
   </ThingDef>				
   <!-- LM-S  RF -->
 <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_LMS_RF_DMR</defName>
+    <defName>MWII_Gun_LMS_RF_DMR</defName>
     <label>LM-S RF (PSG-1)</label>
     <description>Engineered for precision above all else, this semi-automatic rifle focuses on stability and refined trigger control. Its design favors careful, measured shots, delivering consistent accuracy without relying on rapid follow-up fire. RF stands for Range Finder. This variant adds a Range Finding Device on the Scope that lase down a target and gives a range making for quicker target acquisition and better accuracy at the cost of... Cost.</description>
     <graphicData>
@@ -2601,7 +2601,7 @@
 <smeltable>true</smeltable> 
 <costList>
     <Steel>10</Steel>
-    <MW2_Gun_LMS_SNP_DMR>1</MW2_Gun_LMS_SNP_DMR>
+    <MWII_Gun_LMS_SNP_DMR>1</MWII_Gun_LMS_SNP_DMR>
     <ComponentIndustrial>1</ComponentIndustrial>
   </costList>
 
@@ -2614,7 +2614,7 @@
         <range>44</range>
         <burstShotCount>2</burstShotCount>
         <ticksBetweenBurstShots>10</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_LMS</soundCast>
+        <soundCast>MWP_Shot_SemiDMR</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -2663,7 +2663,7 @@
   </ThingDef>				
   <!-- LM-S  SNP -->	
 <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_LMS_SNP_DMR</defName>
+    <defName>MWII_Gun_LMS_SNP_DMR</defName>
     <label>LM-S SNP (PSG-1)</label>
     <description>Engineered for precision above all else, this semi-automatic rifle focuses on stability and refined trigger control. Its design favors careful, measured shots, delivering consistent accuracy without relying on rapid follow-up fire. SNP stands for Sniper. Now you may be asking. Why is there a sniper variant when the thing is already a sniper? You still have to put a scope on otherwise it is just a regular rifle. This variants places a highpowered scope ontop of the weapon that excels at long range.</description>
     <graphicData>
@@ -2699,7 +2699,7 @@
 <smeltable>true</smeltable> 
 <costList>
     <Steel>10</Steel>
-    <MW2_Gun_LMS_DMR>1</MW2_Gun_LMS_DMR>
+    <MWII_Gun_LMS_DMR>1</MWII_Gun_LMS_DMR>
     <ComponentIndustrial>8</ComponentIndustrial>
   </costList>
 
@@ -2712,7 +2712,7 @@
         <range>43</range>
         <burstShotCount>2</burstShotCount>
         <ticksBetweenBurstShots>10</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_LMS</soundCast>
+        <soundCast>MWP_Shot_SemiDMR</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -2763,7 +2763,7 @@
                                                                                <!-- M700 PCR, SA-B 50  -->
 															  
 	<ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_SAB50_DMR</defName>
+    <defName>MWII_Gun_SAB50_DMR</defName>
     <label>SA-B 50 (M700 PCR)</label>
     <description>Engineered for precision above all else, this semi-automatic rifle focuses on stability and refined trigger control. Its design favors careful, measured shots, delivering consistent accuracy without relying on rapid follow-up fire.</description>
     <graphicData>
@@ -2812,7 +2812,7 @@
         <range>36</range>
         <burstShotCount>1</burstShotCount>
         <ticksBetweenBurstShots>1</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_SAB50</soundCast>
+        <soundCast>MWP_Shot_LightBolt</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -2860,7 +2860,7 @@
 															  
   <!-- SA-B 50 INF -->
   <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_SAB50_INF_DMR</defName>
+    <defName>MWII_Gun_SAB50_INF_DMR</defName>
     <label>SA-B 50 INF (M700 PCR)</label>
     <description>Engineered for precision above all else, this semi-automatic rifle focuses on stability and refined trigger control. Its design favors careful, measured shots, delivering consistent accuracy without relying on rapid follow-up fire.</description>
     <graphicData>
@@ -2896,7 +2896,7 @@
 <smeltable>true</smeltable> 
 <costList>
     <Steel>5</Steel>
-    <MW2_Gun_SAB50_DMR>1</MW2_Gun_SAB50_DMR>
+    <MWII_Gun_SAB50_DMR>1</MWII_Gun_SAB50_DMR>
     <ComponentIndustrial>1</ComponentIndustrial>
   </costList>
 
@@ -2909,7 +2909,7 @@
         <range>41</range>
         <burstShotCount>1</burstShotCount>
         <ticksBetweenBurstShots>1</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_SAB50</soundCast>
+        <soundCast>MWP_Shot_LightBolt</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -2955,7 +2955,7 @@
   </ThingDef>
   <!-- SA-B 50  CQC -->
   <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_SAB50_CQC_DMR</defName>
+    <defName>MWII_Gun_SAB50_CQC_DMR</defName>
     <label>SA-B 50 CQC (M700 PCR)</label>
     <description>Engineered for precision above all else, this semi-automatic rifle focuses on stability and refined trigger control. Its design favors careful, measured shots, delivering consistent accuracy without relying on rapid follow-up fire. CQC stands for Close Quaters Combat. This variant is designed for upclose encounters like room clearing and urban warfare. Sacrifices long range for better short range accuracy.</description>
     <graphicData>
@@ -2991,7 +2991,7 @@
 <smeltable>true</smeltable> 
 <costList>
     <Steel>3</Steel>
-    <MW2_Gun_SAB50_DMR>1</MW2_Gun_SAB50_DMR>
+    <MWII_Gun_SAB50_DMR>1</MWII_Gun_SAB50_DMR>
     <ComponentIndustrial>1</ComponentIndustrial>
   </costList>
 
@@ -3004,7 +3004,7 @@
         <range>38</range>
         <burstShotCount>1</burstShotCount>
         <ticksBetweenBurstShots>1</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_SAB50</soundCast>
+        <soundCast>MWP_Shot_LightBolt</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -3050,7 +3050,7 @@
   </ThingDef>
   <!-- SA-B 50  SF -->
 <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_SAB50_SF_DMR</defName>
+    <defName>MWII_Gun_SAB50_SF_DMR</defName>
     <label>SA-B 50 SF (M700 PCR)</label>
     <description>Engineered for precision above all else, this semi-automatic rifle focuses on stability and refined trigger control. Its design favors careful, measured shots, delivering consistent accuracy without relying on rapid follow-up fire. SF stands for Special Forces. This variant is equipped with a suppressor and more quality teched gear. Perfect for anyone who needs to be stealthy and efficient.</description>
     <graphicData>
@@ -3086,7 +3086,7 @@
 <smeltable>true</smeltable> 
 <costList>
     <Steel>10</Steel>
-    <MW2_Gun_SAB50_DMR>1</MW2_Gun_SAB50_DMR>
+    <MWII_Gun_SAB50_DMR>1</MWII_Gun_SAB50_DMR>
     <ComponentIndustrial>2</ComponentIndustrial>
   </costList>
 
@@ -3099,7 +3099,7 @@
         <range>38</range>
         <burstShotCount>1</burstShotCount>
         <ticksBetweenBurstShots>1</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_SAB50_Sup</soundCast>
+        <soundCast>MWP_Shot_LightBoltSup</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -3136,7 +3136,7 @@
   </ThingDef>
   <!-- SA-B 50  THM -->
     <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_SAB50_THM_DMR</defName>
+    <defName>MWII_Gun_SAB50_THM_DMR</defName>
     <label>SA-B 50 THM (M700 PCR)</label>
     <description>Engineered for precision above all else, this semi-automatic rifle focuses on stability and refined trigger control. Its design favors careful, measured shots, delivering consistent accuracy without relying on rapid follow-up fire. THM stands for Thermals. This variant is equipped with a Thermal Scope. Being able to see your target lit up like a Christmas Tree makes target acquisition easier. However, when the target gets closer it becomes harder to see.</description>
     <graphicData>
@@ -3172,7 +3172,7 @@
 <smeltable>true</smeltable> 
 <costList>
     <Steel>10</Steel>
-    <MW2_Gun_SAB50_DMR>1</MW2_Gun_SAB50_DMR>
+    <MWII_Gun_SAB50_DMR>1</MWII_Gun_SAB50_DMR>
     <ComponentIndustrial>3</ComponentIndustrial>
   </costList>
 
@@ -3185,7 +3185,7 @@
         <range>39</range>
         <burstShotCount>1</burstShotCount>
         <ticksBetweenBurstShots>1</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_SAB50</soundCast>
+        <soundCast>MWP_Shot_LightBolt</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -3231,7 +3231,7 @@
   </ThingDef>
   <!-- SA-B 50  RF -->
 <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_SAB50_RF_DMR</defName>
+    <defName>MWII_Gun_SAB50_RF_DMR</defName>
     <label>SA-B 50 RF (M700 PCR)</label>
     <description>Engineered for precision above all else, this semi-automatic rifle focuses on stability and refined trigger control. Its design favors careful, measured shots, delivering consistent accuracy without relying on rapid follow-up fire. RF stands for Range Finder. This variant adds a Range Finding Device on the Scope that lase down a target and gives a range making for quicker target acquisition and better accuracy at the cost of... Cost.</description>
     <graphicData>
@@ -3267,7 +3267,7 @@
 <smeltable>true</smeltable> 
 <costList>
     <Steel>10</Steel>
-    <MW2_Gun_SAB50_SNP_DMR>1</MW2_Gun_SAB50_SNP_DMR>
+    <MWII_Gun_SAB50_SNP_DMR>1</MWII_Gun_SAB50_SNP_DMR>
     <ComponentIndustrial>3</ComponentIndustrial>
   </costList>
 
@@ -3280,7 +3280,7 @@
         <range>45</range>
         <burstShotCount>1</burstShotCount>
         <ticksBetweenBurstShots>1</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_SAB50</soundCast>
+        <soundCast>MWP_Shot_LightBolt</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -3329,7 +3329,7 @@
   </ThingDef>
   <!-- SA-B 50  SNP -->	
 <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_SAB50_SNP_DMR</defName>
+    <defName>MWII_Gun_SAB50_SNP_DMR</defName>
     <label>SA-B 50 SNP (M700 PCR)</label>
     <description>Engineered for precision above all else, this semi-automatic rifle focuses on stability and refined trigger control. Its design favors careful, measured shots, delivering consistent accuracy without relying on rapid follow-up fire. SNP stands for Sniper. Now you may be asking. Why is there a sniper variant when the thing is already a sniper? You still have to put a scope on otherwise it is just a regular rifle. This variants places a highpowered scope ontop of the weapon that excels at long range.</description>
     <graphicData>
@@ -3366,7 +3366,7 @@
 <smeltable>true</smeltable> 
 <costList>
     <Steel>10</Steel>
-    <MW2_Gun_SAB50_DMR>1</MW2_Gun_SAB50_DMR>
+    <MWII_Gun_SAB50_DMR>1</MWII_Gun_SAB50_DMR>
     <ComponentIndustrial>1</ComponentIndustrial>
   </costList>
 
@@ -3379,7 +3379,7 @@
         <range>44</range>
         <burstShotCount>1</burstShotCount>
         <ticksBetweenBurstShots>1</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_SAB50</soundCast>
+        <soundCast>MWP_Shot_LightBolt</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -3428,7 +3428,7 @@
   </ThingDef>
                                                                                <!-- SCAR-20, TAQ-M  -->
 <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_TAQM_DMR</defName>
+    <defName>MWII_Gun_TAQM_DMR</defName>
     <label>TAQ-M (SCAR20)</label>
     <description>A precision-focused rifle built on a heavy, reinforced frame, designed to maintain stability during repeated fire. Its semi-automatic operation allows for rapid re-engagement while retaining strong accuracy, balancing power with controlled follow-through.</description>
     <graphicData>
@@ -3477,7 +3477,7 @@
         <range>35</range>
         <burstShotCount>2</burstShotCount>
         <ticksBetweenBurstShots>10</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_TAQM</soundCast>
+        <soundCast>MWP_Shot_SemiDMR</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -3526,7 +3526,7 @@
 															  
   <!-- TAQ-M INF -->
   <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_TAQM_INF_DMR</defName>
+    <defName>MWII_Gun_TAQM_INF_DMR</defName>
     <label>TAQ-M INF (SCAR20)</label>
     <description>A precision-focused rifle built on a heavy, reinforced frame, designed to maintain stability during repeated fire. Its semi-automatic operation allows for rapid re-engagement while retaining strong accuracy, balancing power with controlled follow-through. INF stands for Infantry. This variant represents the standardise weapon used by a soldier. It's good in build and good at medium to long range.</description>
     <graphicData>
@@ -3563,7 +3563,7 @@
 <smeltable>true</smeltable> 
 <costList>
     <Steel>5</Steel>
-    <MW2_Gun_TAQM_DMR>1</MW2_Gun_TAQM_DMR>
+    <MWII_Gun_TAQM_DMR>1</MWII_Gun_TAQM_DMR>
     <ComponentIndustrial>1</ComponentIndustrial>
   </costList>
 
@@ -3576,7 +3576,7 @@
         <range>40</range>
         <burstShotCount>2</burstShotCount>
         <ticksBetweenBurstShots>10</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_TAQM</soundCast>
+        <soundCast>MWP_Shot_SemiDMR</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -3623,7 +3623,7 @@
   </ThingDef>		
   <!-- TAQ-M  CQC -->
   <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_TAQM_CQC_DMR</defName>
+    <defName>MWII_Gun_TAQM_CQC_DMR</defName>
     <label>TAQ-M CQC (SCAR20)</label>
     <description>A precision-focused rifle built on a heavy, reinforced frame, designed to maintain stability during repeated fire. Its semi-automatic operation allows for rapid re-engagement while retaining strong accuracy, balancing power with controlled follow-through.</description>
     <graphicData>
@@ -3660,7 +3660,7 @@
 <smeltable>true</smeltable> 
 <costList>
     <Steel>3</Steel>
-    <MW2_Gun_TAQM_DMR>1</MW2_Gun_TAQM_DMR>
+    <MWII_Gun_TAQM_DMR>1</MWII_Gun_TAQM_DMR>
     <ComponentIndustrial>1</ComponentIndustrial>
   </costList>
 
@@ -3673,7 +3673,7 @@
         <range>37</range>
         <burstShotCount>2</burstShotCount>
         <ticksBetweenBurstShots>10</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_TAQM</soundCast>
+        <soundCast>MWP_Shot_SemiDMR</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -3720,7 +3720,7 @@
   </ThingDef>		
   <!-- TAQ-M  SF -->
 <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_TAQM_SF_DMR</defName>
+    <defName>MWII_Gun_TAQM_SF_DMR</defName>
     <label>TAQ-M SF (SCAR20)</label>
     <description>A precision-focused rifle built on a heavy, reinforced frame, designed to maintain stability during repeated fire. Its semi-automatic operation allows for rapid re-engagement while retaining strong accuracy, balancing power with controlled follow-through. SF stands for Special Forces. This variant is equipped with a suppressor and more quality teched gear. Perfect for anyone who needs to be stealthy and efficient.</description>
     <graphicData>
@@ -3757,7 +3757,7 @@
 <smeltable>true</smeltable> 
 <costList>
     <Steel>10</Steel>
-    <MW2_Gun_TAQM_DMR>1</MW2_Gun_TAQM_DMR>
+    <MWII_Gun_TAQM_DMR>1</MWII_Gun_TAQM_DMR>
     <ComponentIndustrial>2</ComponentIndustrial>
   </costList>
 
@@ -3770,7 +3770,7 @@
         <range>37</range>
         <burstShotCount>2</burstShotCount>
         <ticksBetweenBurstShots>10</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_TAQM_Sup</soundCast>
+        <soundCast>MWP_Shot_SemiDMRSup</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -3808,7 +3808,7 @@
   </ThingDef>		
   <!-- TAQ-M  THM -->
  <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_TAQM_THM_DMR</defName>
+    <defName>MWII_Gun_TAQM_THM_DMR</defName>
     <label>TAQ-M THM (SCAR20)</label>
     <description>A precision-focused rifle built on a heavy, reinforced frame, designed to maintain stability during repeated fire. Its semi-automatic operation allows for rapid re-engagement while retaining strong accuracy, balancing power with controlled follow-through. THM stands for Thermals. This variant is equipped with a Thermal Scope. Being able to see your target lit up like a Christmas Tree makes target acquisition easier. However, when the target gets closer it becomes harder to see.</description>
     <graphicData>
@@ -3845,7 +3845,7 @@
 <smeltable>true</smeltable> 
 <costList>
     <Steel>10</Steel>
-    <MW2_Gun_TAQM_DMR>1</MW2_Gun_TAQM_DMR>
+    <MWII_Gun_TAQM_DMR>1</MWII_Gun_TAQM_DMR>
     <ComponentIndustrial>3</ComponentIndustrial>
   </costList>
 
@@ -3858,7 +3858,7 @@
         <range>38</range>
         <burstShotCount>2</burstShotCount>
         <ticksBetweenBurstShots>10</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_TAQM</soundCast>
+        <soundCast>MWP_Shot_SemiDMR</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -3905,7 +3905,7 @@
   </ThingDef>		   
   <!-- TAQ-M  RF -->
 <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_TAQM_RF_DMR</defName>
+    <defName>MWII_Gun_TAQM_RF_DMR</defName>
     <label>TAQ-M RF (SCAR20)</label>
     <description>A precision-focused rifle built on a heavy, reinforced frame, designed to maintain stability during repeated fire. Its semi-automatic operation allows for rapid re-engagement while retaining strong accuracy, balancing power with controlled follow-through. RF stands for Range Finder. This variant adds a Range Finding Device on the Scope that lase down a target and gives a range making for quicker target acquisition and better accuracy at the cost of... Cost.</description>
     <graphicData>
@@ -3942,7 +3942,7 @@
 <smeltable>true</smeltable> 
 <costList>
     <Steel>10</Steel>
-    <MW2_Gun_TAQM_SNP_DMR>1</MW2_Gun_TAQM_SNP_DMR>
+    <MWII_Gun_TAQM_SNP_DMR>1</MWII_Gun_TAQM_SNP_DMR>
     <ComponentIndustrial>3</ComponentIndustrial>
   </costList>
 
@@ -3955,7 +3955,7 @@
         <range>44</range>
         <burstShotCount>2</burstShotCount>
         <ticksBetweenBurstShots>10</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_TAQM</soundCast>
+        <soundCast>MWP_Shot_SemiDMR</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -4005,7 +4005,7 @@
   </ThingDef>		
   <!-- TAQ-M  SNP -->	
 <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_TAQM_SNP_DMR</defName>
+    <defName>MWII_Gun_TAQM_SNP_DMR</defName>
     <label>TAQ-M SNP (SCAR20)</label>
     <description>A precision-focused rifle built on a heavy, reinforced frame, designed to maintain stability during repeated fire. Its semi-automatic operation allows for rapid re-engagement while retaining strong accuracy, balancing power with controlled follow-through. SNP stands for Sniper. Now you may be asking. Why is there a sniper variant when the thing is already a sniper? You still have to put a scope on otherwise it is just a regular rifle. This variants places a highpowered scope ontop of the weapon that excels at long range.</description>
     <graphicData>
@@ -4043,7 +4043,7 @@
 <smeltable>true</smeltable> 
 <costList>
     <Steel>10</Steel>
-    <MW2_Gun_TAQM_DMR>1</MW2_Gun_TAQM_DMR>
+    <MWII_Gun_TAQM_DMR>1</MWII_Gun_TAQM_DMR>
     <ComponentIndustrial>1</ComponentIndustrial>
   </costList>
 
@@ -4056,7 +4056,7 @@
         <range>43</range>
         <burstShotCount>2</burstShotCount>
         <ticksBetweenBurstShots>10</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_TAQM</soundCast>
+        <soundCast>MWP_Shot_SemiDMR</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -4106,7 +4106,7 @@
   </ThingDef>		
                                                                                <!-- Modern Crossbow  -->
 <ThingDef ParentName="BaseMakeableGun">
-    <defName>MW2_Gun_ModCrossbow_DMR</defName>
+    <defName>MWII_Gun_ModCrossbow_DMR</defName>
     <label>Modern Crossbow (Reverse Draw)</label>
     <description>A crossbow design that shifts the limbs forward, redistributing tension to increase bolt speed and reduce overall length. This layout improves balance and handling while delivering strong, silent impact with each shot.</description>
     <graphicData>
@@ -4189,7 +4189,7 @@
 															  
   <!-- Modern Crossbow INF -->
   <ThingDef ParentName="BaseMakeableGun">
-    <defName>MW2_Gun_ModCrossbow_INF_DMR</defName>
+    <defName>MWII_Gun_ModCrossbow_INF_DMR</defName>
     <label>Modern Crossbow INF (Reverse Draw)</label>
     <description>A crossbow design that shifts the limbs forward, redistributing tension to increase bolt speed and reduce overall length. This layout improves balance and handling while delivering strong, silent impact with each shot.</description>
     <graphicData>
@@ -4226,7 +4226,7 @@
 <smeltable>true</smeltable>
 <costList>
     <Steel>5</Steel>
-    <MW2_Gun_ModCrossbow_DMR>1</MW2_Gun_ModCrossbow_DMR>
+    <MWII_Gun_ModCrossbow_DMR>1</MWII_Gun_ModCrossbow_DMR>
     <ComponentIndustrial>1</ComponentIndustrial>
   </costList>
 
@@ -4272,7 +4272,7 @@
 
   <!-- Modern Crossbow  CQC -->
    <ThingDef ParentName="BaseMakeableGun">
-    <defName>MW2_Gun_ModCrossbow_CQC_DMR</defName>
+    <defName>MWII_Gun_ModCrossbow_CQC_DMR</defName>
     <label>Modern Crossbow CQC (Reverse Draw)</label>
     <description>A crossbow design that shifts the limbs forward, redistributing tension to increase bolt speed and reduce overall length. This layout improves balance and handling while delivering strong, silent impact with each shot. CQC stands for Close Quaters Combat. This variant is designed for upclose encounters like room clearing and urban warfare. Sacrifices long range for better short range accuracy.</description>
     <graphicData>
@@ -4308,7 +4308,7 @@
 <smeltable>true</smeltable>
 <costList>
     <Steel>3</Steel>
-    <MW2_Gun_ModCrossbow_DMR>1</MW2_Gun_ModCrossbow_DMR>
+    <MWII_Gun_ModCrossbow_DMR>1</MWII_Gun_ModCrossbow_DMR>
     <ComponentIndustrial>1</ComponentIndustrial>
   </costList>
 
@@ -4355,7 +4355,7 @@
   
   <!-- Modern Crossbow  SF -->
 <ThingDef ParentName="BaseMakeableGun">
-    <defName>MW2_Gun_ModCrossbow_SF_DMR</defName>
+    <defName>MWII_Gun_ModCrossbow_SF_DMR</defName>
     <label>Modern Crossbow SF (Reverse Draw)</label>
     <description>A crossbow design that shifts the limbs forward, redistributing tension to increase bolt speed and reduce overall length. This layout improves balance and handling while delivering strong, silent impact with each shot. SF stands for Special Forces. This variant is equipped with a suppressor and more quality teched gear. Perfect for anyone who needs to be stealthy and efficient.</description>
     <graphicData>
@@ -4391,7 +4391,7 @@
 <smeltable>true</smeltable>
 <costList>
     <Steel>3</Steel>
-    <MW2_Gun_ModCrossbow_DMR>1</MW2_Gun_ModCrossbow_DMR>
+    <MWII_Gun_ModCrossbow_DMR>1</MWII_Gun_ModCrossbow_DMR>
     <ComponentIndustrial>1</ComponentIndustrial>
   </costList>
 
@@ -4437,7 +4437,7 @@
     </ThingDef>	
   <!-- Modern Crossbow  THM -->
 <ThingDef ParentName="BaseMakeableGun">
-    <defName>MW2_Gun_ModCrossbow_THM_DMR</defName>
+    <defName>MWII_Gun_ModCrossbow_THM_DMR</defName>
     <label>Modern Crossbow THM (Reverse Draw)</label>
     <description>A crossbow design that shifts the limbs forward, redistributing tension to increase bolt speed and reduce overall length. This layout improves balance and handling while delivering strong, silent impact with each shot. THM stands for Thermals. This variant is equipped with a Thermal Scope. Being able to see your target lit up like a Christmas Tree makes target acquisition easier. However, when the target gets closer it becomes harder to see.</description>
     <graphicData>
@@ -4473,7 +4473,7 @@
 <smeltable>true</smeltable>
 <costList>
     <Steel>10</Steel>
-    <MW2_Gun_ModCrossbow_DMR>1</MW2_Gun_ModCrossbow_DMR>
+    <MWII_Gun_ModCrossbow_DMR>1</MWII_Gun_ModCrossbow_DMR>
     <ComponentIndustrial>3</ComponentIndustrial>
   </costList>
 
@@ -4523,7 +4523,7 @@
 
                                                                                <!-- SR-25, Tempus Torrent  -->
 		<ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_TempusTorrent_DMR</defName>
+    <defName>MWII_Gun_TempusTorrent_DMR</defName>
     <label>Tempus Torrent (SR-25)</label>
     <description>Built for precision with the speed of a semi-automatic action, this rifle bridges the gap between careful marksmanship and rapid engagement. Its design allows accurate follow-up shots without sacrificing stability, making it effective across varying engagement distances.</description>
       <graphicData>
@@ -4572,7 +4572,7 @@
         <range>37</range>
         <burstShotCount>2</burstShotCount>
         <ticksBetweenBurstShots>10</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_TempusTorrent</soundCast>
+        <soundCast>MWP_Shot_SemiDMR</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -4621,7 +4621,7 @@
 															  
   <!-- Tempus Torrent INF -->
   <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_TempusTorrent_INF_DMR</defName>
+    <defName>MWII_Gun_TempusTorrent_INF_DMR</defName>
     <label>Tempus Torrent INF (SR-25)</label>
     <description>Built for precision with the speed of a semi-automatic action, this rifle bridges the gap between careful marksmanship and rapid engagement. Its design allows accurate follow-up shots without sacrificing stability, making it effective across varying engagement distances. INF stands for Infantry. This variant represents the standardise weapon used by a soldier. It's good in build and good at medium to long range.</description>
       <graphicData>
@@ -4659,7 +4659,7 @@
 <smeltable>true</smeltable>
 <costList>
     <Steel>5</Steel>
-    <MW2_Gun_TempusTorrent_DMR>1</MW2_Gun_TempusTorrent_DMR>
+    <MWII_Gun_TempusTorrent_DMR>1</MWII_Gun_TempusTorrent_DMR>
     <ComponentIndustrial>1</ComponentIndustrial>
   </costList>
 
@@ -4672,7 +4672,7 @@
         <range>42</range>
         <burstShotCount>2</burstShotCount>
         <ticksBetweenBurstShots>10</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_TempusTorrent</soundCast>
+        <soundCast>MWP_Shot_SemiDMR</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -4718,7 +4718,7 @@
   </ThingDef>			
   <!-- Tempus Torrent  CQC -->
   <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_TempusTorrent_CQC_DMR</defName>
+    <defName>MWII_Gun_TempusTorrent_CQC_DMR</defName>
     <label>Tempus Torrent CQC (SR-25)</label>
     <description>Built for precision with the speed of a semi-automatic action, this rifle bridges the gap between careful marksmanship and rapid engagement. Its design allows accurate follow-up shots without sacrificing stability, making it effective across varying engagement distances. CQC stands for Close Quaters Combat. This variant is designed for upclose encounters like room clearing and urban warfare. Sacrifices long range for better short range accuracy.</description>
       <graphicData>
@@ -4755,7 +4755,7 @@
 <smeltable>true</smeltable>
 <costList>
     <Steel>3</Steel>
-    <MW2_Gun_TempusTorrent_DMR>1</MW2_Gun_TempusTorrent_DMR>
+    <MWII_Gun_TempusTorrent_DMR>1</MWII_Gun_TempusTorrent_DMR>
     <ComponentIndustrial>1</ComponentIndustrial>
   </costList>
 
@@ -4768,7 +4768,7 @@
         <range>39</range>
         <burstShotCount>2</burstShotCount>
         <ticksBetweenBurstShots>10</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_TempusTorrent</soundCast>
+        <soundCast>MWP_Shot_SemiDMR</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -4815,7 +4815,7 @@
   </ThingDef>		
   <!-- Tempus Torrent  SF -->
 <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_TempusTorrent_SF_DMR</defName>
+    <defName>MWII_Gun_TempusTorrent_SF_DMR</defName>
     <label>Tempus Torrent SF (SR-25)</label>
     <description>Built for precision with the speed of a semi-automatic action, this rifle bridges the gap between careful marksmanship and rapid engagement. Its design allows accurate follow-up shots without sacrificing stability, making it effective across varying engagement distances. SF stands for Special Forces. This variant is equipped with a supressor and more quality teched gear. Perfect for anyone who needs to be stealthy and efficent.</description>
       <graphicData>
@@ -4852,7 +4852,7 @@
 <smeltable>true</smeltable>
 <costList>
     <Steel>10</Steel>
-    <MW2_Gun_TempusTorrent_DMR>1</MW2_Gun_TempusTorrent_DMR>
+    <MWII_Gun_TempusTorrent_DMR>1</MWII_Gun_TempusTorrent_DMR>
     <ComponentIndustrial>2</ComponentIndustrial>
   </costList>
 
@@ -4865,7 +4865,7 @@
         <range>39</range>
         <burstShotCount>2</burstShotCount>
         <ticksBetweenBurstShots>10</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_TempusTorrent_Sup</soundCast>
+        <soundCast>MWP_Shot_SemiDMRSup</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -4903,7 +4903,7 @@
   </ThingDef>			
   <!-- Tempus Torrent  THM -->
     <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_TempusTorrent_THM_DMR</defName>
+    <defName>MWII_Gun_TempusTorrent_THM_DMR</defName>
     <label>Tempus Torrent THM (SR-25)</label>
     <description>Built for precision with the speed of a semi-automatic action, this rifle bridges the gap between careful marksmanship and rapid engagement. Its design allows accurate follow-up shots without sacrificing stability, making it effective across varying engagement distances.</description>
       <graphicData>
@@ -4940,7 +4940,7 @@
 <smeltable>true</smeltable>
 <costList>
     <Steel>10</Steel>
-    <MW2_Gun_TempusTorrent_DMR>1</MW2_Gun_TempusTorrent_DMR>
+    <MWII_Gun_TempusTorrent_DMR>1</MWII_Gun_TempusTorrent_DMR>
     <ComponentIndustrial>3</ComponentIndustrial>
   </costList>
 
@@ -4953,7 +4953,7 @@
         <range>37</range>
         <burstShotCount>2</burstShotCount>
         <ticksBetweenBurstShots>10</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_TempusTorrent</soundCast>
+        <soundCast>MWP_Shot_SemiDMR</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -5000,7 +5000,7 @@
   </ThingDef>			
   <!-- Tempus Torrent  RF -->
    <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_TempusTorrent_RF_DMR</defName>
+    <defName>MWII_Gun_TempusTorrent_RF_DMR</defName>
     <label>Tempus Torrent RF (SR-25)</label>
     <description>Built for precision with the speed of a semi-automatic action, this rifle bridges the gap between careful marksmanship and rapid engagement. Its design allows accurate follow-up shots without sacrificing stability, making it effective across varying engagement distances. RF stands for Range Finder. This variant adds a Range Finding Device on the Scope that lase down a target and gives a range making for quicker target acquisition and better accuracy at the cost of... Cost.</description>
       <graphicData>
@@ -5037,7 +5037,7 @@
 <smeltable>true</smeltable>
 <costList>
     <Steel>10</Steel>
-    <MW2_Gun_TempusTorrent_SNP_DMR>1</MW2_Gun_TempusTorrent_SNP_DMR>
+    <MWII_Gun_TempusTorrent_SNP_DMR>1</MWII_Gun_TempusTorrent_SNP_DMR>
     <ComponentIndustrial>3</ComponentIndustrial>
   </costList>
 
@@ -5050,7 +5050,7 @@
         <range>46</range>
         <burstShotCount>2</burstShotCount>
         <ticksBetweenBurstShots>10</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_TempusTorrent</soundCast>
+        <soundCast>MWP_Shot_SemiDMR</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -5101,7 +5101,7 @@
 
   <!-- Tempus Torrent  SNP -->	
    <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_TempusTorrent_SNP_DMR</defName>
+    <defName>MWII_Gun_TempusTorrent_SNP_DMR</defName>
     <label>Tempus Torrent SNP (SR-25)</label>
     <description>Built for precision with the speed of a semi-automatic action, this rifle bridges the gap between careful marksmanship and rapid engagement. Its design allows accurate follow-up shots without sacrificing stability, making it effective across varying engagement distances. SNP stands for Sniper. Now you may be asking. Why is there a sniper variant when the thing is already a sniper? You still have to put a scope on otherwise it is just a regular rifle. This variants places a highpowered scope ontop of the weapon that excels at long range.</description>
       <graphicData>
@@ -5139,7 +5139,7 @@
 <smeltable>true</smeltable>
 <costList>
     <Steel>10</Steel>
-    <MW2_Gun_TempusTorrent_DMR>1</MW2_Gun_TempusTorrent_DMR>
+    <MWII_Gun_TempusTorrent_DMR>1</MWII_Gun_TempusTorrent_DMR>
     <ComponentIndustrial>1</ComponentIndustrial>
   </costList>
 
@@ -5152,7 +5152,7 @@
         <range>37</range>
         <burstShotCount>2</burstShotCount>
         <ticksBetweenBurstShots>10</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_TempusTorrent</soundCast>
+        <soundCast>MWP_Shot_SemiDMR</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>

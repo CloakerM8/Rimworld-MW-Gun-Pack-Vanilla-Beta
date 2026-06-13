@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Defs>
-                                                                                       <!-- MW2 2022 -->
+                                                                                       <!-- MWII 2022 -->
   
                                                                            <!-- Barrett MRAD, MCPR-300 -->
 	<ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_MCPR300_SR</defName>
+    <defName>MWII_Gun_MCPR300_SR</defName>
     <label>MCPR-300 (Barrett MRAD)</label>
     <description>A precision rifle built around a modular system that allows quick caliber changes and configuration adjustments. Its design focuses on adaptability and repeatable accuracy, supporting long-range engagements across varying conditions and mission requirements.</description>
     <graphicData>
@@ -53,7 +53,7 @@
         <range>38</range>
         <burstShotCount>1</burstShotCount>
         <ticksBetweenBurstShots>1</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_MCPR300</soundCast>
+        <soundCast>MWP_Shot_HeavyBolt</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -106,7 +106,7 @@
 															  													  
   <!-- MCPR-300 INF -->
   <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_MCPR300_INF_SR</defName>
+    <defName>MWII_Gun_MCPR300_INF_SR</defName>
     <label>MCPR-300 INF (Barrett MRAD)</label>
     <description>A precision rifle built around a modular system that allows quick caliber changes and configuration adjustments. Its design focuses on adaptability and repeatable accuracy, supporting long-range engagements across varying conditions and mission requirements. INF stands for Infantry. This variant represents the standardise weapon used by a soldier. It's good in build and good at medium to long range.</description>
     <graphicData>
@@ -144,7 +144,7 @@
 <smeltable>true</smeltable>
 <costList>
     <Steel>5</Steel>
-    <MW2_Gun_MCPR300_SR>1</MW2_Gun_MCPR300_SR>
+    <MWII_Gun_MCPR300_SR>1</MWII_Gun_MCPR300_SR>
     <ComponentIndustrial>1</ComponentIndustrial>
   </costList>
 
@@ -157,7 +157,7 @@
         <range>43</range>
         <burstShotCount>1</burstShotCount>
         <ticksBetweenBurstShots>1</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_MCPR300</soundCast>
+        <soundCast>MWP_Shot_HeavyBolt</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -209,7 +209,7 @@
   </ThingDef>	
   <!-- MCPR-300  CQC -->
   <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_MCPR300_CQC_SR</defName>
+    <defName>MWII_Gun_MCPR300_CQC_SR</defName>
     <label>MCPR-300 CQC (Barrett MRAD)</label>
     <description>A precision rifle built around a modular system that allows quick caliber changes and configuration adjustments. Its design focuses on adaptability and repeatable accuracy, supporting long-range engagements across varying conditions and mission requirements. CQC stands for Close Quaters Combat. This variant is designed for upclose encounters like room clearing and urban warfare. Sacrifices long range for better short range accuracy.</description>
     <graphicData>
@@ -246,7 +246,7 @@
 <smeltable>true</smeltable>
 <costList>
     <Steel>3</Steel>
-    <MW2_Gun_MCPR300_SR>1</MW2_Gun_MCPR300_SR>
+    <MWII_Gun_MCPR300_SR>1</MWII_Gun_MCPR300_SR>
     <ComponentIndustrial>1</ComponentIndustrial>
   </costList>
 
@@ -259,7 +259,7 @@
         <range>40</range>
         <burstShotCount>1</burstShotCount>
         <ticksBetweenBurstShots>1</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_MCPR300</soundCast>
+        <soundCast>MWP_Shot_HeavyBolt</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -311,7 +311,7 @@
   </ThingDef>		
   <!-- MCPR-300  SF -->
 <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_MCPR300_SF_SR</defName>
+    <defName>MWII_Gun_MCPR300_SF_SR</defName>
     <label>MCPR-300 SF (Barrett MRAD)</label>
     <description>A precision rifle built around a modular system that allows quick caliber changes and configuration adjustments. Its design focuses on adaptability and repeatable accuracy, supporting long-range engagements across varying conditions and mission requirements.</description>
     <graphicData>
@@ -348,7 +348,7 @@
 <smeltable>true</smeltable>
 <costList>
     <Steel>10</Steel>
-    <MW2_Gun_MCPR300_SR>1</MW2_Gun_MCPR300_SR>
+    <MWII_Gun_MCPR300_SR>1</MWII_Gun_MCPR300_SR>
     <ComponentIndustrial>2</ComponentIndustrial>
   </costList>
 
@@ -361,7 +361,7 @@
         <range>40</range>
         <burstShotCount>1</burstShotCount>
         <ticksBetweenBurstShots>1</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_MCPR300_Sup</soundCast>
+        <soundCast>MWP_Shot_HeavyBoltSup</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -404,7 +404,7 @@
   </ThingDef>		
   <!-- MCPR-300  THM -->
 <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_MCPR300_THM_SR</defName>
+    <defName>MWII_Gun_MCPR300_THM_SR</defName>
     <label>MCPR-300 THM (Barrett MRAD)</label>
     <description>A precision rifle built around a modular system that allows quick caliber changes and configuration adjustments. Its design focuses on adaptability and repeatable accuracy, supporting long-range engagements across varying conditions and mission requirements.</description>
     <graphicData>
@@ -441,7 +441,7 @@
 <smeltable>true</smeltable>
 <costList>
     <Steel>10</Steel>
-    <MW2_Gun_MCPR300_SR>1</MW2_Gun_MCPR300_SR>
+    <MWII_Gun_MCPR300_SR>1</MWII_Gun_MCPR300_SR>
     <ComponentIndustrial>3</ComponentIndustrial>
   </costList>
 
@@ -454,7 +454,7 @@
         <range>40</range>
         <burstShotCount>1</burstShotCount>
         <ticksBetweenBurstShots>1</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_MCPR300</soundCast>
+        <soundCast>MWP_Shot_HeavyBolt</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -506,7 +506,7 @@
   </ThingDef>		
   <!-- MCPR-300  RF -->
 <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_MCPR300_RF_SR</defName>
+    <defName>MWII_Gun_MCPR300_RF_SR</defName>
     <label>MCPR-300 RF (Barrett MRAD)</label>
     <description>A precision rifle built around a modular system that allows quick caliber changes and configuration adjustments. Its design focuses on adaptability and repeatable accuracy, supporting long-range engagements across varying conditions and mission requirements. RF stands for Range Finder. This variant adds a Range Finding Device on the Scope that lase down a target and gives a range making for quicker target acquisition and better accuracy at the cost of... Cost.</description>
     <graphicData>
@@ -543,7 +543,7 @@
 <smeltable>true</smeltable>
 <costList>
     <Steel>10</Steel>
-    <MW2_Gun_MCPR300_SNP_SR>1</MW2_Gun_MCPR300_SNP_SR>
+    <MWII_Gun_MCPR300_SNP_SR>1</MWII_Gun_MCPR300_SNP_SR>
     <ComponentIndustrial>3</ComponentIndustrial>
   </costList>
 
@@ -556,7 +556,7 @@
         <range>47</range>
         <burstShotCount>1</burstShotCount>
         <ticksBetweenBurstShots>1</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_MCPR300</soundCast>
+        <soundCast>MWP_Shot_HeavyBolt</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -608,7 +608,7 @@
   </ThingDef>		
   <!-- MCPR-300 SNP -->														  
  <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_MCPR300_SNP_SR</defName>
+    <defName>MWII_Gun_MCPR300_SNP_SR</defName>
     <label>MCPR-300 SNP (Barrett MRAD)</label>
     <description>A precision rifle built around a modular system that allows quick caliber changes and configuration adjustments. Its design focuses on adaptability and repeatable accuracy, supporting long-range engagements across varying conditions and mission requirements. SNP stands for Sniper. Now you may be asking. Why is there a sniper variant when the thing is already a sniper? You still have to put a scope on otherwise it is just a regular rifle. This variants places a highpowered scope ontop of the weapon that excels at long range.</description>
     <graphicData>
@@ -645,7 +645,7 @@
 <smeltable>true</smeltable>
 <costList>
     <Steel>10</Steel>
-    <MW2_Gun_MCPR300_SR>1</MW2_Gun_MCPR300_SR>
+    <MWII_Gun_MCPR300_SR>1</MWII_Gun_MCPR300_SR>
     <ComponentIndustrial>1</ComponentIndustrial>
   </costList>
 
@@ -658,7 +658,7 @@
         <range>46</range>
         <burstShotCount>1</burstShotCount>
         <ticksBetweenBurstShots>1</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_MCPR300</soundCast>
+        <soundCast>MWP_Shot_HeavyBolt</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -711,7 +711,7 @@
   
                                                                            <!-- GM6 Lynx, Siginal 50  -->
 		<ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_Siginal50_SR</defName>
+    <defName>MWII_Gun_Siginal50_SR</defName>
     <label>Siginal 50 (GM6 Lynx)</label>
     <description>A semi-automatic anti-materiel rifle built with a distinctive recoil system that moves the barrel during firing to absorb force. This design reduces felt recoil while maintaining the power needed to engage distant targets and hardened equipment.</description>
     <graphicData>
@@ -760,7 +760,7 @@
         <range>40</range>
         <burstShotCount>1</burstShotCount>
         <ticksBetweenBurstShots>1</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_Siginal50</soundCast>
+        <soundCast>MWP_Shot_Lynx</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -811,7 +811,7 @@
 															  
   <!-- Siginal 50 INF -->
   	<ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_Siginal50_INF_SR</defName>
+    <defName>MWII_Gun_Siginal50_INF_SR</defName>
     <label>Siginal 50 INF (GM6 Lynx)</label>
     <description>A semi-automatic anti-materiel rifle built with a distinctive recoil system that moves the barrel during firing to absorb force. This design reduces felt recoil while maintaining the power needed to engage distant targets and hardened equipment. INF stands for Infantry. This variant represents the standardise weapon used by a soldier. It's good in build and good at medium to long range. INF stands for Infantry. This variant represents the standardise weapon used by a soldier. It's good in build and good at medium to long range.</description>
     <graphicData>
@@ -847,7 +847,7 @@
 <smeltable>true</smeltable>
 <costList>
     <Steel>5</Steel>
-    <MW2_Gun_Siginal50_SR>1</MW2_Gun_Siginal50_SR>
+    <MWII_Gun_Siginal50_SR>1</MWII_Gun_Siginal50_SR>
     <ComponentIndustrial>1</ComponentIndustrial>
   </costList>
 
@@ -860,7 +860,7 @@
         <range>45</range>
         <burstShotCount>1</burstShotCount>
         <ticksBetweenBurstShots>1</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_Siginal50</soundCast>
+        <soundCast>MWP_Shot_Lynx</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -909,7 +909,7 @@
   </ThingDef>
   <!-- Siginal 50  CQC -->
   	<ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_Siginal50_CQC_SR</defName>
+    <defName>MWII_Gun_Siginal50_CQC_SR</defName>
     <label>Siginal 50 CQC (GM6 Lynx)</label>
     <description>A semi-automatic anti-materiel rifle built with a distinctive recoil system that moves the barrel during firing to absorb force. This design reduces felt recoil while maintaining the power needed to engage distant targets and hardened equipment.</description>
     <graphicData>
@@ -946,7 +946,7 @@
 <smeltable>true</smeltable>
 <costList>
     <Steel>3</Steel>
-    <MW2_Gun_Siginal50_SR>1</MW2_Gun_Siginal50_SR>
+    <MWII_Gun_Siginal50_SR>1</MWII_Gun_Siginal50_SR>
     <ComponentIndustrial>1</ComponentIndustrial>
   </costList>
 
@@ -959,7 +959,7 @@
         <range>42</range>
         <burstShotCount>1</burstShotCount>
         <ticksBetweenBurstShots>1</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_Siginal50</soundCast>
+        <soundCast>MWP_Shot_Lynx</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -1008,7 +1008,7 @@
   </ThingDef>		
   <!-- Siginal 50  SF -->
 	<ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_Siginal50_SF_SR</defName>
+    <defName>MWII_Gun_Siginal50_SF_SR</defName>
     <label>Siginal 50 SF (GM6 Lynx)</label>
     <description>A semi-automatic anti-materiel rifle built with a distinctive recoil system that moves the barrel during firing to absorb force. This design reduces felt recoil while maintaining the power needed to engage distant targets and hardened equipment. SF stands for Special Forces. This variant is equipped with a suppressor and more quality teched gear. Perfect for anyone who needs to be stealthy and efficient.</description>
     <graphicData>
@@ -1045,7 +1045,7 @@
 <smeltable>true</smeltable>
 <costList>
     <Steel>10</Steel>
-    <MW2_Gun_Siginal50_SR>1</MW2_Gun_Siginal50_SR>
+    <MWII_Gun_Siginal50_SR>1</MWII_Gun_Siginal50_SR>
     <ComponentIndustrial>2</ComponentIndustrial>
   </costList>
 
@@ -1058,7 +1058,7 @@
         <range>42</range>
         <burstShotCount>1</burstShotCount>
         <ticksBetweenBurstShots>1</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_Siginal50_Sup</soundCast>
+        <soundCast>MWP_Shot_LynxSup</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -1099,7 +1099,7 @@
   </ThingDef>		
   <!-- Siginal 50  THM -->
     <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_Siginal50_THM_SR</defName>
+    <defName>MWII_Gun_Siginal50_THM_SR</defName>
     <label>Siginal 50 THM (GM6 Lynx)</label>
     <description>A semi-automatic anti-materiel rifle built with a distinctive recoil system that moves the barrel during firing to absorb force. This design reduces felt recoil while maintaining the power needed to engage distant targets and hardened equipment. THM stands for Thermals. This variant is equipped with a Thermal Scope. Being able to see your target lit up like a Christmas Tree makes target acquisition easier. However, when the target gets closer it becomes harder to see.</description>
     <graphicData>
@@ -1136,7 +1136,7 @@
 <smeltable>true</smeltable>
 <costList>
     <Steel>10</Steel>
-    <MW2_Gun_Siginal50_SR>1</MW2_Gun_Siginal50_SR>
+    <MWII_Gun_Siginal50_SR>1</MWII_Gun_Siginal50_SR>
     <ComponentIndustrial>2</ComponentIndustrial>
   </costList>
 
@@ -1149,7 +1149,7 @@
         <range>43</range>
         <burstShotCount>1</burstShotCount>
         <ticksBetweenBurstShots>1</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_Siginal50</soundCast>
+        <soundCast>MWP_Shot_Lynx</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -1198,7 +1198,7 @@
   </ThingDef>		
   <!-- Siginal 50  RF -->
 <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_Siginal50_RF_SR</defName>
+    <defName>MWII_Gun_Siginal50_RF_SR</defName>
     <label>Siginal 50 RF (GM6 Lynx)</label>
     <description>A semi-automatic anti-materiel rifle built with a distinctive recoil system that moves the barrel during firing to absorb force. This design reduces felt recoil while maintaining the power needed to engage distant targets and hardened equipment. RF stands for Range Finder. This variant adds a Range Finding Device on the Scope that lase down a target and gives a range making for quicker target acquisition and better accuracy at the cost of... Cost.</description>
     <graphicData>
@@ -1235,7 +1235,7 @@
 <smeltable>true</smeltable>
 <costList>
     <Steel>10</Steel>
-    <MW2_Gun_Siginal50_SNP_SR>1</MW2_Gun_Siginal50_SNP_SR>
+    <MWII_Gun_Siginal50_SNP_SR>1</MWII_Gun_Siginal50_SNP_SR>
     <ComponentIndustrial>3</ComponentIndustrial>
   </costList>
 
@@ -1248,7 +1248,7 @@
         <range>49</range>
         <burstShotCount>1</burstShotCount>
         <ticksBetweenBurstShots>1</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_Siginal50</soundCast>
+        <soundCast>MWP_Shot_Lynx</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -1297,7 +1297,7 @@
   </ThingDef>		
   <!-- Siginal 50  SNP -->		
    <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_Siginal50_SNP_SR</defName>
+    <defName>MWII_Gun_Siginal50_SNP_SR</defName>
     <label>Siginal 50 SNP (GM6 Lynx)</label>
     <description>A semi-automatic anti-materiel rifle built with a distinctive recoil system that moves the barrel during firing to absorb force. This design reduces felt recoil while maintaining the power needed to engage distant targets and hardened equipment. SNP stands for Sniper. Now you may be asking. Why is there a sniper variant when the thing is already a sniper? You still have to put a scope on otherwise it is just a regular rifle. This variants places a highpowered scope ontop of the weapon that excels at long range.</description>
     <graphicData>
@@ -1334,7 +1334,7 @@
 <smeltable>true</smeltable>
 <costList>
     <Steel>10</Steel>
-    <MW2_Gun_Siginal50_SR>1</MW2_Gun_Siginal50_SR>
+    <MWII_Gun_Siginal50_SR>1</MWII_Gun_Siginal50_SR>
     <ComponentIndustrial>1</ComponentIndustrial>
   </costList>
 
@@ -1347,7 +1347,7 @@
         <range>48</range>
         <burstShotCount>1</burstShotCount>
         <ticksBetweenBurstShots>1</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_Siginal50</soundCast>
+        <soundCast>MWP_Shot_Lynx</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -1398,7 +1398,7 @@
 
                                                                              <!-- MK13 MOD 0, LA-B 330  -->
 	<ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_LAB330_SR</defName>
+    <defName>MWII_Gun_LAB330_SR</defName>
     <label>LA-B 330 (MK13 MOD 0)</label>
     <description>A bolt-action precision rifle configured for long-range accuracy with a focus on consistency and shot placement. Its setup supports stable firing and dependable performance, making it suited for deliberate engagement at extended distances.</description>
     <graphicData>
@@ -1447,7 +1447,7 @@
         <range>38</range>
         <burstShotCount>1</burstShotCount>
         <ticksBetweenBurstShots>1</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_LAB330</soundCast>
+        <soundCast>MWP_Shot_Bolt</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -1498,7 +1498,7 @@
 															  
   <!-- LA B 330 INF -->
   <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_LAB330_INF_SR</defName>
+    <defName>MWII_Gun_LAB330_INF_SR</defName>
     <label>LA-B 330 INF (MK13 MOD 0)</label>
     <description>A bolt-action precision rifle configured for long-range accuracy with a focus on consistency and shot placement. Its setup supports stable firing and dependable performance, making it suited for deliberate engagement at extended distances. INF stands for Infantry. This variant represents the standardise weapon used by a soldier. It's good in build and good at medium to long range.</description>
     <graphicData>
@@ -1534,7 +1534,7 @@
 <smeltable>true</smeltable>
 <costList>
     <Steel>5</Steel>
-    <MW2_Gun_LAB330_SR>1</MW2_Gun_LAB330_SR>
+    <MWII_Gun_LAB330_SR>1</MWII_Gun_LAB330_SR>
     <ComponentIndustrial>1</ComponentIndustrial>
   </costList>
 
@@ -1547,7 +1547,7 @@
         <range>43</range>
         <burstShotCount>1</burstShotCount>
         <ticksBetweenBurstShots>1</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_LAB330</soundCast>
+        <soundCast>MWP_Shot_Bolt</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -1596,7 +1596,7 @@
   </ThingDef>	
   <!-- LA B 330  CQC -->
   <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_LAB330_CQC_SR</defName>
+    <defName>MWII_Gun_LAB330_CQC_SR</defName>
     <label>LA-B 330 CQC (MK13 MOD 0)</label>
     <description>A bolt-action precision rifle configured for long-range accuracy with a focus on consistency and shot placement. Its setup supports stable firing and dependable performance, making it suited for deliberate engagement at extended distances. CQC stands for Close Quaters Combat. This variant is designed for upclose encounters like room clearing and urban warfare. Sacrifices long range for better short range accuracy.</description>
     <graphicData>
@@ -1632,7 +1632,7 @@
 <smeltable>true</smeltable>
 <costList>
     <Steel>3</Steel>
-    <MW2_Gun_LAB330_SR>1</MW2_Gun_LAB330_SR>
+    <MWII_Gun_LAB330_SR>1</MWII_Gun_LAB330_SR>
     <ComponentIndustrial>1</ComponentIndustrial>
   </costList>
 
@@ -1645,7 +1645,7 @@
         <range>40</range>
         <burstShotCount>1</burstShotCount>
         <ticksBetweenBurstShots>1</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_LAB330</soundCast>
+        <soundCast>MWP_Shot_Bolt</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -1694,7 +1694,7 @@
   </ThingDef>	
   <!-- LA B 330  SF -->
 <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_LAB330_SF_SR</defName>
+    <defName>MWII_Gun_LAB330_SF_SR</defName>
     <label>LA-B 330 SF (MK13 MOD 0)</label>
     <description>A bolt-action precision rifle configured for long-range accuracy with a focus on consistency and shot placement. Its setup supports stable firing and dependable performance, making it suited for deliberate engagement at extended distances.</description>
     <graphicData>
@@ -1730,7 +1730,7 @@
 <smeltable>true</smeltable>
 <costList>
     <Steel>10</Steel>
-    <MW2_Gun_LAB330_SR>1</MW2_Gun_LAB330_SR>
+    <MWII_Gun_LAB330_SR>1</MWII_Gun_LAB330_SR>
     <ComponentIndustrial>2</ComponentIndustrial>
   </costList>
 
@@ -1743,7 +1743,7 @@
         <range>40</range>
         <burstShotCount>1</burstShotCount>
         <ticksBetweenBurstShots>1</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_LAB330_Sup</soundCast>
+        <soundCast>MWP_Shot_BoltSup</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -1783,7 +1783,7 @@
   </ThingDef>	
   <!-- LA B 330  THM -->
     <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_LAB330_THM_SR</defName>
+    <defName>MWII_Gun_LAB330_THM_SR</defName>
     <label>LA-B 330 THM (MK13 MOD 0)</label>
     <description>A bolt-action precision rifle configured for long-range accuracy with a focus on consistency and shot placement. Its setup supports stable firing and dependable performance, making it suited for deliberate engagement at extended distances. THM stands for Thermals. This variant is equipped with a Thermal Scope. Being able to see your target lit up like a Christmas Tree makes target acquisition easier. However, when the target gets closer it becomes harder to see.</description>
     <graphicData>
@@ -1819,7 +1819,7 @@
 <smeltable>true</smeltable>
 <costList>
     <Steel>10</Steel>
-    <MW2_Gun_LAB330_SR>1</MW2_Gun_LAB330_SR>
+    <MWII_Gun_LAB330_SR>1</MWII_Gun_LAB330_SR>
     <ComponentIndustrial>3</ComponentIndustrial>
   </costList>
 
@@ -1832,7 +1832,7 @@
         <range>41</range>
         <burstShotCount>1</burstShotCount>
         <ticksBetweenBurstShots>1</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_LAB330</soundCast>
+        <soundCast>MWP_Shot_Bolt</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -1881,7 +1881,7 @@
   </ThingDef>	
   <!-- LA B 330  RF -->
 <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_LAB330_RF_SR</defName>
+    <defName>MWII_Gun_LAB330_RF_SR</defName>
     <label>LA-B 330 RF (MK13 MOD 0)</label>
     <description>A bolt-action precision rifle configured for long-range accuracy with a focus on consistency and shot placement. Its setup supports stable firing and dependable performance, making it suited for deliberate engagement at extended distances. RF stands for Range Finder. This variant adds a Range Finding Device on the Scope that lase down a target and gives a range making for quicker target acquisition and better accuracy at the cost of... Cost.</description>
     <graphicData>
@@ -1917,7 +1917,7 @@
 <smeltable>true</smeltable>
 <costList>
     <Steel>10</Steel>
-    <MW2_Gun_LAB330_SNP_SR>1</MW2_Gun_LAB330_SNP_SR>
+    <MWII_Gun_LAB330_SNP_SR>1</MWII_Gun_LAB330_SNP_SR>
     <ComponentIndustrial>3</ComponentIndustrial>
   </costList>
 
@@ -1930,7 +1930,7 @@
         <range>47</range>
         <burstShotCount>1</burstShotCount>
         <ticksBetweenBurstShots>1</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_LAB330</soundCast>
+        <soundCast>MWP_Shot_Bolt</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -1979,7 +1979,7 @@
   </ThingDef>	
   <!-- LA B 330  SNP -->
    <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_LAB330_SNP_SR</defName>
+    <defName>MWII_Gun_LAB330_SNP_SR</defName>
     <label>LA-B 330 SNP (MK13 MOD 0)</label>
     <description>A bolt-action precision rifle configured for long-range accuracy with a focus on consistency and shot placement. Its setup supports stable firing and dependable performance, making it suited for deliberate engagement at extended distances. SNP stands for Sniper. Now you may be asking. Why is there a sniper variant when the thing is already a sniper? You still have to put a scope on otherwise it is just a regular rifle. This variants places a highpowered scope ontop of the weapon that excels at long range.</description>
     <graphicData>
@@ -2016,7 +2016,7 @@
 <smeltable>true</smeltable>
 <costList>
     <Steel>10</Steel>
-    <MW2_Gun_LAB330_SR>1</MW2_Gun_LAB330_SR>
+    <MWII_Gun_LAB330_SR>1</MWII_Gun_LAB330_SR>
     <ComponentIndustrial>1</ComponentIndustrial>
   </costList>
 
@@ -2029,7 +2029,7 @@
         <range>46</range>
         <burstShotCount>1</burstShotCount>
         <ticksBetweenBurstShots>1</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_LAB330</soundCast>
+        <soundCast>MWP_Shot_Bolt</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -2079,7 +2079,7 @@
  
                                                                                <!-- M2010, SP-X 80  -->
 		<ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_SPX80_SR</defName>
+    <defName>MWII_Gun_SPX80_SR</defName>
     <label>SP-X 80 (M2010)</label>
     <description>A long-range rifle tuned for reach and impact, pushing past standard engagement distances with a heavier cartridge. It favors deliberate, hard-hitting shots, trading speed for authority with every trigger pull.</description>
     <graphicData>
@@ -2128,7 +2128,7 @@
         <range>39</range>
         <burstShotCount>1</burstShotCount>
         <ticksBetweenBurstShots>1</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_SPX80</soundCast>
+        <soundCast>MWP_Shot_Bolt</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -2179,7 +2179,7 @@
 															  
   <!-- SP-X 80 MK2 INF -->
   <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_SPX80_INF_SR</defName>
+    <defName>MWII_Gun_SPX80_INF_SR</defName>
     <label>SP-X 80 INF (M2010)</label>
     <description>A long-range rifle tuned for reach and impact, pushing past standard engagement distances with a heavier cartridge. It favors deliberate, hard-hitting shots, trading speed for authority with every trigger pull. INF stands for Infantry. This variant represents the standardise weapon used by a soldier. It's good in build and good at medium to long range. INF stands for Infantry. This variant represents the standardise weapon used by a soldier. It's good in build and good at medium to long range.</description>
     <graphicData>
@@ -2216,7 +2216,7 @@
 <smeltable>true</smeltable>
 <costList>
     <Steel>5</Steel>
-    <MW2_Gun_SPX80_SR>1</MW2_Gun_SPX80_SR>
+    <MWII_Gun_SPX80_SR>1</MWII_Gun_SPX80_SR>
     <ComponentIndustrial>1</ComponentIndustrial>
   </costList>
 
@@ -2229,7 +2229,7 @@
         <range>44</range>
         <burstShotCount>1</burstShotCount>
         <ticksBetweenBurstShots>1</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_SPX80</soundCast>
+        <soundCast>MWP_Shot_Bolt</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -2278,7 +2278,7 @@
   </ThingDef>	
   <!-- SP-X 80 MK2  CQC -->
   <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_SPX80_CQC_SR</defName>
+    <defName>MWII_Gun_SPX80_CQC_SR</defName>
     <label>SP-X 80 CQC (M2010)</label>
     <description>A long-range rifle tuned for reach and impact, pushing past standard engagement distances with a heavier cartridge. It favors deliberate, hard-hitting shots, trading speed for authority with every trigger pull.</description>
     <graphicData>
@@ -2315,7 +2315,7 @@
 <smeltable>true</smeltable>
 <costList>
     <Steel>3</Steel>
-    <MW2_Gun_SPX80_SR>1</MW2_Gun_SPX80_SR>
+    <MWII_Gun_SPX80_SR>1</MWII_Gun_SPX80_SR>
     <ComponentIndustrial>1</ComponentIndustrial>
   </costList>
 
@@ -2328,7 +2328,7 @@
         <range>41</range>
         <burstShotCount>1</burstShotCount>
         <ticksBetweenBurstShots>1</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_SPX80</soundCast>
+        <soundCast>MWP_Shot_Bolt</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -2377,7 +2377,7 @@
   </ThingDef>			
   <!-- SP-X 80 MK2  SF -->
 <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_SPX80_SF_SR</defName>
+    <defName>MWII_Gun_SPX80_SF_SR</defName>
     <label>SP-X 80 SF (M2010)</label>
     <description>A long-range rifle tuned for reach and impact, pushing past standard engagement distances with a heavier cartridge. It favors deliberate, hard-hitting shots, trading speed for authority with every trigger pull. SF stands for Special Forces. This variant is equipped with a supressor and more quality teched gear. Perfect for anyone who needs to be stealthy and efficent.</description>
     <graphicData>
@@ -2414,7 +2414,7 @@
 <smeltable>true</smeltable>
 <costList>
     <Steel>10</Steel>
-    <MW2_Gun_SPX80_SR>1</MW2_Gun_SPX80_SR>
+    <MWII_Gun_SPX80_SR>1</MWII_Gun_SPX80_SR>
     <ComponentIndustrial>2</ComponentIndustrial>
   </costList>
 
@@ -2427,7 +2427,7 @@
         <range>41</range>
         <burstShotCount>1</burstShotCount>
         <ticksBetweenBurstShots>1</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_SPX80_Sup</soundCast>
+        <soundCast>MWP_Shot_BoltSup</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -2468,7 +2468,7 @@
   </ThingDef>			
   <!-- SP-X 80 MK2  THM -->
     <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_SPX80_THM_SR</defName>
+    <defName>MWII_Gun_SPX80_THM_SR</defName>
     <label>SP-X 80 THM (M2010)</label>
     <description>A long-range rifle tuned for reach and impact, pushing past standard engagement distances with a heavier cartridge. It favors deliberate, hard-hitting shots, trading speed for authority with every trigger pull. THM stands for Thermals. This variant is equipped with a Thermal Scope. Being able to see your target lit up like a Christmas Tree makes target acquisition easier. However, when the target gets closer it becomes harder to see.</description>
     <graphicData>
@@ -2505,7 +2505,7 @@
 <smeltable>true</smeltable>
 <costList>
     <Steel>10</Steel>
-    <MW2_Gun_SPX80_SR>1</MW2_Gun_SPX80_SR>
+    <MWII_Gun_SPX80_SR>1</MWII_Gun_SPX80_SR>
     <ComponentIndustrial>3</ComponentIndustrial>
   </costList>
 
@@ -2518,7 +2518,7 @@
         <range>42</range>
         <burstShotCount>1</burstShotCount>
         <ticksBetweenBurstShots>1</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_SPX80</soundCast>
+        <soundCast>MWP_Shot_Bolt</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -2567,7 +2567,7 @@
   </ThingDef>		
   <!-- SP-X 80 MK2  RF -->
 <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_SPX80_RF_SR</defName>
+    <defName>MWII_Gun_SPX80_RF_SR</defName>
     <label>SP-X 80 RF (M2010)</label>
     <description>A long-range rifle tuned for reach and impact, pushing past standard engagement distances with a heavier cartridge. It favors deliberate, hard-hitting shots, trading speed for authority with every trigger pull. RF stands for Range Finder. This variant adds a Range Finding Device on the Scope that lase down a target and gives a range making for quicker target acquisition and better accuracy at the cost of... Cost.</description>
     <graphicData>
@@ -2604,7 +2604,7 @@
 <smeltable>true</smeltable>
 <costList>
     <Steel>10</Steel>
-    <MW2_Gun_SPX80_SNP_SR>1</MW2_Gun_SPX80_SNP_SR>
+    <MWII_Gun_SPX80_SNP_SR>1</MWII_Gun_SPX80_SNP_SR>
     <ComponentIndustrial>3</ComponentIndustrial>
   </costList>
 
@@ -2617,7 +2617,7 @@
         <range>48</range>
         <burstShotCount>1</burstShotCount>
         <ticksBetweenBurstShots>1</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_SPX80</soundCast>
+        <soundCast>MWP_Shot_Bolt</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -2666,7 +2666,7 @@
   </ThingDef>		
   <!-- SP-X 80  SNP -->	
 <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_SPX80_SNP_SR</defName>
+    <defName>MWII_Gun_SPX80_SNP_SR</defName>
     <label>SP-X 80 SNP (M2010)</label>
     <description>A long-range rifle tuned for reach and impact, pushing past standard engagement distances with a heavier cartridge. It favors deliberate, hard-hitting shots, trading speed for authority with every trigger pull. SNP stands for Sniper. Now you may be asking. Why is there a sniper variant when the thing is already a sniper? You still have to put a scope on otherwise it is just a regular rifle. This variants places a highpowered scope ontop of the weapon that excels at long range.</description>
     <graphicData>
@@ -2703,7 +2703,7 @@
 <smeltable>true</smeltable>
 <costList>
     <Steel>10</Steel>
-    <MW2_Gun_SPX80_SR>1</MW2_Gun_SPX80_SR>
+    <MWII_Gun_SPX80_SR>1</MWII_Gun_SPX80_SR>
     <ComponentIndustrial>1</ComponentIndustrial>
   </costList>
 
@@ -2716,7 +2716,7 @@
         <range>47</range>
         <burstShotCount>1</burstShotCount>
         <ticksBetweenBurstShots>1</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_SPX80</soundCast>
+        <soundCast>MWP_Shot_Bolt</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -2767,7 +2767,7 @@
                                                                                <!-- AW50, Victus XMR  -->
 															  
 		<ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_VictusXMR_SR</defName>
+    <defName>MWII_Gun_VictusXMR_SR</defName>
     <label>Victus XMR (AW50)</label>
     <description>A heavy anti-materiel rifle designed to deliver extreme impact at long range. Its large-caliber rounds are intended to defeat hardened targets and equipment, with significant recoil that reflects its raw power and single-shot emphasis.</description>
     <graphicData>
@@ -2816,7 +2816,7 @@
         <range>39</range>
         <burstShotCount>1</burstShotCount>
         <ticksBetweenBurstShots>1</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_VictusXMR</soundCast>
+        <soundCast>MWP_Shot_Bolt</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -2867,7 +2867,7 @@
 															  
   <!-- Victus XMR INF -->
   <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_VictusXMR_INF_SR</defName>
+    <defName>MWII_Gun_VictusXMR_INF_SR</defName>
     <label>Victus XMR INF (AW50)</label>
     <description>A heavy anti-materiel rifle designed to deliver extreme impact at long range. Its large-caliber rounds are intended to defeat hardened targets and equipment, with significant recoil that reflects its raw power and single-shot emphasis. INF stands for Infantry. This variant represents the standardise weapon used by a soldier. It's good in build and good at medium to long range.</description>
     <graphicData>
@@ -2903,7 +2903,7 @@
 <smeltable>true</smeltable>
 <costList>
     <Steel>5</Steel>
-    <MW2_Gun_VictusXMR_SR>1</MW2_Gun_VictusXMR_SR>
+    <MWII_Gun_VictusXMR_SR>1</MWII_Gun_VictusXMR_SR>
     <ComponentIndustrial>1</ComponentIndustrial>
   </costList>
 
@@ -2916,7 +2916,7 @@
         <range>44</range>
         <burstShotCount>1</burstShotCount>
         <ticksBetweenBurstShots>1</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_VictusXMR</soundCast>
+        <soundCast>MWP_Shot_Bolt</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -2966,7 +2966,7 @@
   </ThingDef>		
   <!-- Victus XMR  CQC -->
   <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_VictusXMR_CQC_SR</defName>
+    <defName>MWII_Gun_VictusXMR_CQC_SR</defName>
     <label>Victus XMR CQC (AW50)</label>
     <description>A heavy anti-materiel rifle designed to deliver extreme impact at long range. Its large-caliber rounds are intended to defeat hardened targets and equipment, with significant recoil that reflects its raw power and single-shot emphasis. CQC stands for Close Quaters Combat. This variant is designed for upclose encounters like room clearing and urban warfare. Sacrifices long range for better short range accuracy.</description>
     <graphicData>
@@ -3002,7 +3002,7 @@
 <smeltable>true</smeltable>
 <costList>
     <Steel>3</Steel>
-    <MW2_Gun_VictusXMR_SR>1</MW2_Gun_VictusXMR_SR>
+    <MWII_Gun_VictusXMR_SR>1</MWII_Gun_VictusXMR_SR>
     <ComponentIndustrial>1</ComponentIndustrial>
   </costList>
 
@@ -3015,7 +3015,7 @@
         <range>41</range>
         <burstShotCount>1</burstShotCount>
         <ticksBetweenBurstShots>1</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_VictusXMR</soundCast>
+        <soundCast>MWP_Shot_Bolt</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -3065,7 +3065,7 @@
   </ThingDef>		
   <!-- Victus XMR  SF -->
 <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_VictusXMR_SF_SR</defName>
+    <defName>MWII_Gun_VictusXMR_SF_SR</defName>
     <label>Victus XMR SF (AW50)</label>
     <description>A heavy anti-materiel rifle designed to deliver extreme impact at long range. Its large-caliber rounds are intended to defeat hardened targets and equipment, with significant recoil that reflects its raw power and single-shot emphasis.</description>
     <graphicData>
@@ -3101,7 +3101,7 @@
 <smeltable>true</smeltable>
 <costList>
     <Steel>10</Steel>
-    <MW2_Gun_VictusXMR_SR>1</MW2_Gun_VictusXMR_SR>
+    <MWII_Gun_VictusXMR_SR>1</MWII_Gun_VictusXMR_SR>
     <ComponentIndustrial>2</ComponentIndustrial>
   </costList>
 
@@ -3114,7 +3114,7 @@
         <range>41</range>
         <burstShotCount>1</burstShotCount>
         <ticksBetweenBurstShots>1</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_VictusXMR_Sup</soundCast>
+        <soundCast>MWP_Shot_BoltSup</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -3156,7 +3156,7 @@
   </ThingDef>		
   <!-- Victus XMR  THM -->
     <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_VictusXMR_THM_SR</defName>
+    <defName>MWII_Gun_VictusXMR_THM_SR</defName>
     <label>Victus XMR THM (AW50)</label>
     <description>A heavy anti-materiel rifle designed to deliver extreme impact at long range. Its large-caliber rounds are intended to defeat hardened targets and equipment, with significant recoil that reflects its raw power and single-shot emphasis. THM stands for Thermals. This variant is equipped with a Thermal Scope. Being able to see your target lit up like a Christmas Tree makes target acquisition easier. However, when the target gets closer it becomes harder to see.</description>
     <graphicData>
@@ -3192,7 +3192,7 @@
 <smeltable>true</smeltable>
 <costList>
     <Steel>10</Steel>
-    <MW2_Gun_VictusXMR_SR>1</MW2_Gun_VictusXMR_SR>
+    <MWII_Gun_VictusXMR_SR>1</MWII_Gun_VictusXMR_SR>
     <ComponentIndustrial>3</ComponentIndustrial>
   </costList>
 
@@ -3205,7 +3205,7 @@
         <range>32</range>
         <burstShotCount>1</burstShotCount>
         <ticksBetweenBurstShots>1</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_VictusXMR</soundCast>
+        <soundCast>MWP_Shot_Bolt</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -3255,7 +3255,7 @@
   </ThingDef>		
   <!-- Victus XMR  RF -->
 <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_VictusXMR_RF_SR</defName>
+    <defName>MWII_Gun_VictusXMR_RF_SR</defName>
     <label>Victus XMR RF (AW50)</label>
     <description>A heavy anti-materiel rifle designed to deliver extreme impact at long range. Its large-caliber rounds are intended to defeat hardened targets and equipment, with significant recoil that reflects its raw power and single-shot emphasis. RF stands for Range Finder. This variant adds a Range Finding Device on the Scope that lase down a target and gives a range making for quicker target acquisition and better accuracy at the cost of... Cost.</description>
     <graphicData>
@@ -3291,7 +3291,7 @@
 <smeltable>true</smeltable>
 <costList>
     <Steel>10</Steel>
-    <MW2_Gun_VictusXMR_SNP_SR>1</MW2_Gun_VictusXMR_SNP_SR>
+    <MWII_Gun_VictusXMR_SNP_SR>1</MWII_Gun_VictusXMR_SNP_SR>
     <ComponentIndustrial>3</ComponentIndustrial>
   </costList>
 
@@ -3304,7 +3304,7 @@
         <range>48</range>
         <burstShotCount>1</burstShotCount>
         <ticksBetweenBurstShots>1</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_VictusXMR</soundCast>
+        <soundCast>MWP_Shot_Bolt</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -3354,7 +3354,7 @@
   </ThingDef>		
   <!-- Victus XMR  SNP -->	
 <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_VictusXMR_SNP_SR</defName>
+    <defName>MWII_Gun_VictusXMR_SNP_SR</defName>
     <label>Victus XMR SNP (AW50)</label>
     <description>A heavy anti-materiel rifle designed to deliver extreme impact at long range. Its large-caliber rounds are intended to defeat hardened targets and equipment, with significant recoil that reflects its raw power and single-shot emphasis. SNP stands for Sniper. Now you may be asking. Why is there a sniper variant when the thing is already a sniper? You still have to put a scope on otherwise it is just a regular rifle. This variants places a highpowered scope ontop of the weapon that excels at long range.</description>
     <graphicData>
@@ -3391,7 +3391,7 @@
 <smeltable>true</smeltable>
 <costList>
     <Steel>10</Steel>
-    <MW2_Gun_VictusXMR_SR>1</MW2_Gun_VictusXMR_SR>
+    <MWII_Gun_VictusXMR_SR>1</MWII_Gun_VictusXMR_SR>
     <ComponentIndustrial>1</ComponentIndustrial>
   </costList>
 
@@ -3404,7 +3404,7 @@
         <range>47</range>
         <burstShotCount>1</burstShotCount>
         <ticksBetweenBurstShots>1</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_VictusXMR</soundCast>
+        <soundCast>MWP_Shot_Bolt</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -3456,7 +3456,7 @@
                                                                                <!-- M200 Intervention, FJX Imperium  -->
 															  
 		<ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_FJXImperium_SR</defName>
+    <defName>MWII_Gun_FJXImperium_SR</defName>
     <label>FJX Imperium (M200 Intervention)</label>
     <description>A bolt-action rifle built for long-range precision with a focus on clean, decisive shots. Its high-velocity cartridge and stable platform reward careful aim, delivering strong performance at extended distances with a deliberate firing rhythm. Or you can just quick scope things.</description>
     <graphicData>
@@ -3505,7 +3505,7 @@
         <range>40</range>
         <burstShotCount>1</burstShotCount>
         <ticksBetweenBurstShots>1</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_FJXImperium</soundCast>
+        <soundCast>MWP_Shot_HeavyBolt</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -3556,7 +3556,7 @@
 															  
   <!-- FJX Imperium INF -->
   <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_FJXImperium_INF_SR</defName>
+    <defName>MWII_Gun_FJXImperium_INF_SR</defName>
     <label>FJX Imperium INF (M200 Intervention)</label>
     <description>A bolt-action rifle built for long-range precision with a focus on clean, decisive shots. Its high-velocity cartridge and stable platform reward careful aim, delivering strong performance at extended distances with a deliberate firing rhythm. Or you can just quick scope things. INF stands for Infantry. This variant represents the standardise weapon used by a soldier. It's good in build and good at medium to long range.</description>
     <graphicData>
@@ -3592,7 +3592,7 @@
 <smeltable>true</smeltable>
 <costList>
     <Steel>5</Steel>
-    <MW2_Gun_FJXImperium_SR>1</MW2_Gun_FJXImperium_SR>
+    <MWII_Gun_FJXImperium_SR>1</MWII_Gun_FJXImperium_SR>
     <ComponentIndustrial>1</ComponentIndustrial>
   </costList>
 
@@ -3605,7 +3605,7 @@
         <range>45</range>
         <burstShotCount>1</burstShotCount>
         <ticksBetweenBurstShots>1</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_FJXImperium</soundCast>
+        <soundCast>MWP_Shot_HeavyBolt</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -3655,7 +3655,7 @@
   </ThingDef>	
   <!-- FJX Imperium  CQC -->
   <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_FJXImperium_CQC_SR</defName>
+    <defName>MWII_Gun_FJXImperium_CQC_SR</defName>
     <label>FJX Imperium CQC (M200 Intervention)</label>
     <description>A bolt-action rifle built for long-range precision with a focus on clean, decisive shots. Its high-velocity cartridge and stable platform reward careful aim, delivering strong performance at extended distances with a deliberate firing rhythm. Or you can just quick scope things.</description>
     <graphicData>
@@ -3692,7 +3692,7 @@
 <smeltable>true</smeltable>
 <costList>
     <Steel>3</Steel>
-    <MW2_Gun_FJXImperium_SR>1</MW2_Gun_FJXImperium_SR>
+    <MWII_Gun_FJXImperium_SR>1</MWII_Gun_FJXImperium_SR>
     <ComponentIndustrial>1</ComponentIndustrial>
   </costList>
 
@@ -3705,7 +3705,7 @@
         <range>42</range>
         <burstShotCount>1</burstShotCount>
         <ticksBetweenBurstShots>1</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_FJXImperium</soundCast>
+        <soundCast>MWP_Shot_HeavyBolt</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -3755,7 +3755,7 @@
   </ThingDef>	
   <!-- FJX Imperium  SF -->
 <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_FJXImperium_SF_SR</defName>
+    <defName>MWII_Gun_FJXImperium_SF_SR</defName>
     <label>FJX Imperium SF (M200 Intervention)</label>
     <description>A bolt-action rifle built for long-range precision with a focus on clean, decisive shots. Its high-velocity cartridge and stable platform reward careful aim, delivering strong performance at extended distances with a deliberate firing rhythm. Or you can just quick scope things. SF stands for Special Forces. This variant is equipped with a supressor and more quality teched gear. Perfect for anyone who needs to be stealthy and efficent.</description>
     <graphicData>
@@ -3792,7 +3792,7 @@
 <smeltable>true</smeltable>
 <costList>
     <Steel>10</Steel>
-    <MW2_Gun_FJXImperium_SR>1</MW2_Gun_FJXImperium_SR>
+    <MWII_Gun_FJXImperium_SR>1</MWII_Gun_FJXImperium_SR>
     <ComponentIndustrial>2</ComponentIndustrial>
   </costList>
 
@@ -3805,7 +3805,7 @@
         <range>42</range>
         <burstShotCount>1</burstShotCount>
         <ticksBetweenBurstShots>1</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_FJXImperium</soundCast>
+        <soundCast>MWP_Shot_HeavyBolt</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -3855,7 +3855,7 @@
   </ThingDef>	
   <!-- FJX Imperium  THM -->
     <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_FJXImperium_THM_SR</defName>
+    <defName>MWII_Gun_FJXImperium_THM_SR</defName>
     <label>FJX Imperium THM (M200 Intervention)</label>
     <description>A bolt-action rifle built for long-range precision with a focus on clean, decisive shots. Its high-velocity cartridge and stable platform reward careful aim, delivering strong performance at extended distances with a deliberate firing rhythm. Or you can just quick scope things. THM stands for Thermals. This variant is equipped with a Thermal Scope. Being able to see your target lit up like a Christmas Tree makes target acquisition easier. However, when the target gets closer it becomes harder to see.</description>
     <graphicData>
@@ -3891,7 +3891,7 @@
 <smeltable>true</smeltable>
 <costList>
     <Steel>10</Steel>
-    <MW2_Gun_FJXImperium_SR>1</MW2_Gun_FJXImperium_SR>
+    <MWII_Gun_FJXImperium_SR>1</MWII_Gun_FJXImperium_SR>
     <ComponentIndustrial>3</ComponentIndustrial>
   </costList>
 
@@ -3904,7 +3904,7 @@
         <range>43</range>
         <burstShotCount>1</burstShotCount>
         <ticksBetweenBurstShots>1</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_FJXImperium</soundCast>
+        <soundCast>MWP_Shot_HeavyBolt</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -3945,7 +3945,7 @@
   </ThingDef>	
   <!-- FJX Imperium  RF -->
 <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_FJXImperium_RF_SR</defName>
+    <defName>MWII_Gun_FJXImperium_RF_SR</defName>
     <label>FJX Imperium RF (M200 Intervention)</label>
     <description>A bolt-action rifle built for long-range precision with a focus on clean, decisive shots. Its high-velocity cartridge and stable platform reward careful aim, delivering strong performance at extended distances with a deliberate firing rhythm. Or you can just quick scope things. RF stands for Range Finder. This variants add a Range Finding Device on the Scope that lase down a target and gives a range making for quicker target acquisition and better accuracy at the cost of... Cost.</description>
     <graphicData>
@@ -3982,7 +3982,7 @@
 <smeltable>true</smeltable>
 <costList>
     <Steel>10</Steel>
-    <MW2_Gun_FJXImperium_SNP_SR>1</MW2_Gun_FJXImperium_SNP_SR>
+    <MWII_Gun_FJXImperium_SNP_SR>1</MWII_Gun_FJXImperium_SNP_SR>
     <ComponentIndustrial>3</ComponentIndustrial>
   </costList>
 
@@ -3995,7 +3995,7 @@
         <range>49</range>
         <burstShotCount>1</burstShotCount>
         <ticksBetweenBurstShots>1</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_FJXImperium</soundCast>
+        <soundCast>MWP_Shot_HeavyBolt</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -4045,7 +4045,7 @@
   </ThingDef>	
   <!-- FJX Imperium  SNP -->	
 <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_FJXImperium_SNP_SR</defName>
+    <defName>MWII_Gun_FJXImperium_SNP_SR</defName>
     <label>FJX Imperium SNP (M200 Intervention)</label>
     <description>A bolt-action rifle built for long-range precision with a focus on clean, decisive shots. Its high-velocity cartridge and stable platform reward careful aim, delivering strong performance at extended distances with a deliberate firing rhythm. Or you can just quick scope things. SNP stands for Sniper. Now you may be asking. Why is there a sniper variant when the thing is already a sniper? You still have to put a scope on otherwise it is just a regular rifle. This variants places a highpowered scope ontop of the weapon that excels at long range.</description>
     <graphicData>
@@ -4081,7 +4081,7 @@
 <smeltable>true</smeltable>
 <costList>
     <Steel>10</Steel>
-    <MW2_Gun_FJXImperium_SR>1</MW2_Gun_FJXImperium_SR>
+    <MWII_Gun_FJXImperium_SR>1</MWII_Gun_FJXImperium_SR>
     <ComponentIndustrial>1</ComponentIndustrial>
   </costList>
 
@@ -4094,7 +4094,7 @@
         <range>48</range>
         <burstShotCount>1</burstShotCount>
         <ticksBetweenBurstShots>1</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_FJXImperium</soundCast>
+        <soundCast>MWP_Shot_HeavyBolt</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -4146,7 +4146,7 @@
 
                                                                                <!-- WA2000, Carrack 300 -->
 	<ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_Carrack300_SR</defName>
+    <defName>MWII_Gun_Carrack300_SR</defName>
     <label>Carrack 300 (WA2000)</label>
     <description>A compact bullpup sniper rifle built for precision shooting in a reduced overall length package. Its design concentrates weight toward the rear for stability, supporting controlled, deliberate shots at long range without sacrificing maneuverability.</description>
     <graphicData>
@@ -4195,7 +4195,7 @@
         <range>37</range>
         <burstShotCount>1</burstShotCount>
         <ticksBetweenBurstShots>1</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_Carrack300</soundCast>
+        <soundCast>MWP_Shot_SemiSR</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -4246,7 +4246,7 @@
 															  
   <!-- Carrack 300 INF -->
   <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_Carrack300_INF_SR</defName>
+    <defName>MWII_Gun_Carrack300_INF_SR</defName>
     <label>Carrack 300 INF (WA2000)</label>
     <description>A compact bullpup sniper rifle built for precision shooting in a reduced overall length package. Its design concentrates weight toward the rear for stability, supporting controlled, deliberate shots at long range without sacrificing maneuverability. INF stands for Infantry. This variant represents the standardise weapon used by a soldier. It's good in build and good at medium to long range.</description>
     <graphicData>
@@ -4282,7 +4282,7 @@
 <smeltable>true</smeltable>
 <costList>
     <Steel>5</Steel>
-    <MW2_Gun_Carrack300_SR>1</MW2_Gun_Carrack300_SR>
+    <MWII_Gun_Carrack300_SR>1</MWII_Gun_Carrack300_SR>
     <ComponentIndustrial>1</ComponentIndustrial>
   </costList>
 
@@ -4295,7 +4295,7 @@
         <range>42</range>
         <burstShotCount>1</burstShotCount>
         <ticksBetweenBurstShots>1</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_Carrack300</soundCast>
+        <soundCast>MWP_Shot_SemiSR</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -4344,7 +4344,7 @@
   </ThingDef>	
   <!-- Carrack 300  CQC -->
   <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_Carrack300_CQC_SR</defName>
+    <defName>MWII_Gun_Carrack300_CQC_SR</defName>
     <label>Carrack 300 CQC (WA2000)</label>
     <description>A compact bullpup sniper rifle built for precision shooting in a reduced overall length package. Its design concentrates weight toward the rear for stability, supporting controlled, deliberate shots at long range without sacrificing maneuverability. CQC stands for Close Quaters Combat. This variant is designed for upclose encounters like room clearing and urban warfare. Sacrifices long range for better short range accuracy.</description>
     <graphicData>
@@ -4380,7 +4380,7 @@
 <smeltable>true</smeltable>
 <costList>
     <Steel>3</Steel>
-    <MW2_Gun_Carrack300_SR>1</MW2_Gun_Carrack300_SR>
+    <MWII_Gun_Carrack300_SR>1</MWII_Gun_Carrack300_SR>
     <ComponentIndustrial>1</ComponentIndustrial>
   </costList>
 
@@ -4393,7 +4393,7 @@
         <range>39</range>
         <burstShotCount>1</burstShotCount>
         <ticksBetweenBurstShots>1</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_Carrack300</soundCast>
+        <soundCast>MWP_Shot_SemiSR</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -4442,7 +4442,7 @@
   </ThingDef>	
   <!-- Carrack 300  SF -->
 <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_Carrack300_SF_SR</defName>
+    <defName>MWII_Gun_Carrack300_SF_SR</defName>
     <label>Carrack 300 SF(WA2000)</label>
     <description>A compact bullpup sniper rifle built for precision shooting in a reduced overall length package. Its design concentrates weight toward the rear for stability, supporting controlled, deliberate shots at long range without sacrificing maneuverability. SF stands for Special Forces. This variant is equipped with a supressor and more quality teched gear. Perfect for anyone who needs to be stealthy and efficent.</description>
     <graphicData>
@@ -4478,7 +4478,7 @@
 <smeltable>true</smeltable>
 <costList>
     <Steel>10</Steel>
-    <MW2_Gun_Carrack300_SR>1</MW2_Gun_Carrack300_SR>
+    <MWII_Gun_Carrack300_SR>1</MWII_Gun_Carrack300_SR>
     <ComponentIndustrial>2</ComponentIndustrial>
   </costList>
 
@@ -4491,7 +4491,7 @@
         <range>39</range>
         <burstShotCount>1</burstShotCount>
         <ticksBetweenBurstShots>1</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_Carrack300_Sup</soundCast>
+        <soundCast>MWP_Shot_SemiSRSup</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -4532,7 +4532,7 @@
   </ThingDef>	
   <!-- Carrack 300  THM -->
     <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_Carrack300_THM_SR</defName>
+    <defName>MWII_Gun_Carrack300_THM_SR</defName>
     <label>Carrack 300 THM (WA2000)</label>
     <description>A compact bullpup sniper rifle built for precision shooting in a reduced overall length package. Its design concentrates weight toward the rear for stability, supporting controlled, deliberate shots at long range without sacrificing maneuverability. THM stands for Thermals. This variant is equipped with a Thermal Scope. Being able to see your target lit up like a Christmas Tree makes target acquisition easier. However, when the target gets closer it becomes harder to see.</description>
     <graphicData>
@@ -4568,7 +4568,7 @@
 <smeltable>true</smeltable>
 <costList>
     <Steel>10</Steel>
-    <MW2_Gun_Carrack300_SR>1</MW2_Gun_Carrack300_SR>
+    <MWII_Gun_Carrack300_SR>1</MWII_Gun_Carrack300_SR>
     <ComponentIndustrial>3</ComponentIndustrial>
   </costList>
 
@@ -4581,7 +4581,7 @@
         <range>40</range>
         <burstShotCount>1</burstShotCount>
         <ticksBetweenBurstShots>1</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_Carrack300</soundCast>
+        <soundCast>MWP_Shot_SemiSR</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -4630,7 +4630,7 @@
   </ThingDef>		
   <!-- Carrack 300  RF -->
 	<ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_Carrack300_RF_SR</defName>
+    <defName>MWII_Gun_Carrack300_RF_SR</defName>
     <label>Carrack 300 RF (WA2000)</label>
     <description>A compact bullpup sniper rifle built for precision shooting in a reduced overall length package. Its design concentrates weight toward the rear for stability, supporting controlled, deliberate shots at long range without sacrificing maneuverability. RF stands for Range Finder. This variant adds a Range Finding Device on the Scope that lase down a target and gives a range making for quicker target acquisition and better accuracy at the cost of... Cost.</description>
     <graphicData>
@@ -4666,7 +4666,7 @@
 <smeltable>true</smeltable>
 <costList>
     <Steel>10</Steel>
-    <MW2_Gun_Carrack300_SNP_SR>1</MW2_Gun_Carrack300_SNP_SR>
+    <MWII_Gun_Carrack300_SNP_SR>1</MWII_Gun_Carrack300_SNP_SR>
     <ComponentIndustrial>3</ComponentIndustrial>
   </costList>
 
@@ -4679,7 +4679,7 @@
         <range>46</range>
         <burstShotCount>1</burstShotCount>
         <ticksBetweenBurstShots>1</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_Carrack300</soundCast>
+        <soundCast>MWP_Shot_SemiSR</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -4728,7 +4728,7 @@
   </ThingDef>		
   <!-- Carrack 300  SNP -->	
 	<ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_Carrack300_SNP_SR</defName>
+    <defName>MWII_Gun_Carrack300_SNP_SR</defName>
     <label>Carrack 300 SNP (WA2000)</label>
     <description>A compact bullpup sniper rifle built for precision shooting in a reduced overall length package. Its design concentrates weight toward the rear for stability, supporting controlled, deliberate shots at long range without sacrificing maneuverability. SNP stands for Sniper. Now you may be asking. Why is there a sniper variant when the thing is already a sniper? You still have to put a scope on otherwise it is just a regular rifle. This variants places a highpowered scope ontop of the weapon that excels at long range.</description>
     <graphicData>
@@ -4765,7 +4765,7 @@
 <smeltable>true</smeltable>
 <costList>
     <Steel>10</Steel>
-    <MW2_Gun_Carrack300_SR>1</MW2_Gun_Carrack300_SR>
+    <MWII_Gun_Carrack300_SR>1</MWII_Gun_Carrack300_SR>
     <ComponentIndustrial>1</ComponentIndustrial>
   </costList>
 
@@ -4778,7 +4778,7 @@
         <range>45</range>
         <burstShotCount>1</burstShotCount>
         <ticksBetweenBurstShots>1</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_Carrack300</soundCast>
+        <soundCast>MWP_Shot_SemiSR</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -4828,7 +4828,7 @@
   
   <!-- Carrack 300  Polymer -->	
 	<ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_Carrack300_Polymer_SR</defName>
+    <defName>MWII_Gun_Carrack300_Polymer_SR</defName>
     <label>Carrack 300 Polymer (WA2000)</label>
     <description>A compact bullpup sniper rifle built for precision shooting in a reduced overall length package. Its design concentrates weight toward the rear for stability, supporting controlled, deliberate shots at long range without sacrificing maneuverability. Special Variant. Wood? Too heavy. Replace Wood with Polymer to make your rifle lighter and more maneuverable. Good buisness. This variants removes the Wood cost for Chemfuel.</description>
     <graphicData>
@@ -4878,7 +4878,7 @@
         <range>45</range>
         <burstShotCount>1</burstShotCount>
         <ticksBetweenBurstShots>1</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_Carrack300</soundCast>
+        <soundCast>MWP_Shot_SemiSR</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>

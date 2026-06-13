@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Defs>
-                                                                                                <!-- MW2 2022 -->
+                                                                                                <!-- MWII 2022 -->
   
                                                                            <!-- MP7, Vel46 -->
 <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_VEL46_SMG</defName>
+    <defName>MWII_Gun_VEL46_SMG</defName>
     <label>VEL 46 (MP7)</label>
     <description>An extremely compact automatic weapon designed for high mobility and close-quarters effectiveness. Its lightweight construction and controllable rate of fire allow rapid engagement in confined environments while maintaining precision and reliability in a small platform.</description>
     <graphicData>
@@ -53,7 +53,7 @@
         <range>23</range>
         <burstShotCount>6</burstShotCount>
         <ticksBetweenBurstShots>4</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_VEL46</soundCast>
+        <soundCast>MWP_Shot_LightSMG</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -100,7 +100,7 @@
   </ThingDef>
   <!-- VEL 46 INF -->
   <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_VEL46_INF_AR</defName>
+    <defName>MWII_Gun_VEL46_INF_AR</defName>
     <label>VEL 46 INF (MP7)</label>
     <description>An extremely compact automatic weapon designed for high mobility and close-quarters effectiveness. Its lightweight construction and controllable rate of fire allow rapid engagement in confined environments while maintaining precision and reliability in a small platform. INF stands for Infatry. This variant represents the standardise weapon used by a soldier. It's good in build and good at medium to long range.</description>
     <graphicData>
@@ -137,7 +137,7 @@
 <smeltable>true</smeltable>
 <costList>
     <Steel>5</Steel>
-    <MW2_Gun_VEL46_SMG>1</MW2_Gun_VEL46_SMG>
+    <MWII_Gun_VEL46_SMG>1</MWII_Gun_VEL46_SMG>
     <ComponentIndustrial>1</ComponentIndustrial>
   </costList>
 
@@ -150,7 +150,7 @@
         <range>28</range>
         <burstShotCount>6</burstShotCount>
         <ticksBetweenBurstShots>4</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_VEL46</soundCast>
+        <soundCast>MWP_Shot_LightSMG</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -197,7 +197,7 @@
   </ThingDef>
   <!-- VEL 46  CQC -->
   <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_VEL46_CQC_SMG</defName>
+    <defName>MWII_Gun_VEL46_CQC_SMG</defName>
     <label>VEL 46 CQC (MP7)</label>
     <description>An extremely compact automatic weapon designed for high mobility and close-quarters effectiveness. Its lightweight construction and controllable rate of fire allow rapid engagement in confined environments while maintaining precision and reliability in a small platform. CQC stands for Close Quaters Combat. This variant is designed for upclose encounters like room clearing and urban warfare. Sacrifices long range for better short range accuracy.</description>
     <graphicData>
@@ -234,7 +234,7 @@
 <smeltable>true</smeltable>
 <costList>
     <Steel>3</Steel>
-    <MW2_Gun_VEL46_SMG>1</MW2_Gun_VEL46_SMG>
+    <MWII_Gun_VEL46_SMG>1</MWII_Gun_VEL46_SMG>
     <ComponentIndustrial>1</ComponentIndustrial>
   </costList>
 
@@ -247,7 +247,7 @@
         <range>25</range>
         <burstShotCount>6</burstShotCount>
         <ticksBetweenBurstShots>4</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_VEL46</soundCast>
+        <soundCast>MWP_Shot_LightSMG</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -294,7 +294,7 @@
   </ThingDef>
   <!-- VEL 46  SF -->
   <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_VEL46_SF_SMG</defName>
+    <defName>MWII_Gun_VEL46_SF_SMG</defName>
     <label>VEL 46 SF (MP7)</label>
     <description>An extremely compact automatic weapon designed for high mobility and close-quarters effectiveness. Its lightweight construction and controllable rate of fire allow rapid engagement in confined environments while maintaining precision and reliability in a small platform. SF stands for Special Forces. This variant is equipped with a supressor and more quality teched gear. Perfect for anyone who needs to be stealthy and efficient.</description>
     <graphicData>
@@ -331,7 +331,7 @@
 <smeltable>true</smeltable>
 <costList>
     <Steel>10</Steel>
-    <MW2_Gun_VEL46_SMG>1</MW2_Gun_VEL46_SMG>
+    <MWII_Gun_VEL46_SMG>1</MWII_Gun_VEL46_SMG>
     <ComponentIndustrial>2</ComponentIndustrial>
   </costList>
 
@@ -344,7 +344,7 @@
         <range>25</range>
         <burstShotCount>6</burstShotCount>
         <ticksBetweenBurstShots>4</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_VEL46_Sup</soundCast>
+        <soundCast>MWP_Shot_LightSMGSup</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -382,7 +382,7 @@
   </ThingDef>
   <!-- VEL 46  THM -->
  <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_VEL46_THM_SMG</defName>
+    <defName>MWII_Gun_VEL46_THM_SMG</defName>
     <label>VEL 46 THM (MP7)</label>
     <description>An extremely compact automatic weapon designed for high mobility and close-quarters effectiveness. Its lightweight construction and controllable rate of fire allow rapid engagement in confined environments while maintaining precision and reliability in a small platform. THM stands for Thermals. This variant is equipped with a Thermal Scope. Being able to see your target lit up like a Christmas Tree makes target acquisition easier. However, when the target gets closer it becomes harder to see.</description>
     <graphicData>
@@ -419,7 +419,7 @@
 <smeltable>true</smeltable>
 <costList>
     <Steel>10</Steel>
-    <MW2_Gun_VEL46_SMG>1</MW2_Gun_VEL46_SMG>
+    <MWII_Gun_VEL46_SMG>1</MWII_Gun_VEL46_SMG>
     <ComponentIndustrial>3</ComponentIndustrial>
   </costList>
 
@@ -432,7 +432,7 @@
         <range>26</range>
         <burstShotCount>6</burstShotCount>
         <ticksBetweenBurstShots>4</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_VEL46</soundCast>
+        <soundCast>MWP_Shot_LightSMG</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -481,7 +481,7 @@
   
                                                                            <!-- AUG Para, MX9 -->
 	<ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_MX9_SMG</defName>
+    <defName>MWII_Gun_MX9_SMG</defName>
     <label>MX9 (AUG Para)</label>
     <description>A compact submachine gun variant of the STB(AUG) platform, adapted to fire 9mm ammunition in a bullpup configuration. Its shortened profile and controllable automatic fire make it well suited for close-quarters engagements while retaining the platform’s integrated design and compact handling.</description>
     <graphicData>
@@ -531,7 +531,7 @@
         <range>24</range>
         <burstShotCount>6</burstShotCount>
         <ticksBetweenBurstShots>6</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_MX9</soundCast>
+        <soundCast>MWP_Shot_Carbine</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -580,7 +580,7 @@
 															  
   <!-- MX9 INF -->
   <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_MX9_INF_SMG</defName>
+    <defName>MWII_Gun_MX9_INF_SMG</defName>
     <label>MX9 INF (AUG Para)</label>
     <description>A compact submachine gun variant of the STB(AUG) platform, adapted to fire 9mm ammunition in a bullpup configuration. Its shortened profile and controllable automatic fire make it well suited for close-quarters engagements while retaining the platform’s integrated design and compact handling. INF stands for Infatry. This variant represents the standardise weapon used by a soldier. It's good in build and good at medium to long range.</description>
     <graphicData>
@@ -619,7 +619,7 @@
 <smeltable>true</smeltable>
 <costList>
     <Steel>5</Steel>
-    <MW2_Gun_MX9_SMG>1</MW2_Gun_MX9_SMG>
+    <MWII_Gun_MX9_SMG>1</MWII_Gun_MX9_SMG>
     <ComponentIndustrial>1</ComponentIndustrial>
   </costList>
 
@@ -632,7 +632,7 @@
         <range>29</range>
         <burstShotCount>6</burstShotCount>
         <ticksBetweenBurstShots>6</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_MX9</soundCast>
+        <soundCast>MWP_Shot_Carbine</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -680,7 +680,7 @@
 								
   <!-- MX9  CQC -->
   <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_MX9_CQC_SMG</defName>
+    <defName>MWII_Gun_MX9_CQC_SMG</defName>
     <label>MX9 CQC (AUG Para)</label>
     <description>A compact submachine gun variant of the STB(AUG) platform, adapted to fire 9mm ammunition in a bullpup configuration. Its shortened profile and controllable automatic fire make it well suited for close-quarters engagements while retaining the platform’s integrated design and compact handling. CQC stands for Close Quaters Combat. This variant is designed for upclose encounters like room clearing and urban warfare. Sacrifices long range for better short range accuracy.</description>
     <graphicData>
@@ -718,7 +718,7 @@
 <smeltable>true</smeltable>
 <costList>
     <Steel>3</Steel>
-    <MW2_Gun_MX9_SMG>1</MW2_Gun_MX9_SMG>
+    <MWII_Gun_MX9_SMG>1</MWII_Gun_MX9_SMG>
     <ComponentIndustrial>1</ComponentIndustrial>
   </costList>
 
@@ -731,7 +731,7 @@
         <range>26</range>
         <burstShotCount>6</burstShotCount>
         <ticksBetweenBurstShots>6</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_MX9</soundCast>
+        <soundCast>MWP_Shot_Carbine</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -778,7 +778,7 @@
   </ThingDef>			
   <!-- MX9  SF -->
   <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_MX9_SF_SMG</defName>
+    <defName>MWII_Gun_MX9_SF_SMG</defName>
     <label>MX9 SF (AUG Para)</label>
     <description>A compact submachine gun variant of the STB(AUG) platform, adapted to fire 9mm ammunition in a bullpup configuration. Its shortened profile and controllable automatic fire make it well suited for close-quarters engagements while retaining the platform’s integrated design and compact handling. SF stands for Special Forces. This variant is equipped with a supressor and more quality teched gear. Perfect for anyone who needs to be stealthy and efficient.</description>
     <graphicData>
@@ -816,7 +816,7 @@
 <smeltable>true</smeltable>
 <costList>
     <Steel>10</Steel>
-    <MW2_Gun_MX9_SMG>1</MW2_Gun_MX9_SMG>
+    <MWII_Gun_MX9_SMG>1</MWII_Gun_MX9_SMG>
     <ComponentIndustrial>2</ComponentIndustrial>
   </costList>
 
@@ -829,7 +829,7 @@
         <range>24</range>
         <burstShotCount>6</burstShotCount>
         <ticksBetweenBurstShots>6</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_MX9_Sup</soundCast>
+        <soundCast>MWP_Shot_CarbineSup</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -867,7 +867,7 @@
   </ThingDef>	
   <!-- MX9  THM -->
   <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_MX9_THM_SMG</defName>
+    <defName>MWII_Gun_MX9_THM_SMG</defName>
     <label>MX9 THM (AUG Para)</label>
     <description>A compact submachine gun variant of the STB(AUG) platform, adapted to fire 9mm ammunition in a bullpup configuration. Its shortened profile and controllable automatic fire make it well suited for close-quarters engagements while retaining the platform’s integrated design and compact handling. THM stands for Thermals. This variant is equipped with a Thermal Scope. Being able to see your target lit up like a Christmas Tree makes target acquisition easier. However, when the target gets closer it becomes harder to see.</description>
     <graphicData>
@@ -905,7 +905,7 @@
 <smeltable>true</smeltable>
 <costList>
     <Steel>10</Steel>
-    <MW2_Gun_MX9_SMG>1</MW2_Gun_MX9_SMG>
+    <MWII_Gun_MX9_SMG>1</MWII_Gun_MX9_SMG>
     <ComponentIndustrial>3</ComponentIndustrial>
   </costList>
 
@@ -918,7 +918,7 @@
         <range>27</range>
         <burstShotCount>6</burstShotCount>
         <ticksBetweenBurstShots>6</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_MX9</soundCast>
+        <soundCast>MWP_Shot_Carbine</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -966,7 +966,7 @@
   
                                                                            <!-- MP5, Lachmann Sub -->
 	<ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_LachmannSub_SMG</defName>
+    <defName>MWII_Gun_LachmannSub_SMG</defName>
     <label>Lachmann Sub (MP5A4)</label>
     <description>A compact submachine gun built around a roller-delayed operating system, delivering smooth recoil and controlled automatic fire. Its balanced design and consistent performance made it a long-standing choice for close-quarters engagements and specialized operations.</description>
     <graphicData>
@@ -1016,7 +1016,7 @@
         <range>25</range>
         <burstShotCount>3</burstShotCount>
         <ticksBetweenBurstShots>3</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_LachmannSub</soundCast>
+        <soundCast>MWP_Shot_SMG</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -1068,7 +1068,7 @@
 															  
   <!-- Lachmann Sub INF -->
   <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_LachmannSub_INF_SMG</defName>
+    <defName>MWII_Gun_LachmannSub_INF_SMG</defName>
     <label>Lachmann Sub INF (MP5A4)</label>
     <description>A compact submachine gun built around a roller-delayed operating system, delivering smooth recoil and controlled automatic fire. Its balanced design and consistent performance made it a long-standing choice for close-quarters engagements and specialized operations. INF stands for Infatry. This variant represents the standardise weapon used by a soldier. It's good in build and good at medium to long range.</description>
     <graphicData>
@@ -1105,7 +1105,7 @@
 <smeltable>true</smeltable>
 <costList>
     <Steel>5</Steel>
-    <MW2_Gun_LachmannSub_SMG>1</MW2_Gun_LachmannSub_SMG>
+    <MWII_Gun_LachmannSub_SMG>1</MWII_Gun_LachmannSub_SMG>
     <ComponentIndustrial>1</ComponentIndustrial>
   </costList>
 
@@ -1118,7 +1118,7 @@
         <range>30</range>
         <burstShotCount>3</burstShotCount>
         <ticksBetweenBurstShots>3</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_LachmannSub</soundCast>
+        <soundCast>MWP_Shot_SMG</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -1168,7 +1168,7 @@
   </ThingDef>		
   <!-- Lachmann Sub  CQC -->
   <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_LachmannSub_CQC_SMG</defName>
+    <defName>MWII_Gun_LachmannSub_CQC_SMG</defName>
     <label>Lachmann Sub CQC (MP5A4)</label>
     <description>A compact submachine gun built around a roller-delayed operating system, delivering smooth recoil and controlled automatic fire. Its balanced design and consistent performance made it a long-standing choice for close-quarters engagements and specialized operations. CQC stands for Close Quaters Combat. This variant is designed for upclose encounters like room clearing and urban warfare. Sacrifices long range for better short range accuracy.</description>
     <graphicData>
@@ -1205,7 +1205,7 @@
 <smeltable>true</smeltable>
 <costList>
     <Steel>3</Steel>
-    <MW2_Gun_VEL46_SMG>1</MW2_Gun_VEL46_SMG>
+    <MWII_Gun_VEL46_SMG>1</MWII_Gun_VEL46_SMG>
     <ComponentIndustrial>1</ComponentIndustrial>
   </costList>
 
@@ -1218,7 +1218,7 @@
         <range>27</range>
         <burstShotCount>3</burstShotCount>
         <ticksBetweenBurstShots>3</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_LachmannSub</soundCast>
+        <soundCast>MWP_Shot_SMG</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -1268,7 +1268,7 @@
   </ThingDef>		
   <!-- Lachmann Sub  SF -->
   <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_LachmannSub_SF_SMG</defName>
+    <defName>MWII_Gun_LachmannSub_SF_SMG</defName>
     <label>Lachmann Sub SF (MP5A4)</label>
     <description>A compact submachine gun built around a roller-delayed operating system, delivering smooth recoil and controlled automatic fire. Its balanced design and consistent performance made it a long-standing choice for close-quarters engagements and specialized operations. SF stands for Special Forces. This variant is equipped with a supressor and more quality teched gear. Perfect for anyone who needs to be stealthy and efficient.</description>
     <graphicData>
@@ -1305,7 +1305,7 @@
 <smeltable>true</smeltable>
 <costList>
     <Steel>10</Steel>
-    <MW2_Gun_LachmannSub_SMG>1</MW2_Gun_LachmannSub_SMG>
+    <MWII_Gun_LachmannSub_SMG>1</MWII_Gun_LachmannSub_SMG>
     <ComponentIndustrial>2</ComponentIndustrial>
   </costList>
 
@@ -1318,7 +1318,7 @@
         <range>27</range>
         <burstShotCount>3</burstShotCount>
         <ticksBetweenBurstShots>3</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_LachmannSub_Sup</soundCast>
+        <soundCast>MWP_Shot_SMGSup</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -1359,7 +1359,7 @@
   </ThingDef>		
   <!-- Lachmann Sub  THM -->
 <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_LachmannSub_THM_SMG</defName>
+    <defName>MWII_Gun_LachmannSub_THM_SMG</defName>
     <label>Lachmann Sub THM (MP5A4)</label>
     <description>A compact submachine gun built around a roller-delayed operating system, delivering smooth recoil and controlled automatic fire. Its balanced design and consistent performance made it a long-standing choice for close-quarters engagements and specialized operations. THM stands for Thermals. This variant is equipped with a Thermal Scope. Being able to see your target lit up like a Christmas Tree makes target acquisition easier. However, when the target gets closer it becomes harder to see.</description>
     <graphicData>
@@ -1396,7 +1396,7 @@
 <smeltable>true</smeltable>
 <costList>
     <Steel>10</Steel>
-    <MW2_Gun_LachmannSub_SMG>1</MW2_Gun_LachmannSub_SMG>
+    <MWII_Gun_LachmannSub_SMG>1</MWII_Gun_LachmannSub_SMG>
     <ComponentIndustrial>3</ComponentIndustrial>
   </costList>
 
@@ -1409,7 +1409,7 @@
         <range>28</range>
         <burstShotCount>3</burstShotCount>
         <ticksBetweenBurstShots>3</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_LachmannSub</soundCast>
+        <soundCast>MWP_Shot_SMG</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -1457,11 +1457,215 @@
     </weaponTags>
 
   </ThingDef>		
+
+  <!-- Lachmann Sub  Classic --> 
+  <ThingDef ParentName="GOGWeaponGun">
+    <defName>MWII_Gun_LachmannSub_Classic_SMG</defName>
+    <label>Lachmann Sub Classic (MP5A1)</label>
+    <description>A compact submachine gun built around a roller-delayed operating system, delivering smooth recoil and controlled automatic fire. Its balanced design and consistent performance made it a long-standing choice for close-quarters engagements and specialized operations.</description>
+    <graphicData>
+      <texPath>Things/Weapons/Variants/SPL/Lachmann Sub Classic</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1</drawSize>
+    </graphicData>
+    <soundInteract>MWP_Interact_LachmannSub</soundInteract>
+	<techLevel>Industrial</techLevel>
+	  <thingCategories>
+    <li>MWP_ThingCategory_SMG_SPL</li>
+  </thingCategories>
+    <statBases>
+      <WorkToMake>33000</WorkToMake>
+      <Mass>2.9</Mass>
+      <AccuracyTouch>0.6</AccuracyTouch>
+      <AccuracyShort>0.75</AccuracyShort>
+      <AccuracyMedium>0.5</AccuracyMedium>
+      <AccuracyLong>0.25</AccuracyLong>
+      <RangedWeapon_Cooldown>0.6</RangedWeapon_Cooldown>
+    </statBases>
+<recipeMaker>
+    <researchPrerequisites>
+  <li>GOG_Research_Modernisation</li>
+</researchPrerequisites>
+  <skillRequirements>
+    <Crafting>6</Crafting>
+  </skillRequirements>
+  <recipeUsers Inherit="False">
+    <li>TableMachining</li>
+  </recipeUsers>
+</recipeMaker>
+<smeltable>true</smeltable>
+<costList>
+    <Steel>20</Steel>
+    <Chemfuel>10</Chemfuel>
+    <ComponentIndustrial>6</ComponentIndustrial>
+  </costList>
+
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+		<hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>GOG_9mm_Bullet</defaultProjectile>
+        <warmupTime>0.6</warmupTime>
+        <range>25</range>
+        <burstShotCount>4</burstShotCount>
+        <ticksBetweenBurstShots>5</ticksBetweenBurstShots>
+        <soundCast>MWP_Shot_SMG</soundCast>
+        <muzzleFlashScale>8</muzzleFlashScale>
+      </li>
+    </verbs>
+
+    <tools>
+      <li>
+        <label>stock</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>6</power>
+        <cooldownTime>1.2</cooldownTime>
+      </li>
+      <li>
+        <label>barrel</label>
+        <capacities>
+          <li>Poke</li>
+        </capacities>
+        <power>7</power>
+        <cooldownTime>1.3</cooldownTime>
+      </li>
+    </tools>
+	<modExtensions>
+			<li Class="MuzzleFlash.MuzzleFlashProps" MayRequire="IssacZhuang.MuzzleFlash">
+				<def>MF_StandardMuzzleFalshThree</def>
+				<drawSize>(0.6,0.6)</drawSize>
+				<offsets>
+					<li>(0.5,0.064)</li>
+				</offsets>
+			</li>
+		</modExtensions>
+        <comps>
+            <li Class="Cloaker_.CompProperties_Cloaker_BurstFire">
+                <burstsBeforeCooldown>3</burstsBeforeCooldown> 
+                <ticksBetweenBursts>30</ticksBetweenBursts>
+                <cooldownTicks>180</cooldownTicks>
+            </li>
+        </comps>
+    <weaponTags>
+      <li>Gun</li>
+      <li>IndustrialGunAdvanced</li>
+	  <li>IndustrialGun</li>
+	  <li>MWPSMG</li>
+	  <li>MWP</li>
+    <li>MWPDEU</li>
+    <li>MWPUK</li>
+    <li>MWPNATO</li>
+    <li>MWPNEUTRAL</li>
+    <li>MWPLE</li>
+    <li>MWPINSURGENT</li>
+    </weaponTags>
+
+  </ThingDef>	
+
+   <!-- Lachmann Sub Classic SF --> 
+  <ThingDef ParentName="GOGWeaponGun">
+    <defName>MWII_Gun_LachmannSub_ClassicSF_SMG</defName>
+    <label>Lachmann Sub Classic SF (MP5A1)</label>
+    <description>A compact submachine gun built around a roller-delayed operating system, delivering smooth recoil and controlled automatic fire. Its balanced design and consistent performance made it a long-standing choice for close-quarters engagements and specialized operations.</description>
+    <graphicData>
+      <texPath>Things/Weapons/Variants/SPL/Lachmann Sub Classic SF</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1</drawSize>
+    </graphicData>
+    <soundInteract>MWP_Interact_LachmannSub</soundInteract>
+	<techLevel>Industrial</techLevel>
+	  <thingCategories>
+    <li>MWP_ThingCategory_SMG_SPL</li>
+  </thingCategories>
+    <statBases>
+      <WorkToMake>1000</WorkToMake>
+      <Mass>3.0</Mass>
+      <AccuracyTouch>0.8</AccuracyTouch>
+      <AccuracyShort>0.8</AccuracyShort>
+      <AccuracyMedium>0.45</AccuracyMedium>
+      <AccuracyLong>0.1</AccuracyLong>
+      <RangedWeapon_Cooldown>0.6</RangedWeapon_Cooldown>
+    </statBases>
+<recipeMaker>
+    <researchPrerequisites>
+  <li>GOG_Research_QuickSup</li>
+</researchPrerequisites>
+  <skillRequirements>
+    <Crafting>7</Crafting>
+  </skillRequirements>
+  <recipeUsers Inherit="False">
+    <li>MWP_CraftingTable</li>
+  </recipeUsers>
+</recipeMaker>
+<smeltable>true</smeltable>
+<costList>
+    <Steel>10</Steel>
+    <MWII_Gun_LachmannSub_Classic_SMG>1</MWII_Gun_LachmannSub_Classic_SMG>
+    <ComponentIndustrial>1</ComponentIndustrial>
+  </costList>
+
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+		<hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>GOG_9mm_Bullet</defaultProjectile>
+        <warmupTime>0.6</warmupTime>
+        <range>27</range>
+        <burstShotCount>4</burstShotCount>
+        <ticksBetweenBurstShots>5</ticksBetweenBurstShots>
+        <soundCast>MWP_Shot_SMGSup</soundCast>
+        <muzzleFlashScale>8</muzzleFlashScale>
+      </li>
+    </verbs>
+
+    <tools>
+      <li>
+        <label>stock</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>6</power>
+        <cooldownTime>1.2</cooldownTime>
+      </li>
+      <li>
+        <label>barrel</label>
+        <capacities>
+          <li>Poke</li>
+        </capacities>
+        <power>7</power>
+        <cooldownTime>1.3</cooldownTime>
+      </li>
+    </tools>
+
+        <comps>
+            <li Class="Cloaker_.CompProperties_Cloaker_BurstFire">
+                <burstsBeforeCooldown>3</burstsBeforeCooldown> 
+                <ticksBetweenBursts>30</ticksBetweenBursts>
+                <cooldownTicks>180</cooldownTicks>
+            </li>
+        </comps>
+    <weaponTags>
+      <li>Gun</li>
+      <li>IndustrialGunAdvanced</li>
+	  <li>IndustrialGun</li>
+	  <li>MWPSMG</li>
+	  <li>MWP</li>
+    <li>MWPDEUStealth</li>
+    <li>MWPUKStealth</li>
+    <li>MWPNATOStealth</li>
+    <li>MWPNEUTRALStealth</li>
+    <li>MWPLEStealth</li>
+    <li>MWPINSURGENTStealth</li>
+    </weaponTags>
+
+  </ThingDef>	
   
  
                                                                            <!-- Vaznev-9K, PP-19 Vityaz -->
 		<ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_Vaznev9K_SMG</defName>
+    <defName>MWII_Gun_Vaznev9K_SMG</defName>
     <label>Vaznev 9K (PP-19 Vityaz)</label>
     <description>Developed from a rifle-based platform and adapted for 9mm operation, this design emphasizes durability and straightforward construction. Its controllable automatic fire and reliable feeding system make it well suited for close-range engagements and consistent service use.</description>
     <graphicData>
@@ -1510,7 +1714,7 @@
         <range>24</range>
         <burstShotCount>6</burstShotCount>
         <ticksBetweenBurstShots>6</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_Vaznev9K</soundCast>
+        <soundCast>MWP_Shot_PP19</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -1556,7 +1760,7 @@
 															  
   <!-- Vaznes-9K INF -->
   <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_Vaznev9K_INF_SMG</defName>
+    <defName>MWII_Gun_Vaznev9K_INF_SMG</defName>
     <label>Vaznev 9K INF (PP-19 Vityaz)</label>
     <description>Developed from a rifle-based platform and adapted for 9mm operation, this design emphasizes durability and straightforward construction. Its controllable automatic fire and reliable feeding system make it well suited for close-range engagements and consistent service use. INF stands for Infatry. This variant represents the standardise weapon used by a soldier. It's good in build and good at medium to long range.</description>
     <graphicData>
@@ -1594,7 +1798,7 @@
 <smeltable>true</smeltable>
 <costList>
     <Steel>5</Steel>
-    <MW2_Gun_Vaznev9K_SMG>1</MW2_Gun_Vaznev9K_SMG>
+    <MWII_Gun_Vaznev9K_SMG>1</MWII_Gun_Vaznev9K_SMG>
     <ComponentIndustrial>1</ComponentIndustrial>
   </costList>
 
@@ -1607,7 +1811,7 @@
         <range>29</range>
         <burstShotCount>6</burstShotCount>
         <ticksBetweenBurstShots>6</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_Vaznev9K</soundCast>
+        <soundCast>MWP_Shot_PP19</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -1652,7 +1856,7 @@
   </ThingDef>		
   <!-- Vaznes-9K  CQC -->
   	<ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_Vaznev9K_CQC_SMG</defName>
+    <defName>MWII_Gun_Vaznev9K_CQC_SMG</defName>
     <label>Vaznev 9K CQC (PP-19 Vityaz)</label>
     <description>Developed from a rifle-based platform and adapted for 9mm operation, this design emphasizes durability and straightforward construction. Its controllable automatic fire and reliable feeding system make it well suited for close-range engagements and consistent service use. CQC stands for Close Quaters Combat. This variant is designed for upclose encounters like room clearing and urban warfare. Sacrifices long range for better short range accuracy.</description>
     <graphicData>
@@ -1689,7 +1893,7 @@
 <smeltable>true</smeltable>
 <costList>
     <Steel>3</Steel>
-    <MW2_Gun_Vaznev9K_SMG>1</MW2_Gun_Vaznev9K_SMG>
+    <MWII_Gun_Vaznev9K_SMG>1</MWII_Gun_Vaznev9K_SMG>
     <ComponentIndustrial>1</ComponentIndustrial>
   </costList>
 
@@ -1702,7 +1906,7 @@
         <range>26</range>
         <burstShotCount>6</burstShotCount>
         <ticksBetweenBurstShots>6</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_Vaznev9K</soundCast>
+        <soundCast>MWP_Shot_PP19</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -1747,7 +1951,7 @@
   </ThingDef>
   <!-- Vaznes-9K  SF -->
 	<ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_Vaznev9K_SF_SMG</defName>
+    <defName>MWII_Gun_Vaznev9K_SF_SMG</defName>
     <label>Vaznev 9K SF (PP-19 Vityaz)</label>
     <description>Developed from a rifle-based platform and adapted for 9mm operation, this design emphasizes durability and straightforward construction. Its controllable automatic fire and reliable feeding system make it well suited for close-range engagements and consistent service use. SF stands for Special Forces. This variant is equipped with a supressor and more quality teched gear. Perfect for anyone who needs to be stealthy and efficient.</description>
     <graphicData>
@@ -1784,7 +1988,7 @@
 <smeltable>true</smeltable>
 <costList>
     <Steel>10</Steel>
-    <MW2_Gun_Vaznev9K_SMG>1</MW2_Gun_Vaznev9K_SMG>
+    <MWII_Gun_Vaznev9K_SMG>1</MWII_Gun_Vaznev9K_SMG>
     <ComponentIndustrial>2</ComponentIndustrial>
   </costList>
 
@@ -1797,7 +2001,7 @@
         <range>26</range>
         <burstShotCount>6</burstShotCount>
         <ticksBetweenBurstShots>6</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_Vaznev9K_Sup</soundCast>
+        <soundCast>MWP_Shot_PP19Sup</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -1833,7 +2037,7 @@
   </ThingDef>
   <!-- Vaznes-9K  THM --> 
   <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_Vaznev9K_THM_SMG</defName>
+    <defName>MWII_Gun_Vaznev9K_THM_SMG</defName>
     <label>Vaznev 9K THM (PP-19 Vityaz)</label>
     <description>Developed from a rifle-based platform and adapted for 9mm operation, this design emphasizes durability and straightforward construction. Its controllable automatic fire and reliable feeding system make it well suited for close-range engagements and consistent service use. THM stands for Thermals. This variant is equipped with a Thermal Scope. Being able to see your target lit up like a Christmas Tree makes target acquisition easier. However, when the target gets closer it becomes harder to see.</description>
     <graphicData>
@@ -1870,7 +2074,7 @@
 <smeltable>true</smeltable>
 <costList>
     <Steel>10</Steel>
-    <MW2_Gun_Vaznev9K_SMG>1</MW2_Gun_Vaznev9K_SMG>
+    <MWII_Gun_Vaznev9K_SMG>1</MWII_Gun_Vaznev9K_SMG>
     <ComponentIndustrial>3</ComponentIndustrial>
   </costList>
 
@@ -1883,7 +2087,7 @@
         <range>27</range>
         <burstShotCount>6</burstShotCount>
         <ticksBetweenBurstShots>6</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_Vaznev9K</soundCast>
+        <soundCast>MWP_Shot_PP19</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -1932,7 +2136,7 @@
   
                                                                            <!-- AR-57, FSS Hurricane-->
 	<ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_FSSHurricane_SMG</defName>
+    <defName>MWII_Gun_FSSHurricane_SMG</defName>
     <label>FSS Hurricane (AR-57)</label>
     <description>A hybrid weapon system that combines a rifle-style platform with a top-mounted magazine and downward ejection system. Chambered for a high-velocity cartridge, its design allows large ammunition capacity while maintaining controllable automatic fire and a streamlined profile.</description>
     <graphicData>
@@ -1982,7 +2186,7 @@
         <range>25</range>
         <burstShotCount>8</burstShotCount>
         <ticksBetweenBurstShots>4</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_FSSHurricane</soundCast>
+        <soundCast>MWP_Shot_SMG</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -2030,7 +2234,7 @@
 															  
   <!-- AR-57 INF -->
   <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_FSSHurricane_INF_SMG</defName>
+    <defName>MWII_Gun_FSSHurricane_INF_SMG</defName>
     <label>FSS Hurricane INF (AR-57)</label>
     <description>A hybrid weapon system that combines a rifle-style platform with a top-mounted magazine and downward ejection system. Chambered for a high-velocity cartridge, its design allows large ammunition capacity while maintaining controllable automatic fire and a streamlined profile. INF stands for Infatry. This variant represents the standardise weapon used by a soldier. It's good in build and good at medium to long range.</description>
     <graphicData>
@@ -2067,7 +2271,7 @@
 <smeltable>true</smeltable>
 <costList>
     <Steel>5</Steel>
-    <MW2_Gun_FSSHurricane_SMG>1</MW2_Gun_FSSHurricane_SMG>
+    <MWII_Gun_FSSHurricane_SMG>1</MWII_Gun_FSSHurricane_SMG>
     <ComponentIndustrial>1</ComponentIndustrial>
   </costList>
 
@@ -2080,7 +2284,7 @@
         <range>35</range>
         <burstShotCount>8</burstShotCount>
         <ticksBetweenBurstShots>4</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_FSSHurricane</soundCast>
+        <soundCast>MWP_Shot_SMG</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -2126,7 +2330,7 @@
   </ThingDef>			
   <!-- AR-57  CQC -->
   <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_FSSHurricane_CQC_SMG</defName>
+    <defName>MWII_Gun_FSSHurricane_CQC_SMG</defName>
     <label>FSS Hurricane CQC (AR-57)</label>
     <description>A hybrid weapon system that combines a rifle-style platform with a top-mounted magazine and downward ejection system. Chambered for a high-velocity cartridge, its design allows large ammunition capacity while maintaining controllable automatic fire and a streamlined profile. CQC stands for Close Quaters Combat. This variant is designed for upclose encounters like room clearing and urban warfare. Sacrifices long range for better short range accuracy.</description>
     <graphicData>
@@ -2164,7 +2368,7 @@
 <smeltable>true</smeltable>
 <costList>
     <Steel>3</Steel>
-    <MW2_Gun_FSSHurricane_SMG>1</MW2_Gun_FSSHurricane_SMG>
+    <MWII_Gun_FSSHurricane_SMG>1</MWII_Gun_FSSHurricane_SMG>
     <ComponentIndustrial>1</ComponentIndustrial>
   </costList>
 
@@ -2177,7 +2381,7 @@
         <range>27</range>
         <burstShotCount>8</burstShotCount>
         <ticksBetweenBurstShots>4</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_FSSHurricane</soundCast>
+        <soundCast>MWP_Shot_SMG</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -2223,7 +2427,7 @@
   </ThingDef>		
   <!-- AR-57  SF -->
 <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_FSSHurricane_SF_SMG</defName>
+    <defName>MWII_Gun_FSSHurricane_SF_SMG</defName>
     <label>FSS Hurricane SF (AR-57)</label>
     <description>A hybrid weapon system that combines a rifle-style platform with a top-mounted magazine and downward ejection system. Chambered for a high-velocity cartridge, its design allows large ammunition capacity while maintaining controllable automatic fire and a streamlined profile. SF stands for Special Forces. This variant is equipped with a supressor and more quality teched gear. Perfect for anyone who needs to be stealthy and efficient.</description>
     <graphicData>
@@ -2260,7 +2464,7 @@
 <smeltable>true</smeltable>
 <costList>
     <Steel>10</Steel>
-    <MW2_Gun_FSSHurricane_SMG>1</MW2_Gun_FSSHurricane_SMG>
+    <MWII_Gun_FSSHurricane_SMG>1</MWII_Gun_FSSHurricane_SMG>
     <ComponentIndustrial>2</ComponentIndustrial>
   </costList>
 
@@ -2273,7 +2477,7 @@
         <range>27</range>
         <burstShotCount>8</burstShotCount>
         <ticksBetweenBurstShots>4</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_FSSHurricane_Sup</soundCast>
+        <soundCast>MWP_Shot_SMGSup</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -2319,7 +2523,7 @@
   </ThingDef>		
   <!-- AR-57  THM -->
   <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_FSSHurricane_THM_SMG</defName>
+    <defName>MWII_Gun_FSSHurricane_THM_SMG</defName>
     <label>FSS Hurricane THM (AR-57)</label>
     <description>A hybrid weapon system that combines a rifle-style platform with a top-mounted magazine and downward ejection system. Chambered for a high-velocity cartridge, its design allows large ammunition capacity while maintaining controllable automatic fire and a streamlined profile. THM stands for Thermals. This variant is equipped with a Thermal Scope. Being able to see your target lit up like a Christmas Tree makes target acquisition easier. However, when the target gets closer it becomes harder to see.</description>
     <graphicData>
@@ -2356,7 +2560,7 @@
 <smeltable>true</smeltable>
 <costList>
     <Steel>10</Steel>
-    <MW2_Gun_FSSHurricane_SMG>1</MW2_Gun_FSSHurricane_SMG>
+    <MWII_Gun_FSSHurricane_SMG>1</MWII_Gun_FSSHurricane_SMG>
     <ComponentIndustrial>3</ComponentIndustrial>
   </costList>
 
@@ -2369,7 +2573,7 @@
         <range>28</range>
         <burstShotCount>8</burstShotCount>
         <ticksBetweenBurstShots>4</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_FSSHurricane</soundCast>
+        <soundCast>MWP_Shot_SMG</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -2418,7 +2622,7 @@
   
                                                                            <!-- PP-19 Bizon, Minibak -->
 	<ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_Minibak_SMG</defName>
+    <defName>MWII_Gun_Minibak_SMG</defName>
     <label>Minibak (PP-19 Bizon)</label>
     <description>Designed with a distinctive helical magazine mounted beneath the barrel, this submachine gun prioritizes high ammunition capacity in a compact package. Its simple operating system and controllable automatic fire support sustained close-range engagements without frequent reloads.</description>
     <graphicData>
@@ -2467,7 +2671,7 @@
         <range>23</range>
         <burstShotCount>7</burstShotCount>
         <ticksBetweenBurstShots>7</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_Minibak</soundCast>
+        <soundCast>MWP_Shot_PP19</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -2514,7 +2718,7 @@
 															  
   <!-- Minibak INF -->
   <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_Minibak_INF_SMG</defName>
+    <defName>MWII_Gun_Minibak_INF_SMG</defName>
     <label>Minibak INF (PP-19 Bizon)</label>
     <description>Designed with a distinctive helical magazine mounted beneath the barrel, this submachine gun prioritizes high ammunition capacity in a compact package. Its simple operating system and controllable automatic fire support sustained close-range engagements without frequent reloads. INF stands for Infatry. This variant represents the standardise weapon used by a soldier. It's good in build and good at medium to long range.</description>
     <graphicData>
@@ -2551,7 +2755,7 @@
 <smeltable>true</smeltable>
 <costList>
     <Steel>5</Steel>
-    <MW2_Gun_Minibak_SMG>1</MW2_Gun_Minibak_SMG>
+    <MWII_Gun_Minibak_SMG>1</MWII_Gun_Minibak_SMG>
     <ComponentIndustrial>1</ComponentIndustrial>
   </costList>
 
@@ -2564,7 +2768,7 @@
         <range>25</range>
         <burstShotCount>7</burstShotCount>
         <ticksBetweenBurstShots>7</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_Minibak</soundCast>
+        <soundCast>MWP_Shot_PP19</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -2609,7 +2813,7 @@
   </ThingDef>	
   <!-- Minibak  CQC -->
   <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_Minibak_CQC_SMG</defName>
+    <defName>MWII_Gun_Minibak_CQC_SMG</defName>
     <label>Minibak CQC (PP-19 Bizon)</label>
     <description>Designed with a distinctive helical magazine mounted beneath the barrel, this submachine gun prioritizes high ammunition capacity in a compact package. Its simple operating system and controllable automatic fire support sustained close-range engagements without frequent reloads. CQC stands for Close Quaters Combat. This variant is designed for upclose encounters like room clearing and urban warfare. Sacrifices long range for better short range accuracy.</description>
     <graphicData>
@@ -2646,7 +2850,7 @@
 <smeltable>true</smeltable>
 <costList>
     <Steel>3</Steel>
-    <MW2_Gun_Minibak_SMG>1</MW2_Gun_Minibak_SMG>
+    <MWII_Gun_Minibak_SMG>1</MWII_Gun_Minibak_SMG>
     <ComponentIndustrial>1</ComponentIndustrial>
   </costList>
 
@@ -2659,7 +2863,7 @@
         <range>25</range>
         <burstShotCount>7</burstShotCount>
         <ticksBetweenBurstShots>7</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_Minibak_Sup</soundCast>
+        <soundCast>MWP_Shot_PP19Sup</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -2704,7 +2908,7 @@
   </ThingDef>	
   <!-- Minibak  SF -->
 <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_Minibak_SF_SMG</defName>
+    <defName>MWII_Gun_Minibak_SF_SMG</defName>
     <label>Minibak SF (PP-19 Bizon)</label>
     <description>Designed with a distinctive helical magazine mounted beneath the barrel, this submachine gun prioritizes high ammunition capacity in a compact package. Its simple operating system and controllable automatic fire support sustained close-range engagements without frequent reloads. SF stands for Special Forces. This variant is equipped with a supressor and more quality teched gear. Perfect for anyone who needs to be stealthy and efficient.</description>
     <graphicData>
@@ -2741,7 +2945,7 @@
 <smeltable>true</smeltable>
 <costList>
      <Steel>10</Steel>
-    <MW2_Gun_Minibak_SMG>1</MW2_Gun_Minibak_SMG>
+    <MWII_Gun_Minibak_SMG>1</MWII_Gun_Minibak_SMG>
     <ComponentIndustrial>2</ComponentIndustrial>
   </costList>
 
@@ -2754,7 +2958,7 @@
         <range>25</range>
         <burstShotCount>7</burstShotCount>
         <ticksBetweenBurstShots>7</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_Minibak_Sup</soundCast>
+        <soundCast>MWP_Shot_PP19Sup</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -2790,7 +2994,7 @@
   </ThingDef>	
   <!-- Minibak  THM -->
    <ThingDef ParentName="GOGWeaponGun">
-   <defName>MW2_Gun_Minibak_THM_SMG</defName>
+   <defName>MWII_Gun_Minibak_THM_SMG</defName>
     <label>Minibak THM (PP-19 Bizon)</label>
     <description>Designed with a distinctive helical magazine mounted beneath the barrel, this submachine gun prioritizes high ammunition capacity in a compact package. Its simple operating system and controllable automatic fire support sustained close-range engagements without frequent reloads. THM stands for Thermals. This variant is equipped with a Thermal Scope. Being able to see your target lit up like a Christmas Tree makes target acquisition easier. However, when the target gets closer it becomes harder to see.</description>
     <graphicData>
@@ -2827,7 +3031,7 @@
 <smeltable>true</smeltable>
 <costList>
     <Steel>10</Steel>
-    <MW2_Gun_Minibak_SMG>1</MW2_Gun_Minibak_SMG>
+    <MWII_Gun_Minibak_SMG>1</MWII_Gun_Minibak_SMG>
     <ComponentIndustrial>3</ComponentIndustrial>
   </costList>
 
@@ -2840,7 +3044,7 @@
         <range>26</range>
         <burstShotCount>7</burstShotCount>
         <ticksBetweenBurstShots>7</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_Minibak</soundCast>
+        <soundCast>MWP_Shot_PP19</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -2888,7 +3092,7 @@
   
                                                                            <!--  P90 Mod, PDSW 528  -->
 		<ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_PDSW528_SMG</defName>
+    <defName>MWII_Gun_PDSW528_SMG</defName>
     <label>PDSW 528 (P90 Mod)</label>
     <description>Built around a lightweight polymer frame and a compact bullpup layout, this weapon uses a top-mounted magazine system that feeds rounds horizontally before chambering. Its streamlined design and high-capacity configuration support controlled automatic fire in confined environments while maintaining low overall weight.</description>
     <graphicData>
@@ -2939,7 +3143,7 @@
         <range>25</range>
         <burstShotCount>8</burstShotCount>
         <ticksBetweenBurstShots>4</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_PDSW528</soundCast>
+        <soundCast>MWP_Shot_SMG</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -2987,7 +3191,7 @@
 															  
   <!-- PDSW 528 INF -->
   <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_PDSW528_INF_SMG</defName>
+    <defName>MWII_Gun_PDSW528_INF_SMG</defName>
     <label>PDSW 528 INF (P90 Mod)</label>
     <description>Built around a lightweight polymer frame and a compact bullpup layout, this weapon uses a top-mounted magazine system that feeds rounds horizontally before chambering. Its streamlined design and high-capacity configuration support controlled automatic fire in confined environments while maintaining low overall weight. INF stands for Infatry. This variant represents the standardise weapon used by a soldier. It's good in build and good at medium to long range.</description>
     <graphicData>
@@ -3025,7 +3229,7 @@
 <smeltable>true</smeltable>
 <costList>
     <Steel>5</Steel>
-    <MW2_Gun_PDSW528_SMG>1</MW2_Gun_PDSW528_SMG>
+    <MWII_Gun_PDSW528_SMG>1</MWII_Gun_PDSW528_SMG>
     <ComponentIndustrial>1</ComponentIndustrial>
   </costList>
 
@@ -3038,7 +3242,7 @@
         <range>30</range>
         <burstShotCount>8</burstShotCount>
         <ticksBetweenBurstShots>4</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_PDSW528</soundCast>
+        <soundCast>MWP_Shot_SMG</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -3084,7 +3288,7 @@
   </ThingDef>	
   <!-- PDSW 528  CQC -->
   <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_PDSW528_CQC_SMG</defName>
+    <defName>MWII_Gun_PDSW528_CQC_SMG</defName>
     <label>PDSW 528 CQC (P90 Mod)</label>
     <description>Built around a lightweight polymer frame and a compact bullpup layout, this weapon uses a top-mounted magazine system that feeds rounds horizontally before chambering. Its streamlined design and high-capacity configuration support controlled automatic fire in confined environments while maintaining low overall weight. CQC stands for Close Quaters Combat. This variant is designed for upclose encounters like room clearing and urban warfare. Sacrifices long range for better short range accuracy.</description>
     <graphicData>
@@ -3122,7 +3326,7 @@
 <smeltable>true</smeltable>
 <costList>
     <Steel>3</Steel>
-    <MW2_Gun_PDSW528_SMG>1</MW2_Gun_PDSW528_SMG>
+    <MWII_Gun_PDSW528_SMG>1</MWII_Gun_PDSW528_SMG>
     <ComponentIndustrial>1</ComponentIndustrial>
   </costList>
 
@@ -3135,7 +3339,7 @@
         <range>27</range>
         <burstShotCount>8</burstShotCount>
         <ticksBetweenBurstShots>4</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_PDSW528</soundCast>
+        <soundCast>MWP_Shot_SMG</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -3181,7 +3385,7 @@
   </ThingDef>		
   <!-- PDSW 528  SF -->
 <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_PDSW528_SF_SMG</defName>
+    <defName>MWII_Gun_PDSW528_SF_SMG</defName>
     <label>PDSW 528 SF (P90 Mod)</label>
     <description>Built around a lightweight polymer frame and a compact bullpup layout, this weapon uses a top-mounted magazine system that feeds rounds horizontally before chambering. Its streamlined design and high-capacity configuration support controlled automatic fire in confined environments while maintaining low overall weight. SF stands for Special Forces. This variant is equipped with a supressor and more quality teched gear. Perfect for anyone who needs to be stealthy and efficient.</description>
     <graphicData>
@@ -3219,7 +3423,7 @@
 <smeltable>true</smeltable>
 <costList>
     <Steel>10</Steel>
-    <MW2_Gun_PDSW528_SMG>1</MW2_Gun_PDSW528_SMG>
+    <MWII_Gun_PDSW528_SMG>1</MWII_Gun_PDSW528_SMG>
     <ComponentIndustrial>2</ComponentIndustrial>
   </costList>
 
@@ -3232,7 +3436,7 @@
         <range>27</range>
         <burstShotCount>8</burstShotCount>
         <ticksBetweenBurstShots>4</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_PDSW528_Sup</soundCast>
+        <soundCast>MWP_Shot_SMGSup</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -3278,7 +3482,7 @@
   </ThingDef>		
   <!-- PDSW 528  THM -->
   	<ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_PDSW528_THM_SMG</defName>
+    <defName>MWII_Gun_PDSW528_THM_SMG</defName>
     <label>PDSW 528 THM (P90 Mod)</label>
     <description>Built around a lightweight polymer frame and a compact bullpup layout, this weapon uses a top-mounted magazine system that feeds rounds horizontally before chambering. Its streamlined design and high-capacity configuration support controlled automatic fire in confined environments while maintaining low overall weight. THM stands for Thermals. This variant is equipped with a Thermal Scope. Being able to see your target lit up like a Christmas Tree makes target acquisition easier. However, when the target gets closer it becomes harder to see.</description>
     <graphicData>
@@ -3316,7 +3520,7 @@
 <smeltable>true</smeltable>
 <costList>
     <Steel>10</Steel>
-    <MW2_Gun_PDSW528_SMG>1</MW2_Gun_PDSW528_SMG>
+    <MWII_Gun_PDSW528_SMG>1</MWII_Gun_PDSW528_SMG>
     <ComponentIndustrial>3</ComponentIndustrial>
   </costList>
 
@@ -3329,7 +3533,7 @@
         <range>28</range>
         <burstShotCount>8</burstShotCount>
         <ticksBetweenBurstShots>4</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_PDSW528</soundCast>
+        <soundCast>MWP_Shot_SMG</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -3380,7 +3584,7 @@
   
                                                                            <!-- Vector .45ACP, Fennec 45 -->
 		<ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_Fennec45_SMG</defName>
+    <defName>MWII_Gun_Fennec45_SMG</defName>
     <label>Fennec 45 (Vector 45)</label>
     <description>Built around an unconventional recoil-mitigation system, this weapon redirects internal forces downward to reduce muzzle rise during automatic fire. Chambered in .45 ACP, its design emphasizes controllability and rapid follow-up shots in close-range engagements while maintaining a compact and modern layout.</description>
     <graphicData>
@@ -3430,7 +3634,7 @@
         <range>22</range>
         <burstShotCount>6</burstShotCount>
         <ticksBetweenBurstShots>3</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_Fennec45</soundCast>
+        <soundCast>MWP_Shot_LightSMG</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -3479,7 +3683,7 @@
 															  
   <!-- Fennec 45 INF -->
   <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_Fennec45_INF_SMG</defName>
+    <defName>MWII_Gun_Fennec45_INF_SMG</defName>
     <label>Fennec 45 INF (Vector 45)</label>
     <description>Built around an unconventional recoil-mitigation system, this weapon redirects internal forces downward to reduce muzzle rise during automatic fire. Chambered in .45 ACP, its design emphasizes controllability and rapid follow-up shots in close-range engagements while maintaining a compact and modern layout. INF stands for Infatry. This variant represents the standardise weapon used by a soldier. It's good in build and good at medium to long range.</description>
     <graphicData>
@@ -3516,7 +3720,7 @@
 <smeltable>true</smeltable>
 <costList>
     <Steel>5</Steel>
-    <MW2_Gun_Fennec45_SMG>1</MW2_Gun_Fennec45_SMG>
+    <MWII_Gun_Fennec45_SMG>1</MWII_Gun_Fennec45_SMG>
     <ComponentIndustrial>1</ComponentIndustrial>
   </costList>
 
@@ -3529,7 +3733,7 @@
         <range>27</range>
         <burstShotCount>6</burstShotCount>
         <ticksBetweenBurstShots>3</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_Fennec45</soundCast>
+        <soundCast>MWP_Shot_LightSMG</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -3576,7 +3780,7 @@
   </ThingDef>		
   <!-- Fennec 45  CQC -->
   <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_Fennec45_CQC_SMG</defName>
+    <defName>MWII_Gun_Fennec45_CQC_SMG</defName>
     <label>Fennec 45 CQC (Vector 45)</label>
     <description>Built around an unconventional recoil-mitigation system, this weapon redirects internal forces downward to reduce muzzle rise during automatic fire. Chambered in .45 ACP, its design emphasizes controllability and rapid follow-up shots in close-range engagements while maintaining a compact and modern layout. CQC stands for Close Quaters Combat. This variant is designed for upclose encounters like room clearing and urban warfare. Sacrifices long range for better short range accuracy.</description>
     <graphicData>
@@ -3613,7 +3817,7 @@
 <smeltable>true</smeltable>
 <costList>
     <Steel>3</Steel>
-    <MW2_Gun_Fennec45_SMG>1</MW2_Gun_Fennec45_SMG>
+    <MWII_Gun_Fennec45_SMG>1</MWII_Gun_Fennec45_SMG>
     <ComponentIndustrial>1</ComponentIndustrial>
   </costList>
 
@@ -3626,7 +3830,7 @@
         <range>24</range>
         <burstShotCount>6</burstShotCount>
         <ticksBetweenBurstShots>3</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_Fennec45</soundCast>
+        <soundCast>MWP_Shot_LightSMG</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -3673,7 +3877,7 @@
   </ThingDef>		
   <!-- Fennec 45  SF -->
 <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_Fennec45_SF_SMG</defName>
+    <defName>MWII_Gun_Fennec45_SF_SMG</defName>
     <label>Fennec 45 SF (Vector 45)</label>
     <description>Built around an unconventional recoil-mitigation system, this weapon redirects internal forces downward to reduce muzzle rise during automatic fire. Chambered in .45 ACP, its design emphasizes controllability and rapid follow-up shots in close-range engagements while maintaining a compact and modern layout. SF stands for Special Forces. This variant is equipped with a supressor and more quality teched gear. Perfect for anyone who needs to be stealthy and efficient.</description>
     <graphicData>
@@ -3710,7 +3914,7 @@
 <smeltable>true</smeltable>
 <costList>
     <Steel>10</Steel>
-    <MW2_Gun_Fennec45_SMG>1</MW2_Gun_Fennec45_SMG>
+    <MWII_Gun_Fennec45_SMG>1</MWII_Gun_Fennec45_SMG>
     <ComponentIndustrial>2</ComponentIndustrial>
   </costList>
 
@@ -3723,7 +3927,7 @@
         <range>24</range>
         <burstShotCount>6</burstShotCount>
         <ticksBetweenBurstShots>3</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_Fennec45_Sup</soundCast>
+        <soundCast>MWP_Shot_LightSMGSup</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -3761,7 +3965,7 @@
   </ThingDef>		
   <!-- Fennec 45  THM -->
 <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_Fennec45_THM_SMG</defName>
+    <defName>MWII_Gun_Fennec45_THM_SMG</defName>
     <label>Fennec 45 THM (Vector 45)</label>
     <description>Built around an unconventional recoil-mitigation system, this weapon redirects internal forces downward to reduce muzzle rise during automatic fire. Chambered in .45 ACP, its design emphasizes controllability and rapid follow-up shots in close-range engagements while maintaining a compact and modern layout. THM stands for Thermals. This variant is equipped with a Thermal Scope. Being able to see your target lit up like a Christmas Tree makes target acquisition easier. However, when the target gets closer it becomes harder to see.</description>
     <graphicData>
@@ -3798,7 +4002,7 @@
 <smeltable>true</smeltable>
 <costList>
     <Steel>10</Steel>
-    <MW2_Gun_Fennec45_SMG>1</MW2_Gun_Fennec45_SMG>
+    <MWII_Gun_Fennec45_SMG>1</MWII_Gun_Fennec45_SMG>
     <ComponentIndustrial>3</ComponentIndustrial>
   </costList>
 
@@ -3811,7 +4015,7 @@
         <range>25</range>
         <burstShotCount>6</burstShotCount>
         <ticksBetweenBurstShots>3</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_Fennec45</soundCast>
+        <soundCast>MWP_Shot_LightSMG</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -3860,7 +4064,7 @@
   
                                                                            <!-- MPX, BAS-P -->
 	<ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_BASP_SMG</defName>
+    <defName>MWII_Gun_BASP_SMG</defName>
     <label>BAS-P (MPX)</label>
     <description>Designed as a modular submachine gun platform, it incorporates a closed‑bolt operating system and modern materials to enhance precision and reliability. Its balanced layout and controllable automatic fire support accurate engagement in close‑range environments while allowing flexible configuration with contemporary accessories.</description>
     <graphicData>
@@ -3910,7 +4114,7 @@
         <range>24</range>
         <burstShotCount>6</burstShotCount>
         <ticksBetweenBurstShots>6</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_BASP</soundCast>
+        <soundCast>MWP_Shot_Carbine</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -3960,7 +4164,7 @@
 															  
   <!-- BAS-P INF -->
   <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_BASP_INF_SMG</defName>
+    <defName>MWII_Gun_BASP_INF_SMG</defName>
     <label>BAS-P INF (MPX)</label>
     <description>Designed as a modular submachine gun platform, it incorporates a closed‑bolt operating system and modern materials to enhance precision and reliability. Its balanced layout and controllable automatic fire support accurate engagement in close‑range environments while allowing flexible configuration with contemporary accessories. INF stands for Infatry. This variant represents the standardise weapon used by a soldier. It's good in build and good at medium to long range.</description>
     <graphicData>
@@ -3999,7 +4203,7 @@
 <smeltable>true</smeltable>
 <costList>
     <Steel>5</Steel>
-    <MW2_Gun_BASP_SMG>1</MW2_Gun_BASP_SMG>
+    <MWII_Gun_BASP_SMG>1</MWII_Gun_BASP_SMG>
     <ComponentIndustrial>1</ComponentIndustrial>
   </costList>
 
@@ -4012,7 +4216,7 @@
         <range>29</range>
         <burstShotCount>5</burstShotCount>
         <ticksBetweenBurstShots>6</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_BASP</soundCast>
+        <soundCast>MWP_Shot_Carbine</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -4060,7 +4264,7 @@
   </ThingDef>		
   <!-- BAS-P  CQC -->
   <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_BASP_CQC_SMG</defName>
+    <defName>MWII_Gun_BASP_CQC_SMG</defName>
     <label>BAS-P CQC (MPX)</label>
     <description>Designed as a modular submachine gun platform, it incorporates a closed‑bolt operating system and modern materials to enhance precision and reliability. Its balanced layout and controllable automatic fire support accurate engagement in close‑range environments while allowing flexible configuration with contemporary accessories. CQC stands for Close Quaters Combat. This variant is designed for upclose encounters like room clearing and urban warfare. Sacrifices long range for better short range accuracy.</description>
     <graphicData>
@@ -4098,7 +4302,7 @@
 <smeltable>true</smeltable>
 <costList>
     <Steel>3</Steel>
-    <MW2_Gun_BASP_SMG>1</MW2_Gun_BASP_SMG>
+    <MWII_Gun_BASP_SMG>1</MWII_Gun_BASP_SMG>
     <ComponentIndustrial>1</ComponentIndustrial>
   </costList>
 
@@ -4111,7 +4315,7 @@
         <range>26</range>
         <burstShotCount>5</burstShotCount>
         <ticksBetweenBurstShots>6</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_BASP</soundCast>
+        <soundCast>MWP_Shot_Carbine</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -4159,7 +4363,7 @@
   </ThingDef>		
   <!-- BAS-P  SF -->
 <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_BASP_SF_SMG</defName>
+    <defName>MWII_Gun_BASP_SF_SMG</defName>
     <label>BAS-P SF (MPX)</label>
     <description>Designed as a modular submachine gun platform, it incorporates a closed‑bolt operating system and modern materials to enhance precision and reliability. Its balanced layout and controllable automatic fire support accurate engagement in close‑range environments while allowing flexible configuration with contemporary accessories. SF stands for Special Forces. This variant is equipped with a supressor and more quality teched gear. Perfect for anyone who needs to be stealthy and efficient.</description>
     <graphicData>
@@ -4197,7 +4401,7 @@
 <smeltable>true</smeltable>
 <costList>
     <Steel>10</Steel>
-    <MW2_Gun_BASP_SMG>1</MW2_Gun_BASP_SMG>
+    <MWII_Gun_BASP_SMG>1</MWII_Gun_BASP_SMG>
     <ComponentIndustrial>2</ComponentIndustrial>
   </costList>
 
@@ -4210,7 +4414,7 @@
         <range>26</range>
         <burstShotCount>5</burstShotCount>
         <ticksBetweenBurstShots>6</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_BASP_Sup</soundCast>
+        <soundCast>MWP_Shot_CarbineSup</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -4249,7 +4453,7 @@
   </ThingDef>				
   <!-- BAS-P  THM -->
 <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_BASP_THM_SMG</defName>
+    <defName>MWII_Gun_BASP_THM_SMG</defName>
     <label>BAS-P THM (MPX)</label>
     <description>Designed as a modular submachine gun platform, it incorporates a closed‑bolt operating system and modern materials to enhance precision and reliability. Its balanced layout and controllable automatic fire support accurate engagement in close‑range environments while allowing flexible configuration with contemporary accessories. THM stands for Thermals. This variant is equipped with a Thermal Scope. Being able to see your target lit up like a Christmas Tree makes target acquisition easier. However, when the target gets closer it becomes harder to see.</description>
     <graphicData>
@@ -4287,7 +4491,7 @@
 <smeltable>true</smeltable>
 <costList>
     <Steel>10</Steel>
-    <MW2_Gun_BASP_SMG>1</MW2_Gun_BASP_SMG>
+    <MWII_Gun_BASP_SMG>1</MWII_Gun_BASP_SMG>
     <ComponentIndustrial>3</ComponentIndustrial>
   </costList>
 
@@ -4300,7 +4504,7 @@
         <range>27</range>
         <burstShotCount>5</burstShotCount>
         <ticksBetweenBurstShots>6</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_BASP</soundCast>
+        <soundCast>MWP_Shot_Carbine</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -4350,7 +4554,7 @@
   
                                                                            <!-- APC45P, ISO 45 -->
 		<ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_ISO45_SMG</defName>
+    <defName>MWII_Gun_ISO45_SMG</defName>
     <label>ISO-45 (APC45P)</label>
     <description>Engineered around a compact pistol‑caliber platform, this weapon emphasizes precision manufacturing and controlled automatic fire. Chambered in .45 ACP, its reinforced construction and balanced layout support reliable performance in close‑range engagements while maintaining a modern, streamlined design.</description>
     <graphicData>
@@ -4399,7 +4603,7 @@
         <range>24</range>
         <burstShotCount>5</burstShotCount>
         <ticksBetweenBurstShots>6</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_ISO45</soundCast>
+        <soundCast>MWP_Shot_SMG</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -4449,7 +4653,7 @@
 															  
   <!-- ISO 45 INF -->
   	<ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_ISO45_INF_SMG</defName>
+    <defName>MWII_Gun_ISO45_INF_SMG</defName>
     <label>ISO-45 INF (APC45P)</label>
     <description>Engineered around a compact pistol‑caliber platform, this weapon emphasizes precision manufacturing and controlled automatic fire. Chambered in .45 ACP, its reinforced construction and balanced layout support reliable performance in close‑range engagements while maintaining a modern, streamlined design. INF stands for Infatry. This variant represents the standardise weapon used by a soldier. It's good in build and good at medium to long range.</description>
     <graphicData>
@@ -4474,7 +4678,6 @@
 <recipeMaker>
     <researchPrerequisites>
 <li>GOG_Research_HVMC</li>
-<li>GOG_Research_Polymer</li>
 <li>GOG_Research_Holographics</li>
 </researchPrerequisites>
   <skillRequirements>
@@ -4487,7 +4690,7 @@
 <smeltable>true</smeltable>
 <costList>
     <Steel>5</Steel>
-    <MW2_Gun_ISO45_SMG>1</MW2_Gun_ISO45_SMG>
+    <MWII_Gun_ISO45_SMG>1</MWII_Gun_ISO45_SMG>
     <ComponentIndustrial>1</ComponentIndustrial>
   </costList>
 
@@ -4500,7 +4703,7 @@
         <range>29</range>
         <burstShotCount>5</burstShotCount>
         <ticksBetweenBurstShots>6</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_ISO45</soundCast>
+        <soundCast>MWP_Shot_SMG</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -4548,7 +4751,7 @@
   </ThingDef>	
   <!-- ISO 45  CQC -->
   	<ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_ISO45_CQC_SMG</defName>
+    <defName>MWII_Gun_ISO45_CQC_SMG</defName>
     <label>ISO-45 CQC (APC45P)</label>
     <description>Engineered around a compact pistol‑caliber platform, this weapon emphasizes precision manufacturing and controlled automatic fire. Chambered in .45 ACP, its reinforced construction and balanced layout support reliable performance in close‑range engagements while maintaining a modern, streamlined design. CQC stands for Close Quaters Combat. This variant is designed for upclose encounters like room clearing and urban warfare. Sacrifices long range for better short range accuracy.</description>
     <graphicData>
@@ -4573,7 +4776,6 @@
 <recipeMaker>
     <researchPrerequisites>
 <li>GOG_Research_HVMC</li>
-<li>GOG_Research_Polymer</li>
 <li>GOG_Research_Holographics</li>
 </researchPrerequisites>
   <skillRequirements>
@@ -4586,7 +4788,7 @@
 <smeltable>true</smeltable>
 <costList>
     <Steel>3</Steel>
-    <MW2_Gun_ISO45_SMG>1</MW2_Gun_ISO45_SMG>
+    <MWII_Gun_ISO45_SMG>1</MWII_Gun_ISO45_SMG>
     <ComponentIndustrial>1</ComponentIndustrial>
   </costList>
 
@@ -4599,7 +4801,7 @@
         <range>26</range>
         <burstShotCount>5</burstShotCount>
         <ticksBetweenBurstShots>6</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_ISO45</soundCast>
+        <soundCast>MWP_Shot_SMG</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -4647,7 +4849,7 @@
   </ThingDef>	
   <!-- ISO 45  SF -->
 	<ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_ISO45_SF_SMG</defName>
+    <defName>MWII_Gun_ISO45_SF_SMG</defName>
     <label>ISO-45 SF (APC45P)</label>
     <description>Engineered around a compact pistol‑caliber platform, this weapon emphasizes precision manufacturing and controlled automatic fire. Chambered in .45 ACP, its reinforced construction and balanced layout support reliable performance in close‑range engagements while maintaining a modern, streamlined design. SF stands for Special Forces. This variant is equipped with a supressor and more quality teched gear. Perfect for anyone who needs to be stealthy and efficient.</description>
     <graphicData>
@@ -4672,7 +4874,6 @@
 <recipeMaker>
     <researchPrerequisites>
 <li>GOG_Research_HVMC</li>
-<li>GOG_Research_Polymer</li>
 <li>GOG_Research_QuickSup</li>
 </researchPrerequisites>
   <skillRequirements>
@@ -4685,7 +4886,7 @@
 <smeltable>true</smeltable>
 <costList>
     <Steel>10</Steel>
-    <MW2_Gun_ISO45_SMG>1</MW2_Gun_ISO45_SMG>
+    <MWII_Gun_ISO45_SMG>1</MWII_Gun_ISO45_SMG>
     <ComponentIndustrial>2</ComponentIndustrial>
   </costList>
 
@@ -4698,7 +4899,7 @@
         <range>26</range>
         <burstShotCount>5</burstShotCount>
         <ticksBetweenBurstShots>6</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_ISO45_Sup</soundCast>
+        <soundCast>MWP_Shot_SMGSup</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -4737,7 +4938,7 @@
   </ThingDef>	
   <!-- ISO 45  THM -->
 <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_ISO45_THM_SMG</defName>
+    <defName>MWII_Gun_ISO45_THM_SMG</defName>
     <label>ISO-45 THM (APC45P)</label>
     <description>Engineered around a compact pistol‑caliber platform, this weapon emphasizes precision manufacturing and controlled automatic fire. Chambered in .45 ACP, its reinforced construction and balanced layout support reliable performance in close‑range engagements while maintaining a modern, streamlined design. THM stands for Thermals. This variant is equipped with a Thermal Scope. Being able to see your target lit up like a Christmas Tree makes target acquisition easier. However, when the target gets closer it becomes harder to see.</description>
     <graphicData>
@@ -4762,7 +4963,6 @@
 <recipeMaker>
     <researchPrerequisites>
 <li>GOG_Research_HVMC</li>
-<li>GOG_Research_Polymer</li>
 <li>GOG_Research_THMScopes</li>
 </researchPrerequisites>
   <skillRequirements>
@@ -4775,7 +4975,7 @@
 <smeltable>true</smeltable>
 <costList>
     <Steel>10</Steel>
-    <MW2_Gun_ISO45_SMG>1</MW2_Gun_ISO45_SMG>
+    <MWII_Gun_ISO45_SMG>1</MWII_Gun_ISO45_SMG>
     <ComponentIndustrial>3</ComponentIndustrial>
   </costList>
 
@@ -4788,7 +4988,7 @@
         <range>27</range>
         <burstShotCount>5</burstShotCount>
         <ticksBetweenBurstShots>6</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_ISO45</soundCast>
+        <soundCast>MWP_Shot_SMG</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -4840,7 +5040,7 @@
   
                                                                            <!-- APC9K, ISO 9MM -->
 	<ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_ISO9MM_SMG</defName>
+    <defName>MWII_Gun_ISO9MM_SMG</defName>
     <label>ISO 9MM (APC9K)</label>
     <description>Engineered with a shortened frame and reinforced construction, this design emphasizes maneuverability in confined environments. Chambered in 9mm, it delivers controllable automatic fire and dependable operation while maintaining a compact, modern layout.</description>
     <graphicData>
@@ -4889,7 +5089,7 @@
         <range>23</range>
         <burstShotCount>7</burstShotCount>
         <ticksBetweenBurstShots>5</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_ISO9MM</soundCast>
+        <soundCast>MWP_Shot_LightSMG</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -4939,7 +5139,7 @@
 															  
   <!-- ISO 9MM INF -->
   <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_ISO9MM_INF_SMG</defName>
+    <defName>MWII_Gun_ISO9MM_INF_SMG</defName>
     <label>ISO 9MM INF (APC9K)</label>
     <description>Engineered with a shortened frame and reinforced construction, this design emphasizes maneuverability in confined environments. Chambered in 9mm, it delivers controllable automatic fire and dependable operation while maintaining a compact, modern layout. INF stands for Infatry. This variant represents the standardise weapon used by a soldier. It's good in build and good at medium to long range.</description>
     <graphicData>
@@ -4964,7 +5164,6 @@
 <recipeMaker>
     <researchPrerequisites>
 <li>GOG_Research_HVMC</li>
-<li>GOG_Research_Polymer</li>
 <li>GOG_Research_Holographics</li>
 </researchPrerequisites>
   <skillRequirements>
@@ -4977,7 +5176,7 @@
 <smeltable>true</smeltable>
 <costList>
     <Steel>5</Steel>
-    <MW2_Gun_ISO9MM_SMG>1</MW2_Gun_ISO9MM_SMG>
+    <MWII_Gun_ISO9MM_SMG>1</MWII_Gun_ISO9MM_SMG>
     <ComponentIndustrial>1</ComponentIndustrial>
   </costList>
 
@@ -4990,7 +5189,7 @@
         <range>28</range>
         <burstShotCount>7</burstShotCount>
         <ticksBetweenBurstShots>5</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_ISO9MM</soundCast>
+        <soundCast>MWP_Shot_LightSMG</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -5038,7 +5237,7 @@
   </ThingDef>		
   <!-- ISO 9MM  CQC -->
   <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_ISO9MM_CQC_SMG</defName>
+    <defName>MWII_Gun_ISO9MM_CQC_SMG</defName>
     <label>ISO 9MM CQC (APC9K)</label>
     <description>Engineered with a shortened frame and reinforced construction, this design emphasizes maneuverability in confined environments. Chambered in 9mm, it delivers controllable automatic fire and dependable operation while maintaining a compact, modern layout. CQC stands for Close Quaters Combat. This variant is designed for upclose encounters like room clearing and urban warfare. Sacrifices long range for better short range accuracy.</description>
     <graphicData>
@@ -5063,7 +5262,6 @@
 <recipeMaker>
     <researchPrerequisites>
 <li>GOG_Research_HVMC</li>
-<li>GOG_Research_Polymer</li>
 <li>GOG_Research_Holographics</li>
 </researchPrerequisites>
   <skillRequirements>
@@ -5076,7 +5274,7 @@
 <smeltable>true</smeltable>
 <costList>
     <Steel>3</Steel>
-    <MW2_Gun_ISO9MM_SMG>1</MW2_Gun_ISO9MM_SMG>
+    <MWII_Gun_ISO9MM_SMG>1</MWII_Gun_ISO9MM_SMG>
     <ComponentIndustrial>1</ComponentIndustrial>
   </costList>
 
@@ -5089,7 +5287,7 @@
         <range>25</range>
         <burstShotCount>7</burstShotCount>
         <ticksBetweenBurstShots>5</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_ISO9MM</soundCast>
+        <soundCast>MWP_Shot_LightSMG</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -5137,7 +5335,7 @@
   </ThingDef>		
   <!-- ISO 9MM  SF -->
    <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_ISO9MM_SF_SMG</defName>
+    <defName>MWII_Gun_ISO9MM_SF_SMG</defName>
     <label>ISO 9MM SF (APC9K)</label>
     <description>Engineered with a shortened frame and reinforced construction, this design emphasizes maneuverability in confined environments. Chambered in 9mm, it delivers controllable automatic fire and dependable operation while maintaining a compact, modern layout. SF stands for Special Forces. This variant is equipped with a supressor and more quality teched gear. Perfect for anyone who needs to be stealthy and efficient.</description>
     <graphicData>
@@ -5162,7 +5360,6 @@
 <recipeMaker>
     <researchPrerequisites>
 <li>GOG_Research_HVMC</li>
-<li>GOG_Research_Polymer</li>
 <li>GOG_Research_QuickSup</li>
 </researchPrerequisites>
   <skillRequirements>
@@ -5175,7 +5372,7 @@
 <smeltable>true</smeltable>
 <costList>
     <Steel>10</Steel>
-    <MW2_Gun_ISO9MM_SMG>1</MW2_Gun_ISO9MM_SMG>
+    <MWII_Gun_ISO9MM_SMG>1</MWII_Gun_ISO9MM_SMG>
     <ComponentIndustrial>2</ComponentIndustrial>
   </costList>
 
@@ -5188,7 +5385,7 @@
         <range>25</range>
         <burstShotCount>7</burstShotCount>
         <ticksBetweenBurstShots>5</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_ISO9MM_Sup</soundCast>
+        <soundCast>MWP_Shot_LightSMGSup</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -5227,7 +5424,7 @@
   </ThingDef>		
   <!-- ISO 9MM  THM -->
   <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_ISO9MM_THM_SMG</defName>
+    <defName>MWII_Gun_ISO9MM_THM_SMG</defName>
     <label>ISO 9MM THM (APC9K)</label>
     <description>Engineered with a shortened frame and reinforced construction, this design emphasizes maneuverability in confined environments. Chambered in 9mm, it delivers controllable automatic fire and dependable operation while maintaining a compact, modern layout. THM stands for Thermals. This variant is equipped with a Thermal Scope. Being able to see your target lit up like a Christmas Tree makes target acquisition easier. However, when the target gets closer it becomes harder to see.</description>
     <graphicData>
@@ -5252,7 +5449,6 @@
 <recipeMaker>
     <researchPrerequisites>
 <li>GOG_Research_HVMC</li>
-<li>GOG_Research_Polymer</li>
 <li>GOG_Research_THMScopes</li>
 </researchPrerequisites>
   <skillRequirements>
@@ -5265,7 +5461,7 @@
 <smeltable>true</smeltable>
 <costList>
     <Steel>10</Steel>
-    <MW2_Gun_ISO9MM_SMG>1</MW2_Gun_ISO9MM_SMG>
+    <MWII_Gun_ISO9MM_SMG>1</MWII_Gun_ISO9MM_SMG>
     <ComponentIndustrial>3</ComponentIndustrial>
   </costList>
 
@@ -5278,7 +5474,7 @@
         <range>26</range>
         <burstShotCount>7</burstShotCount>
         <ticksBetweenBurstShots>5</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_ISO9MM</soundCast>
+        <soundCast>MWP_Shot_LightSMG</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -5332,7 +5528,7 @@
 
 <!-- Lachmann Shroud -->
   <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_LachmannShroud_SMG</defName>
+    <defName>MWII_Gun_LachmannShroud_SMG</defName>
     <label>Lachmann Shroud (MP5SD)</label>
     <description>Featuring an integrated suppression system and a ported barrel, this design reduces muzzle report and projectile velocity to minimize acoustic signature. Its operating system provides smooth recoil and controlled automatic fire, supporting discreet close‑range engagements.</description>
     <graphicData>
@@ -5381,7 +5577,7 @@
         <range>25</range>
         <burstShotCount>3</burstShotCount>
         <ticksBetweenBurstShots>3</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_LachmannShroud</soundCast>
+        <soundCast>MWP_Shot_SMGSup</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -5422,7 +5618,7 @@
   </ThingDef>		
 
    <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_LachmannShroud_INF_SMG</defName>
+    <defName>MWII_Gun_LachmannShroud_INF_SMG</defName>
     <label>Lachmann Shroud INF (MP5SD)</label>
     <description>Featuring an integrated suppression system and a ported barrel, this design reduces muzzle report and projectile velocity to minimize acoustic signature. Its operating system provides smooth recoil and controlled automatic fire, supporting discreet close‑range engagements. INF stands for Infantry. This variant represents the standardise weapon used by a soldier. It's good in build and good at medium to long range.</description>
     <graphicData>
@@ -5461,7 +5657,7 @@
 <smeltable>true</smeltable>
 <costList>
     <Steel>5</Steel>
-    <MW2_Gun_LachmannShroud_SMG>1</MW2_Gun_LachmannShroud_SMG>
+    <MWII_Gun_LachmannShroud_SMG>1</MWII_Gun_LachmannShroud_SMG>
     <ComponentIndustrial>8</ComponentIndustrial>
   </costList>
 
@@ -5474,7 +5670,7 @@
         <range>30</range>
         <burstShotCount>3</burstShotCount>
         <ticksBetweenBurstShots>3</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_LachmannShroud</soundCast>
+        <soundCast>MWP_Shot_SMGSup</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -5516,7 +5712,7 @@
 
 <!-- Lachmann Shroud CQC -->
   <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_LachmannShroud_CQC_SMG</defName>
+    <defName>MWII_Gun_LachmannShroud_CQC_SMG</defName>
     <label>Lachmann Shroud CQC (MP5SD)</label>
     <description>Featuring an integrated suppression system and a ported barrel, this design reduces muzzle report and projectile velocity to minimize acoustic signature. Its operating system provides smooth recoil and controlled automatic fire, supporting discreet close‑range engagements. CQC stands for Close Quaters Combat. This variant is designed for upclose encounters like room clearing and urban warfare. Sacrifices long range for better short range accuracy.</description>
     <graphicData>
@@ -5553,7 +5749,7 @@
 <smeltable>true</smeltable>
 <costList>
     <Steel>3</Steel>
-    <MW2_Gun_LachmannShroud_SMG>1</MW2_Gun_LachmannShroud_SMG>
+    <MWII_Gun_LachmannShroud_SMG>1</MWII_Gun_LachmannShroud_SMG>
     <ComponentIndustrial>1</ComponentIndustrial>
   </costList>
 
@@ -5566,7 +5762,7 @@
         <range>27</range>
         <burstShotCount>3</burstShotCount>
         <ticksBetweenBurstShots>3</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_LachmannShroud</soundCast>
+        <soundCast>MWP_Shot_SMGSup</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -5608,7 +5804,7 @@
 
 <!-- Lachmann Shroud SF -->
   <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_LachmannShroud_SF_SMG</defName>
+    <defName>MWII_Gun_LachmannShroud_SF_SMG</defName>
     <label>Lachmann Shroud SF (MP5SD)</label>
     <description>Featuring an integrated suppression system and a ported barrel, this design reduces muzzle report and projectile velocity to minimize acoustic signature. Its operating system provides smooth recoil and controlled automatic fire, supporting discreet close‑range engagements. SF stands for Special Forces. This variant is equipped with a supressor and more quality teched gear. Perfect for anyone who needs to be stealthy and efficient.</description>
     <graphicData>
@@ -5645,7 +5841,7 @@
 <smeltable>true</smeltable>
 <costList>
     <Steel>10</Steel>
-    <MW2_Gun_LachmannShroud_SMG>1</MW2_Gun_LachmannShroud_SMG>
+    <MWII_Gun_LachmannShroud_SMG>1</MWII_Gun_LachmannShroud_SMG>
     <ComponentIndustrial>1</ComponentIndustrial>
   </costList>
 
@@ -5658,7 +5854,7 @@
         <range>27</range>
         <burstShotCount>3</burstShotCount>
         <ticksBetweenBurstShots>3</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_LachmannShroud</soundCast>
+        <soundCast>MWP_Shot_SMGSup</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -5699,7 +5895,7 @@
   </ThingDef>		
 <!-- Lachmann Shroud THM -->
  <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_LachmannShroud_THM_SMG</defName>
+    <defName>MWII_Gun_LachmannShroud_THM_SMG</defName>
     <label>Lachmann Shroud THM (MP5SD)</label>
     <description>Featuring an integrated suppression system and a ported barrel, this design reduces muzzle report and projectile velocity to minimize acoustic signature. Its operating system provides smooth recoil and controlled automatic fire, supporting discreet close‑range engagements. THM stands for Thermals. This variant is equipped with a Thermal Scope. Being able to see your target lit up like a Christmas Tree makes target acquisition easier. However, when the target gets closer it becomes harder to see.</description>
     <graphicData>
@@ -5737,7 +5933,7 @@
 <smeltable>true</smeltable>
 <costList>
     <Steel>10</Steel>
-    <MW2_Gun_LachmannShroud_SMG>1</MW2_Gun_LachmannShroud_SMG>
+    <MWII_Gun_LachmannShroud_SMG>1</MWII_Gun_LachmannShroud_SMG>
     <ComponentIndustrial>3</ComponentIndustrial>
   </costList>
 
@@ -5750,7 +5946,7 @@
         <range>25</range>
         <burstShotCount>3</burstShotCount>
         <ticksBetweenBurstShots>3</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_LachmannShroud</soundCast>
+        <soundCast>MWP_Shot_SMGSup</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -5789,5 +5985,2350 @@
     </weaponTags>
 
   </ThingDef>		
+
+                                                                                                         <!-- MW19 2019 -->
+  
+                                                                           <!-- P90, PDSW90 -->
+<ThingDef ParentName="GOGWeaponGun">
+    <defName>MW19_Gun_PDSW90_SMG</defName>
+    <label>PDSW 90 (P90)</label>
+    <description>Built around a lightweight polymer frame and a compact bullpup layout, this weapon uses a top-mounted magazine system that feeds rounds horizontally before chambering. Its streamlined design and high-capacity configuration support controlled automatic fire in confined environments while maintaining low overall weight.</description>
+    <graphicData>
+      <texPath>Things/Weapons/PDSW 90</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1</drawSize>
+    </graphicData>
+    <soundInteract>MWP_Interact_PDSW528</soundInteract>
+	<techLevel>Industrial</techLevel>
+	  <thingCategories>
+    <li>MWP_ThingCategory_SMG_STK</li>
+  </thingCategories>
+    <statBases>
+      <WorkToMake>35500</WorkToMake>
+      <Mass>3</Mass>
+      <AccuracyTouch>0.65</AccuracyTouch>
+      <AccuracyShort>0.6</AccuracyShort>
+      <AccuracyMedium>0.45</AccuracyMedium>
+      <AccuracyLong>0.25</AccuracyLong>
+      <RangedWeapon_Cooldown>0.4</RangedWeapon_Cooldown>
+    </statBases>
+<recipeMaker>
+    <researchPrerequisites>
+	<li>GOG_Research_HVMC</li>
+	<li>GOG_Research_Bullpup</li>
+</researchPrerequisites>
+  <skillRequirements>
+    <Crafting>7</Crafting>
+  </skillRequirements>
+  <recipeUsers Inherit="False">
+    <li>TableMachining</li>
+  </recipeUsers>
+</recipeMaker>
+<smeltable>true</smeltable>
+<costList>
+    <Steel>40</Steel>
+    <ComponentIndustrial>7</ComponentIndustrial>
+  </costList>
+
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+		<hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>GOG_57mm_Bullet</defaultProjectile>
+        <warmupTime>0.6</warmupTime>
+        <range>25</range>
+        <burstShotCount>8</burstShotCount>
+        <ticksBetweenBurstShots>4</ticksBetweenBurstShots>
+        <soundCast>MWP_Shot_SMG</soundCast>
+        <muzzleFlashScale>8</muzzleFlashScale>
+      </li>
+    </verbs>
+
+    <tools>
+      <li>
+        <label>stock</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>6</power>
+        <cooldownTime>1.2</cooldownTime>
+      </li>
+      <li>
+        <label>barrel</label>
+        <capacities>
+          <li>Poke</li>
+        </capacities>
+        <power>7</power>
+        <cooldownTime>1.3</cooldownTime>
+      </li>
+    </tools>
+	<modExtensions>
+			<li Class="MuzzleFlash.MuzzleFlashProps" MayRequire="IssacZhuang.MuzzleFlash">
+				<def>MF_StandardMuzzleFalshThree</def>
+				<drawSize>(0.6,0.6)</drawSize>
+				<offsets>
+					<li>(0.5,0.064)</li>
+				</offsets>
+			</li>
+		</modExtensions>
+
+    <weaponTags>
+      <li>Gun</li>
+      <li>IndustrialGunAdvanced</li>
+	  <li>IndustrialGun</li>
+	  <li>MWPSMG</li>
+	  <li>MWP</li>
+    <li>MWPUSA</li>
+    <li>MWPDEU</li>
+    <li>MWPFRA</li>
+    <li>MWPUK</li>
+    <li>MWPLE</li>
+    <li>MWPINSURGENT</li>
+    <li>MWPNATO</li>
+    <li>MWPNEUTRAL</li>
+    </weaponTags>
+  </ThingDef>
+
+  <!-- PDSW 90 INF -->
+   <ThingDef ParentName="GOGWeaponGun">
+    <defName>MW19_Gun_PDSW90_INF_SMG</defName>
+    <label>PDSW 90 INF (P90)</label>
+    <description>Built around a lightweight polymer frame and a compact bullpup layout, this weapon uses a top-mounted magazine system that feeds rounds horizontally before chambering. Its streamlined design and high-capacity configuration support controlled automatic fire in confined environments while maintaining low overall weight.</description>
+    <graphicData>
+      <texPath>Things/Weapons/Variants/INF/PDSW 90 INF</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1</drawSize>
+    </graphicData>
+    <soundInteract>MWP_Interact_PDSW528</soundInteract>
+	<techLevel>Industrial</techLevel>
+	  <thingCategories>
+    <li>MWP_ThingCategory_SMG_INF</li>
+  </thingCategories>
+    <statBases>
+      <WorkToMake>500</WorkToMake>
+      <Mass>3</Mass>
+      <AccuracyTouch>0.6</AccuracyTouch>
+      <AccuracyShort>0.6</AccuracyShort>
+      <AccuracyMedium>0.65</AccuracyMedium>
+      <AccuracyLong>0.35</AccuracyLong>
+      <RangedWeapon_Cooldown>0.4</RangedWeapon_Cooldown>
+    </statBases>
+<recipeMaker>
+    <researchPrerequisites>
+  <li>GOG_Research_Holographics</li>
+	<li>GOG_Research_HVMC</li>
+	<li>GOG_Research_Bullpup</li>
+</researchPrerequisites>
+  <skillRequirements>
+    <Crafting>7</Crafting>
+  </skillRequirements>
+  <recipeUsers Inherit="False">
+    <li>TableMachining</li>
+    <li>MWP_CraftingTable</li>
+  </recipeUsers>
+</recipeMaker>
+<smeltable>true</smeltable>
+<costList>
+    <Steel>5</Steel>
+    <MW19_Gun_PDSW90_SMG>1</MW19_Gun_PDSW90_SMG>
+    <ComponentIndustrial>1</ComponentIndustrial>
+  </costList>
+
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+		<hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>GOG_57mm_Bullet</defaultProjectile>
+        <warmupTime>0.6</warmupTime>
+        <range>30</range>
+        <burstShotCount>8</burstShotCount>
+        <ticksBetweenBurstShots>4</ticksBetweenBurstShots>
+        <soundCast>MWP_Shot_SMG</soundCast>
+        <muzzleFlashScale>8</muzzleFlashScale>
+      </li>
+    </verbs>
+
+    <tools>
+      <li>
+        <label>stock</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>6</power>
+        <cooldownTime>1.2</cooldownTime>
+      </li>
+      <li>
+        <label>barrel</label>
+        <capacities>
+          <li>Poke</li>
+        </capacities>
+        <power>7</power>
+        <cooldownTime>1.3</cooldownTime>
+      </li>
+    </tools>
+	<modExtensions>
+			<li Class="MuzzleFlash.MuzzleFlashProps" MayRequire="IssacZhuang.MuzzleFlash">
+				<def>MF_StandardMuzzleFalshThree</def>
+				<drawSize>(0.6,0.6)</drawSize>
+				<offsets>
+					<li>(0.5,0.064)</li>
+				</offsets>
+			</li>
+		</modExtensions>
+
+    <weaponTags>
+      <li>Gun</li>
+      <li>IndustrialGunAdvanced</li>
+	  <li>IndustrialGun</li>
+	  <li>MWPSMG</li>
+	  <li>MWP</li>
+    <li>MWPUSA</li>
+    <li>MWPDEU</li>
+    <li>MWPFRA</li>
+    <li>MWPUK</li>
+    <li>MWPNATO</li>
+    <li>MWPNEUTRAL</li>
+    <li>MWPLE</li>
+    <li>MWPINSURGENT</li>
+    </weaponTags>
+  </ThingDef>
+
+    <!-- PDSW 90 CQC -->
+  <ThingDef ParentName="GOGWeaponGun">
+    <defName>MW19_Gun_PDSW90_CQC_SMG</defName>
+    <label>PDSW 90 CQC (P90)</label>
+    <description>Built around a lightweight polymer frame and a compact bullpup layout, this weapon uses a top-mounted magazine system that feeds rounds horizontally before chambering. Its streamlined design and high-capacity configuration support controlled automatic fire in confined environments while maintaining low overall weight.</description>
+    <graphicData>
+      <texPath>Things/Weapons/Variants/CQC/PDSW 90 CQC</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1</drawSize>
+    </graphicData>
+    <soundInteract>MWP_Interact_PDSW528</soundInteract>
+	<techLevel>Industrial</techLevel>
+	  <thingCategories>
+    <li>MWP_ThingCategory_SMG_CQC</li>
+  </thingCategories>
+    <statBases>
+      <WorkToMake>500</WorkToMake>
+      <Mass>3</Mass>
+      <AccuracyTouch>0.75</AccuracyTouch>
+      <AccuracyShort>0.8</AccuracyShort>
+      <AccuracyMedium>0.45</AccuracyMedium>
+      <AccuracyLong>0.15</AccuracyLong>
+      <RangedWeapon_Cooldown>0.4</RangedWeapon_Cooldown>
+    </statBases>
+<recipeMaker>
+    <researchPrerequisites>
+	<li>GOG_Research_Holographics</li>
+	<li>GOG_Research_HVMC</li>
+	<li>GOG_Research_Bullpup</li>
+</researchPrerequisites>
+  <skillRequirements>
+    <Crafting>7</Crafting>
+  </skillRequirements>
+  <recipeUsers Inherit="False">
+    <li>MWP_CraftingTable</li>
+  </recipeUsers>
+</recipeMaker>
+<smeltable>true</smeltable>
+<costList>
+    <Steel>3</Steel>
+    <MW19_Gun_PDSW90_SMG>1</MW19_Gun_PDSW90_SMG>
+    <ComponentIndustrial>1</ComponentIndustrial>
+  </costList>
+
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+		<hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>GOG_57mm_Bullet</defaultProjectile>
+        <warmupTime>0.6</warmupTime>
+        <range>27</range>
+        <burstShotCount>8</burstShotCount>
+        <ticksBetweenBurstShots>4</ticksBetweenBurstShots>
+        <soundCast>MWP_Shot_SMG</soundCast>
+        <muzzleFlashScale>8</muzzleFlashScale>
+      </li>
+    </verbs>
+
+    <tools>
+      <li>
+        <label>stock</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>6</power>
+        <cooldownTime>1.2</cooldownTime>
+      </li>
+      <li>
+        <label>barrel</label>
+        <capacities>
+          <li>Poke</li>
+        </capacities>
+        <power>7</power>
+        <cooldownTime>1.3</cooldownTime>
+      </li>
+    </tools>
+	<modExtensions>
+			<li Class="MuzzleFlash.MuzzleFlashProps" MayRequire="IssacZhuang.MuzzleFlash">
+				<def>MF_StandardMuzzleFalshThree</def>
+				<drawSize>(0.6,0.6)</drawSize>
+				<offsets>
+					<li>(0.5,0.064)</li>
+				</offsets>
+			</li>
+		</modExtensions>
+
+    <weaponTags>
+      <li>Gun</li>
+      <li>IndustrialGunAdvanced</li>
+	  <li>IndustrialGun</li>
+	  <li>MWPSMG</li>
+	  <li>MWP</li>
+    <li>MWPUSA</li>
+    <li>MWPDEU</li>
+    <li>MWPFRA</li>
+    <li>MWPUK</li>
+    <li>MWPLE</li>
+    <li>MWPINSURGENT</li>
+    <li>MWPNATO</li>
+    <li>MWPNEUTRAL</li>
+    </weaponTags>
+  </ThingDef>
+
+  <!-- PDSW 90 SF -->
+  <ThingDef ParentName="GOGWeaponGun">
+    <defName>MW19_Gun_PDSW90_SF_SMG</defName>
+    <label>PDSW 90 SF (P90)</label>
+    <description>Built around a lightweight polymer frame and a compact bullpup layout, this weapon uses a top-mounted magazine system that feeds rounds horizontally before chambering. Its streamlined design and high-capacity configuration support controlled automatic fire in confined environments while maintaining low overall weight.</description>
+    <graphicData>
+      <texPath>Things/Weapons/Variants/SF/PDSW 90 SF</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1</drawSize>
+    </graphicData>
+    <soundInteract>MWP_Interact_PDSW528</soundInteract>
+	<techLevel>Industrial</techLevel>
+	  <thingCategories>
+    <li>MWP_ThingCategory_SMG_SF</li>
+  </thingCategories>
+    <statBases>
+      <WorkToMake>1000</WorkToMake>
+      <Mass>3.1</Mass>
+      <AccuracyTouch>0.85</AccuracyTouch>
+      <AccuracyShort>0.7</AccuracyShort>
+      <AccuracyMedium>0.4</AccuracyMedium>
+      <AccuracyLong>0.1</AccuracyLong>
+      <RangedWeapon_Cooldown>0.4</RangedWeapon_Cooldown>
+    </statBases>
+<recipeMaker>
+    <researchPrerequisites>
+	<li>GOG_Research_QuickSup</li>
+	<li>GOG_Research_HVMC</li>
+	<li>GOG_Research_Bullpup</li>
+</researchPrerequisites>
+  <skillRequirements>
+    <Crafting>7</Crafting>
+  </skillRequirements>
+  <recipeUsers Inherit="False">
+    <li>MWP_CraftingTable</li>
+  </recipeUsers>
+</recipeMaker>
+<smeltable>true</smeltable>
+<costList>
+    <Steel>10</Steel>
+    <MW19_Gun_PDSW90_SMG>1</MW19_Gun_PDSW90_SMG>
+    <ComponentIndustrial>2</ComponentIndustrial>
+  </costList>
+
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+		<hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>GOG_57mm_Bullet</defaultProjectile>
+        <warmupTime>0.6</warmupTime>
+        <range>27</range>
+        <burstShotCount>8</burstShotCount>
+        <ticksBetweenBurstShots>4</ticksBetweenBurstShots>
+        <soundCast>MWP_Shot_SMGSup</soundCast>
+        <muzzleFlashScale>8</muzzleFlashScale>
+      </li>
+    </verbs>
+
+    <tools>
+      <li>
+        <label>stock</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>6</power>
+        <cooldownTime>1.2</cooldownTime>
+      </li>
+      <li>
+        <label>barrel</label>
+        <capacities>
+          <li>Poke</li>
+        </capacities>
+        <power>7</power>
+        <cooldownTime>1.3</cooldownTime>
+      </li>
+    </tools>
+
+    <weaponTags>
+      <li>Gun</li>
+      <li>IndustrialGunAdvanced</li>
+	  <li>IndustrialGun</li>
+	  <li>MWPSMG</li>
+	  <li>MWP</li>
+    <li>MWPUSAStealth</li>
+    <li>MWPDEUStealth</li>
+    <li>MWPFRAStealth</li>
+    <li>MWPUKStealth</li>
+    <li>MWPLEStealth</li>
+    <li>MWPINSURGENTStealth</li>
+    <li>MWPNATOStealth</li>
+    <li>MWPNEUTRALStealth</li>
+    </weaponTags>
+  </ThingDef>
+
+  <!-- PDSW 90 THM -->
+  <ThingDef ParentName="GOGWeaponGun">
+    <defName>MW19_Gun_PDSW90_THM_SMG</defName>
+    <label>PDSW 90 THM (P90)</label>
+    <description>Built around a lightweight polymer frame and a compact bullpup layout, this weapon uses a top-mounted magazine system that feeds rounds horizontally before chambering. Its streamlined design and high-capacity configuration support controlled automatic fire in confined environments while maintaining low overall weight.</description>
+    <graphicData>
+      <texPath>Things/Weapons/Variants/THM/PDSW 90 THM</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1</drawSize>
+    </graphicData>
+    <soundInteract>MWP_Interact_PDSW528</soundInteract>
+	<techLevel>Industrial</techLevel>
+	  <thingCategories>
+    <li>MWP_ThingCategory_SMG_THM</li>
+  </thingCategories>
+    <statBases>
+      <WorkToMake>2000</WorkToMake>
+      <Mass>3.1</Mass>
+      <AccuracyTouch>0.15</AccuracyTouch>
+      <AccuracyShort>0.5</AccuracyShort>
+      <AccuracyMedium>0.75</AccuracyMedium>
+      <AccuracyLong>0.35</AccuracyLong>
+      <RangedWeapon_Cooldown>0.4</RangedWeapon_Cooldown>
+    </statBases>
+<recipeMaker>
+    <researchPrerequisites>
+	<li>GOG_Research_THMScopes</li>
+  <li>GOG_Research_HVMC</li>
+	<li>GOG_Research_Bullpup</li>
+</researchPrerequisites>
+  <skillRequirements>
+    <Crafting>8</Crafting>
+  </skillRequirements>
+  <recipeUsers Inherit="False">
+    <li>MWP_CraftingTable</li>
+  </recipeUsers>
+</recipeMaker>
+<smeltable>true</smeltable>
+<costList>
+    <Steel>10</Steel>
+    <MW19_Gun_PDSW90_SMG>1</MW19_Gun_PDSW90_SMG>
+    <ComponentIndustrial>3</ComponentIndustrial>
+  </costList>
+
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+		<hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>GOG_57mm_Bullet</defaultProjectile>
+        <warmupTime>0.6</warmupTime>
+        <range>28</range>
+        <burstShotCount>8</burstShotCount>
+        <ticksBetweenBurstShots>4</ticksBetweenBurstShots>
+        <soundCast>MWP_Shot_SMG</soundCast>
+        <muzzleFlashScale>8</muzzleFlashScale>
+      </li>
+    </verbs>
+
+    <tools>
+      <li>
+        <label>stock</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>6</power>
+        <cooldownTime>1.2</cooldownTime>
+      </li>
+      <li>
+        <label>barrel</label>
+        <capacities>
+          <li>Poke</li>
+        </capacities>
+        <power>7</power>
+        <cooldownTime>1.3</cooldownTime>
+      </li>
+    </tools>
+	<modExtensions>
+			<li Class="MuzzleFlash.MuzzleFlashProps" MayRequire="IssacZhuang.MuzzleFlash">
+				<def>MF_StandardMuzzleFalshThree</def>
+				<drawSize>(0.6,0.6)</drawSize>
+				<offsets>
+					<li>(0.5,0.064)</li>
+				</offsets>
+			</li>
+		</modExtensions>
+
+    <weaponTags>
+      <li>Gun</li>
+      <li>IndustrialGunAdvanced</li>
+	  <li>IndustrialGun</li>
+	  <li>MWPSMG</li>
+	  <li>MWP</li>
+    <li>MWPUSA</li>
+    <li>MWPDEU</li>
+    <li>MWPFRA</li>
+    <li>MWPUK</li>
+    <li>MWPLE</li>
+    <li>MWPINSURGENT</li>
+    <li>MWPNATO</li>
+    <li>MWPNEUTRAL</li>
+    </weaponTags>
+  </ThingDef>
+
+                                                                             <!-- Striker-45, SMG-45 -->
+		<ThingDef ParentName="GOGWeaponGun">
+    <defName>MW19_Gun_Striker45_SMG</defName>
+    <label>Striker-45 (SMG-45)</label>
+    <description>A compact submachine gun chambered in a heavy pistol cartridge, delivering strong close-range stopping power with controllable recoil. Its lightweight design and high handling speed make it effective in confined environments and rapid engagements.</description>
+    <graphicData>
+      <texPath>Things/Weapons/Striker 45</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1</drawSize>
+    </graphicData>
+    <soundInteract>MWP_Interact_Striker45</soundInteract>
+	<techLevel>Industrial</techLevel>
+	  <thingCategories>
+    <li>MWP_ThingCategory_SMG_STK</li>
+  </thingCategories>
+    <statBases>
+      <WorkToMake>37500</WorkToMake>
+      <Mass>3.4</Mass>
+      <AccuracyTouch>0.6</AccuracyTouch>
+      <AccuracyShort>0.7</AccuracyShort>
+      <AccuracyMedium>0.6</AccuracyMedium>
+      <AccuracyLong>0.25</AccuracyLong>
+      <RangedWeapon_Cooldown>0.4</RangedWeapon_Cooldown>
+    </statBases>
+<recipeMaker>
+    <researchPrerequisites>
+<li>GOG_Research_HVMC</li>
+<li>GOG_Research_PicRails</li>
+</researchPrerequisites>
+  <skillRequirements>
+    <Crafting>7</Crafting>
+  </skillRequirements>
+  <recipeUsers Inherit="False">
+    <li>TableMachining</li>
+  </recipeUsers>
+</recipeMaker>
+<smeltable>true</smeltable>
+<costList>
+    <Steel>30</Steel>
+    <Chemfuel>30</Chemfuel>
+    <ComponentIndustrial>6</ComponentIndustrial>
+  </costList>
+
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+		<hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>GOG_45ACP_Bullet</defaultProjectile>
+        <warmupTime>0.6</warmupTime>
+        <range>24</range>
+        <burstShotCount>6</burstShotCount>
+        <ticksBetweenBurstShots>7</ticksBetweenBurstShots>
+        <soundCast>MWP_Shot_SMG</soundCast>
+        <muzzleFlashScale>8</muzzleFlashScale>
+      </li>
+    </verbs>
+
+    <tools>
+      <li>
+        <label>stock</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>6</power>
+        <cooldownTime>1.2</cooldownTime>
+      </li>
+      <li>
+        <label>barrel</label>
+        <capacities>
+          <li>Poke</li>
+        </capacities>
+        <power>7</power>
+        <cooldownTime>1.3</cooldownTime>
+      </li>
+    </tools>
+	<modExtensions>
+			<li Class="MuzzleFlash.MuzzleFlashProps" MayRequire="IssacZhuang.MuzzleFlash">
+				<def>MF_StandardMuzzleFalshThree</def>
+				<drawSize>(0.6,0.6)</drawSize>
+				<offsets>
+					<li>(0.5,0.064)</li>
+				</offsets>
+			</li>
+		</modExtensions>
+
+    <weaponTags>
+      <li>Gun</li>
+      <li>IndustrialGunAdvanced</li>
+	  <li>IndustrialGun</li>
+	  <li>MWPSMG</li>
+	  <li>MWP</li>
+    <li>MWPUSA</li>
+    <li>MWPNATO</li>
+    <li>MWPLE</li>
+    <li>MWPCIV</li>
+    </weaponTags>
+
+  </ThingDef>			
+
+  <!-- Striker-45 INF -->
+  <ThingDef ParentName="GOGWeaponGun">
+    <defName>MW19_Gun_Striker45_INF_SMG</defName>
+    <label>Striker-45 INF (SMG-45)</label>
+    <description>A compact submachine gun chambered in a heavy pistol cartridge, delivering strong close-range stopping power with controllable recoil. Its lightweight design and high handling speed make it effective in confined environments and rapid engagements.</description>
+    <graphicData>
+      <texPath>Things/Weapons/Variants/INF/Striker 45 INF</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1</drawSize>
+    </graphicData>
+    <soundInteract>MWP_Interact_Striker45</soundInteract>
+	<techLevel>Industrial</techLevel>
+	  <thingCategories>
+    <li>MWP_ThingCategory_SMG_INF</li>
+  </thingCategories>
+    <statBases>
+      <WorkToMake>500</WorkToMake>
+      <Mass>3.4</Mass>
+      <AccuracyTouch>0.55</AccuracyTouch>
+      <AccuracyShort>0.7</AccuracyShort>
+      <AccuracyMedium>0.8</AccuracyMedium>
+      <AccuracyLong>0.35</AccuracyLong>
+      <RangedWeapon_Cooldown>0.4</RangedWeapon_Cooldown>
+    </statBases>
+<recipeMaker>
+    <researchPrerequisites>
+<li>GOG_Research_HVMC</li>
+<li>GOG_Research_Holographics</li>
+</researchPrerequisites>
+  <skillRequirements>
+    <Crafting>7</Crafting>
+  </skillRequirements>
+  <recipeUsers Inherit="False">
+    <li>TableMachining</li>
+    <li>MWP_CraftingTable</li>
+  </recipeUsers>
+</recipeMaker>
+<smeltable>true</smeltable>
+<costList>
+    <Steel>5</Steel>
+    <MW19_Gun_Striker45_SMG>1</MW19_Gun_Striker45_SMG>
+    <ComponentIndustrial>1</ComponentIndustrial>
+  </costList>
+
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+		<hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>GOG_45ACP_Bullet</defaultProjectile>
+        <warmupTime>0.6</warmupTime>
+        <range>29</range>
+        <burstShotCount>6</burstShotCount>
+        <ticksBetweenBurstShots>7</ticksBetweenBurstShots>
+        <soundCast>MWP_Shot_SMG</soundCast>
+        <muzzleFlashScale>8</muzzleFlashScale>
+      </li>
+    </verbs>
+
+    <tools>
+      <li>
+        <label>stock</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>6</power>
+        <cooldownTime>1.2</cooldownTime>
+      </li>
+      <li>
+        <label>barrel</label>
+        <capacities>
+          <li>Poke</li>
+        </capacities>
+        <power>7</power>
+        <cooldownTime>1.3</cooldownTime>
+      </li>
+    </tools>
+	<modExtensions>
+			<li Class="MuzzleFlash.MuzzleFlashProps" MayRequire="IssacZhuang.MuzzleFlash">
+				<def>MF_StandardMuzzleFalshThree</def>
+				<drawSize>(0.6,0.6)</drawSize>
+				<offsets>
+					<li>(0.5,0.064)</li>
+				</offsets>
+			</li>
+		</modExtensions>
+
+    <weaponTags>
+      <li>Gun</li>
+      <li>IndustrialGunAdvanced</li>
+	  <li>IndustrialGun</li>
+	  <li>MWPSMG</li>
+	  <li>MWP</li>
+    <li>MWPUSA</li>
+    <li>MWPNATO</li>
+    <li>MWPLE</li>
+    <li>MWPCIV</li>
+    </weaponTags>
+
+  </ThingDef>		
+
+  <!-- Striker-45 CQC -->
+  <ThingDef ParentName="GOGWeaponGun">
+    <defName>MW19_Gun_Striker45_CQC_SMG</defName>
+    <label>Striker-45 CQC (SMG-45)</label>
+    <description>A compact submachine gun chambered in a heavy pistol cartridge, delivering strong close-range stopping power with controllable recoil. Its lightweight design and high handling speed make it effective in confined environments and rapid engagements.</description>
+    <graphicData>
+      <texPath>Things/Weapons/Variants/CQC/Striker 45 CQC</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1</drawSize>
+    </graphicData>
+    <soundInteract>MWP_Interact_Striker45</soundInteract>
+	<techLevel>Industrial</techLevel>
+	  <thingCategories>
+    <li>MWP_ThingCategory_SMG_CQC</li>
+  </thingCategories>
+    <statBases>
+      <WorkToMake>500</WorkToMake>
+      <Mass>3.4</Mass>
+      <AccuracyTouch>0.7</AccuracyTouch>
+      <AccuracyShort>0.9</AccuracyShort>
+      <AccuracyMedium>0.6</AccuracyMedium>
+      <AccuracyLong>0.15</AccuracyLong>
+      <RangedWeapon_Cooldown>0.4</RangedWeapon_Cooldown>
+    </statBases>
+<recipeMaker>
+    <researchPrerequisites>
+<li>GOG_Research_HVMC</li>
+<li>GOG_Research_Holographics</li>
+</researchPrerequisites>
+  <skillRequirements>
+    <Crafting>7</Crafting>
+  </skillRequirements>
+  <recipeUsers Inherit="False">
+    <li>MWP_CraftingTable</li>
+  </recipeUsers>
+</recipeMaker>
+<smeltable>true</smeltable>
+<costList>
+    <Steel>3</Steel>
+    <MW19_Gun_Striker45_SMG>1</MW19_Gun_Striker45_SMG>
+    <ComponentIndustrial>1</ComponentIndustrial>
+  </costList>
+
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+		<hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>GOG_45ACP_Bullet</defaultProjectile>
+        <warmupTime>0.6</warmupTime>
+        <range>26</range>
+        <burstShotCount>6</burstShotCount>
+        <ticksBetweenBurstShots>7</ticksBetweenBurstShots>
+        <soundCast>MWP_Shot_SMG</soundCast>
+        <muzzleFlashScale>8</muzzleFlashScale>
+      </li>
+    </verbs>
+
+    <tools>
+      <li>
+        <label>stock</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>6</power>
+        <cooldownTime>1.2</cooldownTime>
+      </li>
+      <li>
+        <label>barrel</label>
+        <capacities>
+          <li>Poke</li>
+        </capacities>
+        <power>7</power>
+        <cooldownTime>1.3</cooldownTime>
+      </li>
+    </tools>
+	<modExtensions>
+			<li Class="MuzzleFlash.MuzzleFlashProps" MayRequire="IssacZhuang.MuzzleFlash">
+				<def>MF_StandardMuzzleFalshThree</def>
+				<drawSize>(0.6,0.6)</drawSize>
+				<offsets>
+					<li>(0.5,0.064)</li>
+				</offsets>
+			</li>
+		</modExtensions>
+
+    <weaponTags>
+      <li>Gun</li>
+      <li>IndustrialGunAdvanced</li>
+	  <li>IndustrialGun</li>
+	  <li>MWPSMG</li>
+	  <li>MWP</li>
+    <li>MWPUSA</li>
+    <li>MWPNATO</li>
+    <li>MWPLE</li>
+    <li>MWPCIV</li>
+    </weaponTags>
+
+  </ThingDef>		
+
+  <!-- Striker-45 SF -->
+  <ThingDef ParentName="GOGWeaponGun">
+    <defName>MW19_Gun_Striker45_SF_SMG</defName>
+    <label>Striker-45 SF (SMG-45)</label>
+    <description>A compact submachine gun chambered in a heavy pistol cartridge, delivering strong close-range stopping power with controllable recoil. Its lightweight design and high handling speed make it effective in confined environments and rapid engagements.</description>
+    <graphicData>
+      <texPath>Things/Weapons/Variants/SF/Striker 45 SF</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1</drawSize>
+    </graphicData>
+    <soundInteract>MWP_Interact_Striker45</soundInteract>
+	<techLevel>Industrial</techLevel>
+	  <thingCategories>
+    <li>MWP_ThingCategory_SMG_SF</li>
+  </thingCategories>
+    <statBases>
+      <WorkToMake>1000</WorkToMake>
+      <Mass>3.5</Mass>
+      <AccuracyTouch>0.8</AccuracyTouch>
+      <AccuracyShort>0.8</AccuracyShort>
+      <AccuracyMedium>0.55</AccuracyMedium>
+      <AccuracyLong>0.1</AccuracyLong>
+      <RangedWeapon_Cooldown>0.4</RangedWeapon_Cooldown>
+    </statBases>
+<recipeMaker>
+    <researchPrerequisites>
+<li>GOG_Research_HVMC</li>
+<li>GOG_Research_QuickSup</li>
+</researchPrerequisites>
+  <skillRequirements>
+    <Crafting>7</Crafting>
+  </skillRequirements>
+  <recipeUsers Inherit="False">
+    <li>MWP_CraftingTable</li>
+  </recipeUsers>
+</recipeMaker>
+<smeltable>true</smeltable>
+<costList>
+    <Steel>10</Steel>
+    <MW19_Gun_Striker45_SMG>1</MW19_Gun_Striker45_SMG>
+    <ComponentIndustrial>2</ComponentIndustrial>
+  </costList>
+
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+		<hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>GOG_45ACP_Bullet</defaultProjectile>
+        <warmupTime>0.6</warmupTime>
+        <range>26</range>
+        <burstShotCount>6</burstShotCount>
+        <ticksBetweenBurstShots>7</ticksBetweenBurstShots>
+        <soundCast>MWP_Shot_SMGSup</soundCast>
+        <muzzleFlashScale>8</muzzleFlashScale>
+      </li>
+    </verbs>
+
+    <tools>
+      <li>
+        <label>stock</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>6</power>
+        <cooldownTime>1.2</cooldownTime>
+      </li>
+      <li>
+        <label>barrel</label>
+        <capacities>
+          <li>Poke</li>
+        </capacities>
+        <power>7</power>
+        <cooldownTime>1.3</cooldownTime>
+      </li>
+    </tools>
+
+
+    <weaponTags>
+      <li>Gun</li>
+      <li>IndustrialGunAdvanced</li>
+	  <li>IndustrialGun</li>
+	  <li>MWPSMG</li>
+	  <li>MWP</li>
+    <li>MWPUSAStealth</li>
+    <li>MWPNATOStealth</li>
+    <li>MWPLEStealth</li>
+    <li>MWPCIVStealth</li>
+    </weaponTags>
+
+  </ThingDef>	
+  
+  <!-- Striker-45 THM -->
+  <ThingDef ParentName="GOGWeaponGun">
+    <defName>MW19_Gun_Striker45_THM_SMG</defName>
+    <label>Striker-45 THM (SMG-45)</label>
+    <description>A compact submachine gun chambered in a heavy pistol cartridge, delivering strong close-range stopping power with controllable recoil. Its lightweight design and high handling speed make it effective in confined environments and rapid engagements.</description>
+    <graphicData>
+      <texPath>Things/Weapons/Variants/THM/Striker45 THM</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1</drawSize>
+    </graphicData>
+    <soundInteract>MWP_Interact_Striker45</soundInteract>
+	<techLevel>Industrial</techLevel>
+	  <thingCategories>
+    <li>MWP_ThingCategory_SMG_THM</li>
+  </thingCategories>
+    <statBases>
+      <WorkToMake>2000</WorkToMake>
+      <Mass>3.5</Mass>
+      <AccuracyTouch>0.1</AccuracyTouch>
+      <AccuracyShort>0.6</AccuracyShort>
+      <AccuracyMedium>0.9</AccuracyMedium>
+      <AccuracyLong>0.35</AccuracyLong>
+      <RangedWeapon_Cooldown>0.4</RangedWeapon_Cooldown>
+    </statBases>
+<recipeMaker>
+    <researchPrerequisites>
+<li>GOG_Research_HVMC</li>
+<li>GOG_Research_THMScopes</li>
+</researchPrerequisites>
+  <skillRequirements>
+    <Crafting>8</Crafting>
+  </skillRequirements>
+  <recipeUsers Inherit="False">
+    <li>MWP_CraftingTable</li>
+  </recipeUsers>
+</recipeMaker>
+<smeltable>true</smeltable>
+<costList>
+    <Steel>10</Steel>
+    <MW19_Gun_Striker45_SMG>1</MW19_Gun_Striker45_SMG>
+    <ComponentIndustrial>3</ComponentIndustrial>
+  </costList>
+
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+		<hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>GOG_45ACP_Bullet</defaultProjectile>
+        <warmupTime>0.6</warmupTime>
+        <range>27</range>
+        <burstShotCount>6</burstShotCount>
+        <ticksBetweenBurstShots>7</ticksBetweenBurstShots>
+        <soundCast>MWP_Shot_SMG</soundCast>
+        <muzzleFlashScale>8</muzzleFlashScale>
+      </li>
+    </verbs>
+
+    <tools>
+      <li>
+        <label>stock</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>6</power>
+        <cooldownTime>1.2</cooldownTime>
+      </li>
+      <li>
+        <label>barrel</label>
+        <capacities>
+          <li>Poke</li>
+        </capacities>
+        <power>7</power>
+        <cooldownTime>1.3</cooldownTime>
+      </li>
+    </tools>
+	<modExtensions>
+			<li Class="MuzzleFlash.MuzzleFlashProps" MayRequire="IssacZhuang.MuzzleFlash">
+				<def>MF_StandardMuzzleFalshThree</def>
+				<drawSize>(0.6,0.6)</drawSize>
+				<offsets>
+					<li>(0.5,0.064)</li>
+				</offsets>
+			</li>
+		</modExtensions>
+
+    <weaponTags>
+      <li>Gun</li>
+      <li>IndustrialGunAdvanced</li>
+	  <li>IndustrialGun</li>
+	  <li>MWPSMG</li>
+	  <li>MWP</li>
+    <li>MWPUSA</li>
+    <li>MWPNATO</li>
+    <li>MWPLE</li>
+    <li>MWPCIV</li>
+    </weaponTags>
+
+  </ThingDef>		
+
+ 
+                                                                               <!-- M4 9MM -->
+  <ThingDef ParentName="GOGWeaponGun">
+    <defName>MW19_Gun_M49MM_SMG</defName>
+    <label>M4 9MM</label>
+    <description>A compact carbine variant chambered in a pistol cartridge, built for controllable recoil and rapid handling in close-quarters combat. Its familiar platform and lightweight design make it easy to operate while maintaining high mobility in confined environments.</description>
+    <graphicData>
+      <texPath>Things/Weapons/M4 9MM</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1</drawSize>
+    </graphicData>
+    <soundInteract>MWP_Interact_M4A1</soundInteract>
+	<techLevel>Industrial</techLevel>
+	  <thingCategories>
+    <li>MWP_ThingCategory_SMG_STK</li>
+  </thingCategories>
+    <statBases>
+      <WorkToMake>39000</WorkToMake>
+      <Mass>3.4</Mass>
+      <AccuracyTouch>0.55</AccuracyTouch>
+      <AccuracyShort>0.7</AccuracyShort>
+      <AccuracyMedium>0.6</AccuracyMedium>
+      <AccuracyLong>0.3</AccuracyLong>
+      <RangedWeapon_Cooldown>0.6</RangedWeapon_Cooldown>
+    </statBases>
+<recipeMaker>
+    <researchPrerequisites>
+	<li>GOG_Research_PicRails</li>
+  <li>GOG_Research_HVMC</li>
+</researchPrerequisites>
+  <skillRequirements>
+    <Crafting>7</Crafting>
+  </skillRequirements>
+  <recipeUsers Inherit="False">
+    <li>TableMachining</li>
+  </recipeUsers>
+</recipeMaker>
+<smeltable>true</smeltable>
+<costList>
+    <Steel>25</Steel>
+    <ComponentIndustrial>6</ComponentIndustrial>
+    <Chemfuel>30</Chemfuel>
+  </costList>
+
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+		<hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>GOG_9mm_Bullet</defaultProjectile>
+        <warmupTime>0.6</warmupTime>
+        <range>24</range>
+        <burstShotCount>8</burstShotCount>
+        <ticksBetweenBurstShots>5</ticksBetweenBurstShots>
+        <soundCast>MWP_Shot_ARStyle</soundCast>
+        <muzzleFlashScale>8</muzzleFlashScale>
+      </li>
+    </verbs>
+
+    <tools>
+      <li>
+        <label>stock</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>6</power>
+        <cooldownTime>1.2</cooldownTime>
+      </li>
+      <li>
+        <label>barrel</label>
+        <capacities>
+          <li>Poke</li>
+        </capacities>
+        <power>7</power>
+        <cooldownTime>1.3</cooldownTime>
+      </li>
+    </tools>
+	<modExtensions>
+			<li Class="MuzzleFlash.MuzzleFlashProps" MayRequire="IssacZhuang.MuzzleFlash">
+				<def>MF_StandardMuzzleFalshTwo</def>
+				<drawSize>(0.6,0.6)</drawSize>
+				<offsets>
+					<li>(0.5,0.064)</li>
+				</offsets>
+			</li>
+		</modExtensions>
+
+    <weaponTags>
+      <li>Gun</li>
+      <li>IndustrialGunAdvanced</li>
+	  <li>IndustrialGun</li>
+	  <li>MWPAR</li>
+	  <li>MWP</li>
+    <li>MWPUSA</li>
+    <li>MWPNATO</li>
+    <li>MWPLE</li>
+    </weaponTags>
+
+  </ThingDef>
+
+   <!-- M4 9MM INF -->
+
+  <ThingDef ParentName="GOGWeaponGun">
+    <defName>MW19_Gun_M49MM_INF_SMG</defName>
+    <label>M4 9MM INF</label>
+    <description>A compact carbine variant chambered in a pistol cartridge, built for controllable recoil and rapid handling in close-quarters combat. Its familiar platform and lightweight design make it easy to operate while maintaining high mobility in confined environments.</description>
+    <graphicData>
+      <texPath>Things/Weapons/Variants/INF/M4 9MM INF</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1</drawSize>
+    </graphicData>
+    <soundInteract>MWP_Interact_M4A1</soundInteract>
+	<techLevel>Industrial</techLevel>
+	  <thingCategories>
+    <li>MWP_ThingCategory_SMG_INF</li>
+  </thingCategories>
+    <statBases>
+      <WorkToMake>500</WorkToMake>
+      <Mass>3.4</Mass>
+      <AccuracyTouch>0.5</AccuracyTouch>
+      <AccuracyShort>0.7</AccuracyShort>
+      <AccuracyMedium>0.8</AccuracyMedium>
+      <AccuracyLong>0.4</AccuracyLong>
+      <RangedWeapon_Cooldown>0.6</RangedWeapon_Cooldown>
+    </statBases>
+<recipeMaker>
+    <researchPrerequisites>
+	<li>GOG_Research_Holographics</li>
+  <li>GOG_Research_HVMC</li>
+</researchPrerequisites>
+  <skillRequirements>
+    <Crafting>7</Crafting>
+  </skillRequirements>
+  <recipeUsers Inherit="False">
+    <li>TableMachining</li>
+    <li>MWP_CraftingTable</li>
+  </recipeUsers>
+</recipeMaker>
+<smeltable>true</smeltable>
+<costList>
+    <Steel>5</Steel>
+    <MW19_Gun_M49MM_SMG>1</MW19_Gun_M49MM_SMG>
+    <ComponentIndustrial>1</ComponentIndustrial>
+  </costList>
+
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+		<hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>GOG_9mm_Bullet</defaultProjectile>
+        <warmupTime>0.8</warmupTime>
+        <range>29</range>
+        <burstShotCount>8</burstShotCount>
+        <ticksBetweenBurstShots>5</ticksBetweenBurstShots>
+        <soundCast>MWP_Shot_ARStyle</soundCast>
+        <muzzleFlashScale>8</muzzleFlashScale>
+      </li>
+    </verbs>
+
+    <tools>
+      <li>
+        <label>stock</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>6</power>
+        <cooldownTime>1.2</cooldownTime>
+      </li>
+      <li>
+        <label>barrel</label>
+        <capacities>
+          <li>Poke</li>
+        </capacities>
+        <power>7</power>
+        <cooldownTime>1.3</cooldownTime>
+      </li>
+    </tools>
+	<modExtensions>
+			<li Class="MuzzleFlash.MuzzleFlashProps" MayRequire="IssacZhuang.MuzzleFlash">
+				<def>MF_StandardMuzzleFalshTwo</def>
+				<drawSize>(0.6,0.6)</drawSize>
+				<offsets>
+					<li>(0.5,0.064)</li>
+				</offsets>
+			</li>
+		</modExtensions>
+
+    <weaponTags>
+      <li>Gun</li>
+      <li>IndustrialGunAdvanced</li>
+	  <li>IndustrialGun</li>
+	  <li>MWPAR</li>
+	  <li>MWP</li>
+    <li>MWPUSA</li>
+    <li>MWPNATO</li>
+    <li>MWPLE</li>
+    </weaponTags>
+
+  </ThingDef>
+
+    <!-- M4 9MM CQC -->
+
+  <ThingDef ParentName="GOGWeaponGun">
+    <defName>MW19_Gun_M49MM_CQC_SMG</defName>
+    <label>M4 9MM CQC</label>
+    <description>A compact carbine variant chambered in a pistol cartridge, built for controllable recoil and rapid handling in close-quarters combat. Its familiar platform and lightweight design make it easy to operate while maintaining high mobility in confined environments.</description>
+    <graphicData>
+      <texPath>Things/Weapons/Variants/CQC/M4 9MM CQC</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1</drawSize>
+    </graphicData>
+    <soundInteract>MWP_Interact_M4A1</soundInteract>
+	<techLevel>Industrial</techLevel>
+	  <thingCategories>
+    <li>MWP_ThingCategory_SMG_CQC</li>
+  </thingCategories>
+    <statBases>
+      <WorkToMake>500</WorkToMake>
+      <Mass>3.4</Mass>
+      <AccuracyTouch>0.65</AccuracyTouch>
+      <AccuracyShort>0.9</AccuracyShort>
+      <AccuracyMedium>0.6</AccuracyMedium>
+      <AccuracyLong>0.2</AccuracyLong>
+      <RangedWeapon_Cooldown>0.6</RangedWeapon_Cooldown>
+    </statBases>
+<recipeMaker>
+    <researchPrerequisites>
+	<li>GOG_Research_Holographics</li>
+  <li>GOG_Research_HVMC</li>
+</researchPrerequisites>
+  <skillRequirements>
+    <Crafting>7</Crafting>
+  </skillRequirements>
+  <recipeUsers Inherit="False">
+    <li>MWP_CraftingTable</li>
+  </recipeUsers>
+</recipeMaker>
+<smeltable>true</smeltable>
+<costList>
+    <Steel>3</Steel>
+    <MW19_Gun_M49MM_SMG>1</MW19_Gun_M49MM_SMG>
+    <ComponentIndustrial>1</ComponentIndustrial>
+  </costList>
+
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+		<hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>GOG_9mm_Bullet</defaultProjectile>
+        <warmupTime>0.8</warmupTime>
+        <range>26</range>
+        <burstShotCount>8</burstShotCount>
+        <ticksBetweenBurstShots>5</ticksBetweenBurstShots>
+        <soundCast>MWP_Shot_ARStyle</soundCast>
+        <muzzleFlashScale>8</muzzleFlashScale>
+      </li>
+    </verbs>
+
+    <tools>
+      <li>
+        <label>stock</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>6</power>
+        <cooldownTime>1.2</cooldownTime>
+      </li>
+      <li>
+        <label>barrel</label>
+        <capacities>
+          <li>Poke</li>
+        </capacities>
+        <power>7</power>
+        <cooldownTime>1.3</cooldownTime>
+      </li>
+    </tools>
+	<modExtensions>
+			<li Class="MuzzleFlash.MuzzleFlashProps" MayRequire="IssacZhuang.MuzzleFlash">
+				<def>MF_StandardMuzzleFalshTwo</def>
+				<drawSize>(0.6,0.6)</drawSize>
+				<offsets>
+					<li>(0.5,0.064)</li>
+				</offsets>
+			</li>
+		</modExtensions>
+
+    <weaponTags>
+      <li>Gun</li>
+      <li>IndustrialGunAdvanced</li>
+	  <li>IndustrialGun</li>
+	  <li>MWPAR</li>
+	  <li>MWP</li>
+    <li>MWPUSA</li>
+    <li>MWPNATO</li>
+    <li>MWPLE</li>
+    </weaponTags>
+
+  </ThingDef>
+
+    <!-- M4 9MM SF -->
+
+  <ThingDef ParentName="GOGWeaponGun">
+    <defName>MW19_Gun_M49MM_SF_SMG</defName>
+    <label>M4 9MM SF</label>
+    <description>A compact carbine variant chambered in a pistol cartridge, built for controllable recoil and rapid handling in close-quarters combat. Its familiar platform and lightweight design make it easy to operate while maintaining high mobility in confined environments.</description>
+    <graphicData>
+      <texPath>Things/Weapons/Variants/SF/M4 9MM SF</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1</drawSize>
+    </graphicData>
+    <soundInteract>MWP_Interact_M4A1</soundInteract>
+	<techLevel>Industrial</techLevel>
+	  <thingCategories>
+    <li>MWP_ThingCategory_SMG_SF</li>
+  </thingCategories>
+    <statBases>
+      <WorkToMake>1000</WorkToMake>
+      <Mass>3.5</Mass>
+      <AccuracyTouch>0.75</AccuracyTouch>
+      <AccuracyShort>0.8</AccuracyShort>
+      <AccuracyMedium>0.55</AccuracyMedium>
+      <AccuracyLong>0.1</AccuracyLong>
+      <RangedWeapon_Cooldown>0.6</RangedWeapon_Cooldown>
+    </statBases>
+<recipeMaker>
+    <researchPrerequisites>
+	<li>GOG_Research_QuickSup</li>
+  <li>GOG_Research_HVMC</li>
+</researchPrerequisites>
+  <skillRequirements>
+    <Crafting>7</Crafting>
+  </skillRequirements>
+  <recipeUsers Inherit="False">
+    <li>MWP_CraftingTable</li>
+  </recipeUsers>
+</recipeMaker>
+<smeltable>true</smeltable>
+<costList>
+    <Steel>10</Steel>
+    <MW19_Gun_M49MM_SMG>1</MW19_Gun_M49MM_SMG>
+    <ComponentIndustrial>2</ComponentIndustrial>
+  </costList>
+
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+		<hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>GOG_9mm_Bullet</defaultProjectile>
+        <warmupTime>0.8</warmupTime>
+        <range>26</range>
+        <burstShotCount>8</burstShotCount>
+        <ticksBetweenBurstShots>5</ticksBetweenBurstShots>
+        <soundCast>MWP_Shot_ARStyleSup</soundCast>
+        <muzzleFlashScale>8</muzzleFlashScale>
+      </li>
+    </verbs>
+
+    <tools>
+      <li>
+        <label>stock</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>6</power>
+        <cooldownTime>1.2</cooldownTime>
+      </li>
+      <li>
+        <label>barrel</label>
+        <capacities>
+          <li>Poke</li>
+        </capacities>
+        <power>7</power>
+        <cooldownTime>1.3</cooldownTime>
+      </li>
+    </tools>
+
+    <weaponTags>
+      <li>Gun</li>
+      <li>IndustrialGunAdvanced</li>
+	  <li>IndustrialGun</li>
+	  <li>MWPAR</li>
+	  <li>MWP</li>
+    <li>MWPUSAStealth</li>
+    <li>MWPNATOStealth</li>
+    <li>MWPLEStealth</li>
+    </weaponTags>
+
+  </ThingDef>
+
+    <!-- M4 9MM THM -->
+
+  <ThingDef ParentName="GOGWeaponGun">
+    <defName>MW19_Gun_M49MM_THM_SMG</defName>
+    <label>M4 9MM THM</label>
+    <description>A compact carbine variant chambered in a pistol cartridge, built for controllable recoil and rapid handling in close-quarters combat. Its familiar platform and lightweight design make it easy to operate while maintaining high mobility in confined environments.</description>
+    <graphicData>
+      <texPath>Things/Weapons/Variants/THM/M4 9MM THM</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1</drawSize>
+    </graphicData>
+    <soundInteract>MWP_Interact_M4A1</soundInteract>
+	<techLevel>Industrial</techLevel>
+	  <thingCategories>
+    <li>MWP_ThingCategory_SMG_THM</li>
+  </thingCategories>
+    <statBases>
+      <WorkToMake>2000</WorkToMake>
+      <Mass>3.5</Mass>
+      <AccuracyTouch>0.15</AccuracyTouch>
+      <AccuracyShort>0.6</AccuracyShort>
+      <AccuracyMedium>0.9</AccuracyMedium>
+      <AccuracyLong>0.4</AccuracyLong>
+      <RangedWeapon_Cooldown>0.6</RangedWeapon_Cooldown>
+    </statBases>
+<recipeMaker>
+    <researchPrerequisites>
+	<li>GOG_Research_THMScopes</li>
+  <li>GOG_Research_HVMC</li>
+</researchPrerequisites>
+  <skillRequirements>
+    <Crafting>7</Crafting>
+  </skillRequirements>
+  <recipeUsers Inherit="False">
+    <li>MWP_CraftingTable</li>
+  </recipeUsers>
+</recipeMaker>
+<smeltable>true</smeltable>
+<costList>
+    <Steel>10</Steel>
+    <MW19_Gun_M49MM_SMG>1</MW19_Gun_M49MM_SMG>
+    <ComponentIndustrial>3</ComponentIndustrial>
+  </costList>
+
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+		<hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>GOG_9mm_Bullet</defaultProjectile>
+        <warmupTime>0.8</warmupTime>
+        <range>27</range>
+        <burstShotCount>8</burstShotCount>
+        <ticksBetweenBurstShots>5</ticksBetweenBurstShots>
+        <soundCast>MWP_Shot_ARStyle</soundCast>
+        <muzzleFlashScale>8</muzzleFlashScale>
+      </li>
+    </verbs>
+
+    <tools>
+      <li>
+        <label>stock</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>6</power>
+        <cooldownTime>1.2</cooldownTime>
+      </li>
+      <li>
+        <label>barrel</label>
+        <capacities>
+          <li>Poke</li>
+        </capacities>
+        <power>7</power>
+        <cooldownTime>1.3</cooldownTime>
+      </li>
+    </tools>
+	<modExtensions>
+			<li Class="MuzzleFlash.MuzzleFlashProps" MayRequire="IssacZhuang.MuzzleFlash">
+				<def>MF_StandardMuzzleFalshTwo</def>
+				<drawSize>(0.6,0.6)</drawSize>
+				<offsets>
+					<li>(0.5,0.064)</li>
+				</offsets>
+			</li>
+		</modExtensions>
+
+    <weaponTags>
+      <li>Gun</li>
+      <li>IndustrialGunAdvanced</li>
+	  <li>IndustrialGun</li>
+	  <li>MWPAR</li>
+	  <li>MWP</li>
+    <li>MWPUSA</li>
+    <li>MWPNATO</li>
+    <li>MWPLE</li>
+    </weaponTags>
+
+  </ThingDef>
+  
+                                                                       <!-- L22A2, SA22 -->
+<ThingDef ParentName="GOGWeaponGun">
+    <defName>MW19_Gun_SA22_SMG</defName>
+    <label>SA22 (L22A2)</label>
+    <description>A compact carbine variant derived from a bullpup service rifle, retaining its stable firing characteristics while offering improved maneuverability in close environments. It trades some effective range for reduced length and faster handling, making it better suited for confined combat situations.</description>
+    <graphicData>
+      <texPath>Things/Weapons/SA22</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1</drawSize>
+    </graphicData>
+    <soundInteract>MWP_Interact_SA80</soundInteract>
+	<techLevel>Industrial</techLevel>
+	  <thingCategories>
+    <li>MWP_ThingCategory_SMG_STK</li>
+  </thingCategories>
+    <statBases>
+      <WorkToMake>42000</WorkToMake>
+      <Mass>3.8</Mass>
+      <AccuracyTouch>0.75</AccuracyTouch>
+      <AccuracyShort>0.6</AccuracyShort>
+      <AccuracyMedium>0.4</AccuracyMedium>
+      <AccuracyLong>0.2</AccuracyLong>
+      <RangedWeapon_Cooldown>0.6</RangedWeapon_Cooldown>
+    </statBases>
+<recipeMaker>
+    <researchPrerequisites>
+	<li>GOG_Research_PicRails</li>
+  <li>GOG_Research_HVMC</li>
+  <li>GOG_Research_Bullpup</li>
+</researchPrerequisites>
+  <skillRequirements>
+    <Crafting>7</Crafting>
+  </skillRequirements>
+  <recipeUsers Inherit="False">
+    <li>TableMachining</li>
+  </recipeUsers>
+</recipeMaker>
+<smeltable>true</smeltable>
+<costList>
+    <Steel>30</Steel>
+    <Chemfuel>10</Chemfuel>
+    <ComponentIndustrial>7</ComponentIndustrial>
+  </costList>
+
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+		<hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>GOG_556x45_Bullet</defaultProjectile>
+        <warmupTime>0.8</warmupTime>
+        <range>25</range>
+        <burstShotCount>6</burstShotCount>
+        <ticksBetweenBurstShots>8</ticksBetweenBurstShots>
+        <soundCast>MWP_Shot_ARStyle</soundCast>
+        <muzzleFlashScale>8</muzzleFlashScale>
+      </li>
+    </verbs>
+
+    <tools>
+      <li>
+        <label>stock</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>6</power>
+        <cooldownTime>1.2</cooldownTime>
+      </li>
+      <li>
+        <label>barrel</label>
+        <capacities>
+          <li>Poke</li>
+        </capacities>
+        <power>7</power>
+        <cooldownTime>1.3</cooldownTime>
+      </li>
+    </tools>
+	<modExtensions>
+			<li Class="MuzzleFlash.MuzzleFlashProps" MayRequire="IssacZhuang.MuzzleFlash">
+				<def>MF_StandardMuzzleFalshTwo</def>
+				<drawSize>(0.6,0.6)</drawSize>
+				<offsets>
+					<li>(0.508,0.06)</li>
+				</offsets>
+			</li>
+		</modExtensions>
+
+    <weaponTags>
+      <li>Gun</li>
+      <li>IndustrialGunAdvanced</li>
+	  <li>IndustrialGun</li>
+	  <li>MWPAR</li>
+	  <li>MWP</li>
+    <li>MWPUK</li>
+
+    </weaponTags>
+
+  </ThingDef>    
+     <!-- SA22 INF-->
+      <ThingDef ParentName="GOGWeaponGun">
+    <defName>MW19_Gun_SA22_INF_SMG</defName>
+    <label>SA22 INF (L22A2)</label>
+    <description>A compact carbine variant derived from a bullpup service rifle, retaining its stable firing characteristics while offering improved maneuverability in close environments. It trades some effective range for reduced length and faster handling, making it better suited for confined combat situations.</description>
+    <graphicData>
+      <texPath>Things/Weapons/Variants/INF/SA22 INF</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1</drawSize>
+    </graphicData>
+    <soundInteract>MWP_Interact_SA80</soundInteract>
+	<techLevel>Industrial</techLevel>
+	  <thingCategories>
+    <li>MWP_ThingCategory_SMG_INF</li>
+  </thingCategories>
+    <statBases>
+      <WorkToMake>500</WorkToMake>
+      <Mass>3.8</Mass>
+      <AccuracyTouch>0.7</AccuracyTouch>
+      <AccuracyShort>0.6</AccuracyShort>
+      <AccuracyMedium>0.6</AccuracyMedium>
+      <AccuracyLong>0.3</AccuracyLong>
+      <RangedWeapon_Cooldown>0.6</RangedWeapon_Cooldown>
+    </statBases>
+<recipeMaker>
+    <researchPrerequisites>
+	<li>GOG_Research_Holographics</li>
+  <li>GOG_Research_HVMC</li>
+  <li>GOG_Research_Bullpup</li>
+</researchPrerequisites>
+  <skillRequirements>
+    <Crafting>7</Crafting>
+  </skillRequirements>
+  <recipeUsers Inherit="False">
+    <li>TableMachining</li>
+    <li>MWP_CraftingTable</li>
+  </recipeUsers>
+</recipeMaker>
+<smeltable>true</smeltable>
+<costList>
+    <Steel>5</Steel>
+    <MW19_Gun_SA22_SMG>1</MW19_Gun_SA22_SMG>
+    <ComponentIndustrial>1</ComponentIndustrial>
+  </costList>
+
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+		<hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>GOG_556x45_Bullet</defaultProjectile>
+        <warmupTime>0.8</warmupTime>
+        <range>30</range>
+        <burstShotCount>6</burstShotCount>
+        <ticksBetweenBurstShots>8</ticksBetweenBurstShots>
+        <soundCast>MWP_Shot_ARStyle</soundCast>
+        <muzzleFlashScale>8</muzzleFlashScale>
+      </li>
+    </verbs>
+
+    <tools>
+      <li>
+        <label>stock</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>6</power>
+        <cooldownTime>1.2</cooldownTime>
+      </li>
+      <li>
+        <label>barrel</label>
+        <capacities>
+          <li>Poke</li>
+        </capacities>
+        <power>7</power>
+        <cooldownTime>1.3</cooldownTime>
+      </li>
+    </tools>
+	<modExtensions>
+			<li Class="MuzzleFlash.MuzzleFlashProps" MayRequire="IssacZhuang.MuzzleFlash">
+				<def>MF_StandardMuzzleFalshTwo</def>
+				<drawSize>(0.6,0.6)</drawSize>
+				<offsets>
+					<li>(0.508,0.06)</li>
+				</offsets>
+			</li>
+		</modExtensions>
+
+    <weaponTags>
+      <li>Gun</li>
+      <li>IndustrialGunAdvanced</li>
+	  <li>IndustrialGun</li>
+	  <li>MWPAR</li>
+	  <li>MWP</li>
+    <li>MWPUK</li>
+
+    </weaponTags>
+
+  </ThingDef>    
+
+     <!-- SA22 CQC-->
+      <ThingDef ParentName="GOGWeaponGun">
+    <defName>MW19_Gun_SA22_CQC_SMG</defName>
+    <label>SA22 CQC (L22A2)</label>
+    <description>A compact carbine variant derived from a bullpup service rifle, retaining its stable firing characteristics while offering improved maneuverability in close environments. It trades some effective range for reduced length and faster handling, making it better suited for confined combat situations.</description>
+    <graphicData>
+      <texPath>Things/Weapons/Variants/CQC/SA22 CQC</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1</drawSize>
+    </graphicData>
+    <soundInteract>MWP_Interact_SA80</soundInteract>
+	<techLevel>Industrial</techLevel>
+	  <thingCategories>
+    <li>MWP_ThingCategory_SMG_CQC</li>
+  </thingCategories>
+    <statBases>
+      <WorkToMake>500</WorkToMake>
+      <Mass>3.8</Mass>
+      <AccuracyTouch>0.85</AccuracyTouch>
+      <AccuracyShort>0.8</AccuracyShort>
+      <AccuracyMedium>0.4</AccuracyMedium>
+      <AccuracyLong>0.1</AccuracyLong>
+      <RangedWeapon_Cooldown>0.6</RangedWeapon_Cooldown>
+    </statBases>
+<recipeMaker>
+    <researchPrerequisites>
+	<li>GOG_Research_Holographics</li>
+  <li>GOG_Research_HVMC</li>
+  <li>GOG_Research_Bullpup</li>
+</researchPrerequisites>
+  <skillRequirements>
+    <Crafting>7</Crafting>
+  </skillRequirements>
+  <recipeUsers Inherit="False">
+    <li>MWP_CraftingTable</li>
+  </recipeUsers>
+</recipeMaker>
+<smeltable>true</smeltable>
+<costList>
+    <Steel>3</Steel>
+    <MW19_Gun_SA22_SMG>1</MW19_Gun_SA22_SMG>
+    <ComponentIndustrial>1</ComponentIndustrial>
+  </costList>
+
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+		<hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>GOG_556x45_Bullet</defaultProjectile>
+        <warmupTime>0.8</warmupTime>
+        <range>27</range>
+        <burstShotCount>6</burstShotCount>
+        <ticksBetweenBurstShots>8</ticksBetweenBurstShots>
+        <soundCast>MWP_Shot_ARStyle</soundCast>
+        <muzzleFlashScale>8</muzzleFlashScale>
+      </li>
+    </verbs>
+
+    <tools>
+      <li>
+        <label>stock</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>6</power>
+        <cooldownTime>1.2</cooldownTime>
+      </li>
+      <li>
+        <label>barrel</label>
+        <capacities>
+          <li>Poke</li>
+        </capacities>
+        <power>7</power>
+        <cooldownTime>1.3</cooldownTime>
+      </li>
+    </tools>
+	<modExtensions>
+			<li Class="MuzzleFlash.MuzzleFlashProps" MayRequire="IssacZhuang.MuzzleFlash">
+				<def>MF_StandardMuzzleFalshTwo</def>
+				<drawSize>(0.6,0.6)</drawSize>
+				<offsets>
+					<li>(0.508,0.06)</li>
+				</offsets>
+			</li>
+		</modExtensions>
+
+    <weaponTags>
+      <li>Gun</li>
+      <li>IndustrialGunAdvanced</li>
+	  <li>IndustrialGun</li>
+	  <li>MWPAR</li>
+	  <li>MWP</li>
+    <li>MWPUK</li>
+
+    </weaponTags>
+
+  </ThingDef>    
+     <!-- SA22 SF-->
+      <ThingDef ParentName="GOGWeaponGun">
+    <defName>MW19_Gun_SA22_SF_SMG</defName>
+    <label>SA22 SF (L22A2)</label>
+    <description>A compact carbine variant derived from a bullpup service rifle, retaining its stable firing characteristics while offering improved maneuverability in close environments. It trades some effective range for reduced length and faster handling, making it better suited for confined combat situations.</description>
+    <graphicData>
+      <texPath>Things/Weapons/Variants/SF/SA22 SF</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1</drawSize>
+    </graphicData>
+    <soundInteract>MWP_Interact_SA80</soundInteract>
+	<techLevel>Industrial</techLevel>
+	  <thingCategories>
+    <li>MWP_ThingCategory_SMG_SF</li>
+  </thingCategories>
+    <statBases>
+      <WorkToMake>1000</WorkToMake>
+      <Mass>3.9</Mass>
+      <AccuracyTouch>0.9</AccuracyTouch>
+      <AccuracyShort>0.8</AccuracyShort>
+      <AccuracyMedium>0.35</AccuracyMedium>
+      <AccuracyLong>0.1</AccuracyLong>
+      <RangedWeapon_Cooldown>0.6</RangedWeapon_Cooldown>
+    </statBases>
+<recipeMaker>
+    <researchPrerequisites>
+	<li>GOG_Research_QuickSup</li>
+  <li>GOG_Research_HVMC</li>
+  <li>GOG_Research_Bullpup</li>
+</researchPrerequisites>
+  <skillRequirements>
+    <Crafting>7</Crafting>
+  </skillRequirements>
+  <recipeUsers Inherit="False">
+    <li>MWP_CraftingTable</li>
+  </recipeUsers>
+</recipeMaker>
+<smeltable>true</smeltable>
+<costList>
+    <Steel>10</Steel>
+    <MW19_Gun_SA22_SMG>1</MW19_Gun_SA22_SMG>
+    <ComponentIndustrial>2</ComponentIndustrial>
+  </costList>
+
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+		<hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>GOG_556x45_Bullet</defaultProjectile>
+        <warmupTime>0.8</warmupTime>
+        <range>27</range>
+        <burstShotCount>6</burstShotCount>
+        <ticksBetweenBurstShots>8</ticksBetweenBurstShots>
+        <soundCast>MWP_Shot_ARStyleSup</soundCast>
+        <muzzleFlashScale>8</muzzleFlashScale>
+      </li>
+    </verbs>
+
+    <tools>
+      <li>
+        <label>stock</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>6</power>
+        <cooldownTime>1.2</cooldownTime>
+      </li>
+      <li>
+        <label>barrel</label>
+        <capacities>
+          <li>Poke</li>
+        </capacities>
+        <power>7</power>
+        <cooldownTime>1.3</cooldownTime>
+      </li>
+    </tools>
+
+    <weaponTags>
+      <li>Gun</li>
+      <li>IndustrialGunAdvanced</li>
+	  <li>IndustrialGun</li>
+	  <li>MWPAR</li>
+	  <li>MWP</li>
+    <li>MWPUK</li>
+
+    </weaponTags>
+
+  </ThingDef>    
+     <!-- SA22 THM -->
+      <ThingDef ParentName="GOGWeaponGun">
+    <defName>MW19_Gun_SA22_THM_SMG</defName>
+    <label>SA22 THM (L22A2)</label>
+    <description>A compact carbine variant derived from a bullpup service rifle, retaining its stable firing characteristics while offering improved maneuverability in close environments. It trades some effective range for reduced length and faster handling, making it better suited for confined combat situations.</description>
+    <graphicData>
+      <texPath>Things/Weapons/Variants/THM/SA22 THM</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1</drawSize>
+    </graphicData>
+    <soundInteract>MWP_Interact_SA80</soundInteract>
+	<techLevel>Industrial</techLevel>
+	  <thingCategories>
+    <li>MWP_ThingCategory_SMG_THM</li>
+  </thingCategories>
+    <statBases>
+      <WorkToMake>2000</WorkToMake>
+      <Mass>3.9</Mass>
+      <AccuracyTouch>0.25</AccuracyTouch>
+      <AccuracyShort>0.5</AccuracyShort>
+      <AccuracyMedium>0.8</AccuracyMedium>
+      <AccuracyLong>0.3</AccuracyLong>
+      <RangedWeapon_Cooldown>0.6</RangedWeapon_Cooldown>
+    </statBases>
+<recipeMaker>
+    <researchPrerequisites>
+	<li>GOG_Research_THMScopes</li>
+  <li>GOG_Research_HVMC</li>
+  <li>GOG_Research_Bullpup</li>
+</researchPrerequisites>
+  <skillRequirements>
+    <Crafting>8</Crafting>
+  </skillRequirements>
+  <recipeUsers Inherit="False">
+    <li>MWP_CraftingTable</li>
+  </recipeUsers>
+</recipeMaker>
+<smeltable>true</smeltable>
+<costList>
+    <Steel>10</Steel>
+    <MW19_Gun_SA22_SMG>1</MW19_Gun_SA22_SMG>
+    <ComponentIndustrial>3</ComponentIndustrial>
+  </costList>
+
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+		<hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>GOG_556x45_Bullet</defaultProjectile>
+        <warmupTime>0.8</warmupTime>
+        <range>28</range>
+        <burstShotCount>6</burstShotCount>
+        <ticksBetweenBurstShots>8</ticksBetweenBurstShots>
+        <soundCast>MWP_Shot_ARStyle</soundCast>
+        <muzzleFlashScale>8</muzzleFlashScale>
+      </li>
+    </verbs>
+
+    <tools>
+      <li>
+        <label>stock</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>6</power>
+        <cooldownTime>1.2</cooldownTime>
+      </li>
+      <li>
+        <label>barrel</label>
+        <capacities>
+          <li>Poke</li>
+        </capacities>
+        <power>7</power>
+        <cooldownTime>1.3</cooldownTime>
+      </li>
+    </tools>
+	<modExtensions>
+			<li Class="MuzzleFlash.MuzzleFlashProps" MayRequire="IssacZhuang.MuzzleFlash">
+				<def>MF_StandardMuzzleFalshTwo</def>
+				<drawSize>(0.6,0.6)</drawSize>
+				<offsets>
+					<li>(0.508,0.06)</li>
+				</offsets>
+			</li>
+		</modExtensions>
+
+    <weaponTags>
+      <li>Gun</li>
+      <li>IndustrialGunAdvanced</li>
+	  <li>IndustrialGun</li>
+	  <li>MWPAR</li>
+	  <li>MWP</li>
+    <li>MWPUK</li>
+
+    </weaponTags>
+
+  </ThingDef>    
+                                                                                                <!-- MWIII 2023 -->
+ <!-- Rival-9, Scorpion Evo 3 --> 
+    <!-- Rival-9 19 --> 
+<ThingDef ParentName="GOGWeaponGun">
+    <defName>MWIII_Gun_Rival9_19_SMG</defName>
+    <label>Rival-9 19 (Scorpion Evo 3)</label>
+    <description>A lightweight submachine gun built for rapid handling and controllable automatic fire in close-quarters combat. Its modern polymer construction and compact design make it highly maneuverable while maintaining good stability during sustained fire.</description>
+    <graphicData>
+      <texPath>Things/Weapons/Variants/SPL/CX9 19</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1</drawSize>
+    </graphicData>
+    <soundInteract>MWP_Interact_CX9</soundInteract>
+	<techLevel>Industrial</techLevel>
+	  <thingCategories>
+    <li>MWP_ThingCategory_SMG_SPL</li>
+  </thingCategories>
+    <statBases>
+      <WorkToMake>35500</WorkToMake>
+      <Mass>3</Mass>
+      <AccuracyTouch>0.7</AccuracyTouch>
+      <AccuracyShort>0.6</AccuracyShort>
+      <AccuracyMedium>0.6</AccuracyMedium>
+      <AccuracyLong>0.25</AccuracyLong>
+      <RangedWeapon_Cooldown>0.4</RangedWeapon_Cooldown>
+    </statBases>
+<recipeMaker>
+    <researchPrerequisites>
+<li>GOG_Research_HVMC</li>
+<li>GOG_Research_Holographics</li>
+</researchPrerequisites>
+  <skillRequirements>
+    <Crafting>7</Crafting>
+  </skillRequirements>
+  <recipeUsers Inherit="False">
+    <li>TableMachining</li>
+    <li>MWP_CraftingTable</li>
+  </recipeUsers>
+</recipeMaker>
+<smeltable>true</smeltable>
+<costList>
+    <Steel>35</Steel>
+    <Chemfuel>40</Chemfuel>
+    <ComponentIndustrial>8</ComponentIndustrial>
+  </costList>
+
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+		<hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>GOG_45ACP_Bullet</defaultProjectile>
+        <warmupTime>0.6</warmupTime>
+        <range>28</range>
+        <burstShotCount>4</burstShotCount>
+        <ticksBetweenBurstShots>5</ticksBetweenBurstShots>
+        <soundCast>MWP_Shot_SMG</soundCast>
+        <muzzleFlashScale>8</muzzleFlashScale>
+      </li>
+    </verbs>
+
+    <tools>
+      <li>
+        <label>stock</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>6</power>
+        <cooldownTime>1.2</cooldownTime>
+      </li>
+      <li>
+        <label>barrel</label>
+        <capacities>
+          <li>Poke</li>
+        </capacities>
+        <power>7</power>
+        <cooldownTime>1.3</cooldownTime>
+      </li>
+    </tools>
+	<modExtensions>
+			<li Class="MuzzleFlash.MuzzleFlashProps" MayRequire="IssacZhuang.MuzzleFlash">
+				<def>MF_StandardMuzzleFalshThree</def>
+				<drawSize>(0.6,0.6)</drawSize>
+				<offsets>
+					<li>(0.5,0.064)</li>
+				</offsets>
+			</li>
+		</modExtensions>
+
+    <weaponTags>
+      <li>Gun</li>
+      <li>IndustrialGunAdvanced</li>
+	  <li>IndustrialGun</li>
+	  <li>MWPSMG</li>
+	  <li>MWP</li>
+    <li>MWPUKR</li>
+    <li>MWPNATO</li>
+    <li>MWPLE</li>
+    <li>MWPNEUTRAL</li>
+    </weaponTags>
+
+  </ThingDef>			
+
+  <!-- Rival-9 19SF--> 
+<ThingDef ParentName="GOGWeaponGun">
+    <defName>MWIII_Gun_Rival9_19_SF_SMG</defName>
+    <label>Rival-9 19SF(Scorpion Evo 3)</label>
+    <description>A lightweight submachine gun built for rapid handling and controllable automatic fire in close-quarters combat. Its modern polymer construction and compact design make it highly maneuverable while maintaining good stability during sustained fire.</description>
+    <graphicData>
+      <texPath>Things/Weapons/Variants/SPL/CX9 19SF</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1</drawSize>
+    </graphicData>
+    <soundInteract>MWP_Interact_CX9</soundInteract>
+	<techLevel>Industrial</techLevel>
+	  <thingCategories>
+    <li>MWP_ThingCategory_SMG_SPL</li>
+  </thingCategories>
+    <statBases>
+      <WorkToMake>1000</WorkToMake>
+      <Mass>3.1</Mass>
+      <AccuracyTouch>0.9</AccuracyTouch>
+      <AccuracyShort>0.85</AccuracyShort>
+      <AccuracyMedium>0.2</AccuracyMedium>
+      <AccuracyLong>0.15</AccuracyLong>
+      <RangedWeapon_Cooldown>0.4</RangedWeapon_Cooldown>
+    </statBases>
+<recipeMaker>
+    <researchPrerequisites>
+<li>GOG_Research_HVMC</li>
+<li>GOG_Research_QuickSup</li>
+</researchPrerequisites>
+  <skillRequirements>
+    <Crafting>7</Crafting>
+  </skillRequirements>
+  <recipeUsers Inherit="False">
+    <li>MWP_CraftingTable</li>
+  </recipeUsers>
+</recipeMaker>
+<smeltable>true</smeltable>
+<costList>
+    <Steel>5</Steel>
+    <MWIII_Gun_Rival9_19_SMG>1</MWIII_Gun_Rival9_19_SMG>
+    <ComponentIndustrial>1</ComponentIndustrial>
+  </costList>
+
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+		<hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>GOG_45ACP_Bullet</defaultProjectile>
+        <warmupTime>0.6</warmupTime>
+        <range>25</range>
+        <burstShotCount>4</burstShotCount>
+        <ticksBetweenBurstShots>5</ticksBetweenBurstShots>
+        <soundCast>MWP_Shot_SMG</soundCast>
+        <muzzleFlashScale>8</muzzleFlashScale>
+      </li>
+    </verbs>
+
+    <tools>
+      <li>
+        <label>stock</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>6</power>
+        <cooldownTime>1.2</cooldownTime>
+      </li>
+      <li>
+        <label>barrel</label>
+        <capacities>
+          <li>Poke</li>
+        </capacities>
+        <power>7</power>
+        <cooldownTime>1.3</cooldownTime>
+      </li>
+    </tools>
+
+
+    <weaponTags>
+      <li>Gun</li>
+      <li>IndustrialGunAdvanced</li>
+	  <li>IndustrialGun</li>
+	  <li>MWPSMG</li>
+	  <li>MWP</li>
+    <li>MWPUKRStealth</li>
+    <li>MWPNATOStealth</li>
+    <li>MWPLEStealth</li>
+    <li>MWPNEUTRALStealth</li>
+    </weaponTags>
+
+  </ThingDef>		
+
+  <!-- WSP-9, Uzi --> 
+  <!-- WSP-9 19--> 
+  <ThingDef ParentName="GOGWeaponGun">
+    <defName>MWIII_Gun_WSP9_19_SMG</defName>
+    <label>WSP-9 19 (Uzi)</label>
+    <description>An iconic submachine gun built around a simple blowback design, known for its compact size and high volume of fire. Its rugged construction and straightforward operation made it widely used in close-quarters combat and security roles.</description>
+    <graphicData>
+      <texPath>Things/Weapons/Variants/SPL/WSP9 19</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1</drawSize>
+    </graphicData>
+    <soundInteract>MWP_Interact_WSP9</soundInteract>
+	<techLevel>Industrial</techLevel>
+	  <thingCategories>
+    <li>MWP_ThingCategory_SMG_SPL</li>
+  </thingCategories>
+    <statBases>
+      <WorkToMake>34000</WorkToMake>
+      <Mass>2.8</Mass>
+      <AccuracyTouch>0.8</AccuracyTouch>
+      <AccuracyShort>0.85</AccuracyShort>
+      <AccuracyMedium>0.45</AccuracyMedium>
+      <AccuracyLong>0.2</AccuracyLong>
+      <RangedWeapon_Cooldown>0.4</RangedWeapon_Cooldown>
+    </statBases>
+<recipeMaker>
+    <researchPrerequisites>
+<li><li>GOG_Research_HVMC</li></li>
+<li>GOG_Research_Holographics</li>
+</researchPrerequisites>
+  <skillRequirements>
+    <Crafting>6</Crafting>
+  </skillRequirements>
+  <recipeUsers Inherit="False">
+    <li>TableMachining</li>
+    <li>MWP_CraftingTable</li>
+  </recipeUsers>
+</recipeMaker>
+<smeltable>true</smeltable>
+<costList>
+    <Steel>30</Steel>
+    <ComponentIndustrial>7</ComponentIndustrial>
+  </costList>
+
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+		<hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>GOG_9mm_Bullet</defaultProjectile>
+        <warmupTime>0.6</warmupTime>
+        <range>27</range>
+        <burstShotCount>6</burstShotCount>
+        <ticksBetweenBurstShots>7</ticksBetweenBurstShots>
+        <soundCast>MWP_Shot_LightSMG</soundCast>
+        <muzzleFlashScale>8</muzzleFlashScale>
+      </li>
+    </verbs>
+
+    <tools>
+      <li>
+        <label>stock</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>6</power>
+        <cooldownTime>1.2</cooldownTime>
+      </li>
+      <li>
+        <label>barrel</label>
+        <capacities>
+          <li>Poke</li>
+        </capacities>
+        <power>7</power>
+        <cooldownTime>1.3</cooldownTime>
+      </li>
+    </tools>
+	<modExtensions>
+			<li Class="MuzzleFlash.MuzzleFlashProps" MayRequire="IssacZhuang.MuzzleFlash">
+				<def>MF_StandardMuzzleFalshThree</def>
+				<drawSize>(0.6,0.6)</drawSize>
+				<offsets>
+					<li>(0.5,0.064)</li>
+				</offsets>
+			</li>
+		</modExtensions>
+
+    <weaponTags>
+      <li>Gun</li>
+      <li>IndustrialGunAdvanced</li>
+	  <li>IndustrialGun</li>
+	  <li>MWPSMG</li>
+	  <li>MWP</li>
+    <li>MWPISL</li>
+    <li>MWPNEUTRAL</li>
+    <li>MWPLE</li>
+    <li>MWPCIV</li>
+    <li>MWPINSURGENT</li>
+    </weaponTags>
+
+  </ThingDef>		
+
+   <!-- WSP-9 19SF--> 
+  <ThingDef ParentName="GOGWeaponGun">
+    <defName>MWIII_Gun_WSP9_19SF_SMG</defName>
+    <label>WSP-9 19SF (Uzi)</label>
+    <description>An iconic submachine gun built around a simple blowback design, known for its compact size and high volume of fire. Its rugged construction and straightforward operation made it widely used in close-quarters combat and security roles.</description>
+    <graphicData>
+      <texPath>Things/Weapons/Variants/SPL/WSP9 19SF</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>1</drawSize>
+    </graphicData>
+    <soundInteract>MWP_Interact_WSP9</soundInteract>
+	<techLevel>Industrial</techLevel>
+	  <thingCategories>
+    <li>MWP_ThingCategory_SMG_SPL</li>
+  </thingCategories>
+    <statBases>
+      <WorkToMake>1000</WorkToMake>
+      <Mass>2.9</Mass>
+      <AccuracyTouch>0.9</AccuracyTouch>
+      <AccuracyShort>0.85</AccuracyShort>
+      <AccuracyMedium>0.2</AccuracyMedium>
+      <AccuracyLong>0.1</AccuracyLong>
+      <RangedWeapon_Cooldown>0.4</RangedWeapon_Cooldown>
+    </statBases>
+<recipeMaker>
+    <researchPrerequisites>
+<li><li>GOG_Research_HVMC</li></li>
+<li>GOG_Research_QuickSup</li>
+</researchPrerequisites>
+  <skillRequirements>
+    <Crafting>7</Crafting>
+  </skillRequirements>
+  <recipeUsers Inherit="False">
+    <li>MWP_CraftingTable</li>
+  </recipeUsers>
+</recipeMaker>
+<smeltable>true</smeltable>
+<costList>
+    <Steel>10</Steel>
+    <MWIII_Gun_WSP9_19_SMG>1</MWIII_Gun_WSP9_19_SMG>
+    <ComponentIndustrial>1</ComponentIndustrial>
+  </costList>
+
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+		<hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>GOG_9mm_Bullet</defaultProjectile>
+        <warmupTime>0.6</warmupTime>
+        <range>26</range>
+        <burstShotCount>6</burstShotCount>
+        <ticksBetweenBurstShots>7</ticksBetweenBurstShots>
+        <soundCast>MWP_Shot_LightSMGSup</soundCast>
+        <muzzleFlashScale>8</muzzleFlashScale>
+      </li>
+    </verbs>
+
+    <tools>
+      <li>
+        <label>stock</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>6</power>
+        <cooldownTime>1.2</cooldownTime>
+      </li>
+      <li>
+        <label>barrel</label>
+        <capacities>
+          <li>Poke</li>
+        </capacities>
+        <power>7</power>
+        <cooldownTime>1.3</cooldownTime>
+      </li>
+    </tools>
+
+    <weaponTags>
+      <li>Gun</li>
+      <li>IndustrialGunAdvanced</li>
+	  <li>IndustrialGun</li>
+	  <li>MWPSMG</li>
+	  <li>MWP</li>
+    <li>MWPISLStealth</li>
+    <li>MWPNEUTRALStealth</li>
+    <li>MWPLEStealth</li>
+    <li>MWPCIVStealth</li>
+    <li>MWPINSURGENTStealth</li>
+    </weaponTags>
+
+  </ThingDef>	
 
   </Defs>

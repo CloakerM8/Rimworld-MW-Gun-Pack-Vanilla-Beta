@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Defs>
 
-                                                                                           <!-- MW2 2022 -->
+                                                                                           <!-- MWII 2022 -->
                                                                            <!-- G3A4, Lachmann 762 -->
    <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_Lachmann762_BR</defName>
+    <defName>MWII_Gun_Lachmann762_BR</defName>
     <label>Lachmann 762 (G3A4)</label>
     <description>A battle rifle configured for service use with a robust, utilitarian layout. Built around a full-power cartridge and a proven operating system, it emphasizes structural simplicity, consistent handling, and sustained performance in conventional infantry roles.</description>
     <graphicData>
@@ -53,7 +53,7 @@
         <range>34</range>
         <burstShotCount>3</burstShotCount>
         <ticksBetweenBurstShots>5</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_Lachmann762</soundCast>
+        <soundCast>MWP_Shot_SemiBR</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -103,7 +103,7 @@
   </ThingDef>
   <!-- Lachmann 762 INF -->
   <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_Lachmann762_INF_BR</defName>
+    <defName>MWII_Gun_Lachmann762_INF_BR</defName>
     <label>Lachmann 762 INF (G3A4)</label>
     <description>A battle rifle configured for service use with a robust, utilitarian layout. Built around a full-power cartridge and a proven operating system, it emphasizes structural simplicity, consistent handling, and sustained performance in conventional infantry roles. INF stands for Infantry. This variant represents the standardise weapon used by a soldier. It's good in build and good at medium to long range.</description>
     <graphicData>
@@ -140,7 +140,7 @@
 <smeltable>true</smeltable>
 <costList>
     <Steel>5</Steel>
-    <MW2_Gun_Lachmann762_BR>1</MW2_Gun_Lachmann762_BR>
+    <MWII_Gun_Lachmann762_BR>1</MWII_Gun_Lachmann762_BR>
     <ComponentIndustrial>1</ComponentIndustrial>
   </costList>
 
@@ -153,7 +153,7 @@
         <range>39</range>
         <burstShotCount>3</burstShotCount>
         <ticksBetweenBurstShots>11</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_Lachmann762</soundCast>
+        <soundCast>MWP_Shot_SemiBR</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -203,7 +203,7 @@
   </ThingDef>
   <!-- Lachmann 762  CQC -->
      <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_Lachmann762_CQC_BR</defName>
+    <defName>MWII_Gun_Lachmann762_CQC_BR</defName>
     <label>Lachmann 762 CQC (G3A4)</label>
     <description>A battle rifle configured for service use with a robust, utilitarian layout. Built around a full-power cartridge and a proven operating system, it emphasizes structural simplicity, consistent handling, and sustained performance in conventional infantry roles. CQC stands for Close Quaters Combat. This variant is designed for upclose encounters like room clearing and urban warfare. Sacrifices long range for better short range accuracy.</description>
     <graphicData>
@@ -239,7 +239,7 @@
 <smeltable>true</smeltable>
 <costList>
     <Steel>3</Steel>
-    <MW2_Gun_Lachmann762_BR>1</MW2_Gun_Lachmann762_BR>
+    <MWII_Gun_Lachmann762_BR>1</MWII_Gun_Lachmann762_BR>
     <ComponentIndustrial>1</ComponentIndustrial>
   </costList>
 
@@ -252,7 +252,7 @@
         <range>36</range>
         <burstShotCount>3</burstShotCount>
         <ticksBetweenBurstShots>11</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_Lachmann762</soundCast>
+        <soundCast>MWP_Shot_SemiBR</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -301,7 +301,7 @@
     </ThingDef>
   <!-- Lachmann 762  SF -->
   <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_Lachmann762_SF_BR</defName>
+    <defName>MWII_Gun_Lachmann762_SF_BR</defName>
     <label>Lachmann 762 SF (G3A4)</label>
     <description>A battle rifle configured for service use with a robust, utilitarian layout. Built around a full-power cartridge and a proven operating system, it emphasizes structural simplicity, consistent handling, and sustained performance in conventional infantry roles. SF stands for Special Forces. This variant is equipped with a suppressor and more quality teched gear. Perfect for anyone who needs to be stealthy and efficient.</description>
     <graphicData>
@@ -337,7 +337,7 @@
 <smeltable>true</smeltable>
 <costList>
     <Steel>10</Steel>
-    <MW2_Gun_Lachmann762_BR>1</MW2_Gun_Lachmann762_BR>
+    <MWII_Gun_Lachmann762_BR>1</MWII_Gun_Lachmann762_BR>
     <ComponentIndustrial>2</ComponentIndustrial>
   </costList>
 
@@ -350,7 +350,7 @@
         <range>36</range>
         <burstShotCount>3</burstShotCount>
         <ticksBetweenBurstShots>11</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_Lachmann762Sup</soundCast>
+        <soundCast>MWP_Shot_SemiBRSup</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -393,7 +393,7 @@
   <!-- Lachmann 762  THM -->
   
   <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_Lachmann762_THM_BR</defName>
+    <defName>MWII_Gun_Lachmann762_THM_BR</defName>
     <label>Lachmann 762 THM (G3A4)</label>
     <description>A battle rifle configured for service use with a robust, utilitarian layout. Built around a full-power cartridge and a proven operating system, it emphasizes structural simplicity, consistent handling, and sustained performance in conventional infantry roles.</description>
     <graphicData>
@@ -429,7 +429,7 @@
 <smeltable>true</smeltable>
 <costList>
     <Steel>10</Steel>
-    <MW2_Gun_Lachmann762_BR>1</MW2_Gun_Lachmann762_BR>
+    <MWII_Gun_Lachmann762_BR>1</MWII_Gun_Lachmann762_BR>
     <ComponentIndustrial>3</ComponentIndustrial>
   </costList>
 
@@ -442,7 +442,7 @@
         <range>37</range>
         <burstShotCount>3</burstShotCount>
         <ticksBetweenBurstShots>11</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_Lachmann762</soundCast>
+        <soundCast>MWP_Shot_SemiBR</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -497,7 +497,7 @@
 
 
 <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_SO14_BR</defName>
+    <defName>MWII_Gun_SO14_BR</defName>
     <label>SO-14 (M1A)</label>
     <description>A compact variant of a traditional battle rifle platform, adapted for use in confined and urban environments. Its shortened configuration emphasizes maneuverability while retaining the platform’s characteristic power and suitability for close-to-mid range engagements.</description>
     <graphicData>
@@ -546,7 +546,7 @@
         <range>34</range>
         <burstShotCount>2</burstShotCount>
         <ticksBetweenBurstShots>5</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_SO14</soundCast>
+        <soundCast>MWP_Shot_SemiBR</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -596,7 +596,7 @@
 
   <!-- SO-14 INF -->
   <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_SO14_INF_BR</defName>
+    <defName>MWII_Gun_SO14_INF_BR</defName>
     <label>SO-14 INF (M1A)</label>
     <description>A compact variant of a traditional battle rifle platform, adapted for use in confined and urban environments. Its shortened configuration emphasizes maneuverability while retaining the platform’s characteristic power and suitability for close-to-mid range engagements. INF stands for Infantry. This variant represents the standardise weapon used by a soldier. It's good in build and good at medium to long range.</description>
     <graphicData>
@@ -633,7 +633,7 @@
 <smeltable>true</smeltable>
 <costList>
     <Steel>5</Steel>
-    <MW2_Gun_SO14_BR>1</MW2_Gun_SO14_BR>
+    <MWII_Gun_SO14_BR>1</MWII_Gun_SO14_BR>
     <ComponentIndustrial>1</ComponentIndustrial>
   </costList>
 
@@ -646,7 +646,7 @@
         <range>3</range>
         <burstShotCount>2</burstShotCount>
         <ticksBetweenBurstShots>5</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_SO14</soundCast>
+        <soundCast>MWP_Shot_SemiBR</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -693,7 +693,7 @@
   </ThingDef>
   <!-- SO-14  CQC -->
   <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_SO14_CQC_BR</defName>
+    <defName>MWII_Gun_SO14_CQC_BR</defName>
     <label>SO-14 CQC (M1A)</label>
     <description>A compact variant of a traditional battle rifle platform, adapted for use in confined and urban environments. Its shortened configuration emphasizes maneuverability while retaining the platform’s characteristic power and suitability for close-to-mid range engagements. CQC stands for Close Quaters Combat. This variant is designed for upclose encounters like room clearing and urban warfare. Sacrifices long range for better short range accuracy.</description>
     <graphicData>
@@ -729,7 +729,7 @@
 <smeltable>true</smeltable>
 <costList>
     <Steel>3</Steel>
-    <MW2_Gun_SO14_BR>1</MW2_Gun_SO14_BR>
+    <MWII_Gun_SO14_BR>1</MWII_Gun_SO14_BR>
     <ComponentIndustrial>1</ComponentIndustrial>
   </costList>
 
@@ -742,7 +742,7 @@
         <range>36</range>
         <burstShotCount>2</burstShotCount>
         <ticksBetweenBurstShots>14</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_SO14</soundCast>
+        <soundCast>MWP_Shot_SemiBR</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -789,7 +789,7 @@
   </ThingDef>
   <!-- SO-14  SF -->
   <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_SO14_SF_BR</defName>
+    <defName>MWII_Gun_SO14_SF_BR</defName>
     <label>SO-14 SF (M1A)</label>
     <description>A compact variant of a traditional battle rifle platform, adapted for use in confined and urban environments. Its shortened configuration emphasizes maneuverability while retaining the platform’s characteristic power and suitability for close-to-mid range engagements. SF stands for Special Forces. This variant is equipped with a suppressor and more quality teched gear. Perfect for anyone who needs to be stealthy and efficient.</description>
     <graphicData>
@@ -825,7 +825,7 @@
 <smeltable>true</smeltable>
 <costList>
     <Steel>10</Steel>
-    <MW2_Gun_SO14_BR>1</MW2_Gun_SO14_BR>
+    <MWII_Gun_SO14_BR>1</MWII_Gun_SO14_BR>
     <ComponentIndustrial>2</ComponentIndustrial>
   </costList>
 
@@ -838,7 +838,7 @@
         <range>36</range>
         <burstShotCount>2</burstShotCount>
         <ticksBetweenBurstShots>14</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_SO14Sup</soundCast>
+        <soundCast>MWP_Shot_SemiBRSup</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -878,7 +878,7 @@
   
   <!-- SO-14  THM -->
 <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_SO14_THM_BR</defName>
+    <defName>MWII_Gun_SO14_THM_BR</defName>
     <label>SO-14 THM (M1A)</label>
     <description>A compact variant of a traditional battle rifle platform, adapted for use in confined and urban environments. Its shortened configuration emphasizes maneuverability while retaining the platform’s characteristic power and suitability for close-to-mid range engagements.</description>
     <graphicData>
@@ -914,7 +914,7 @@
 <smeltable>true</smeltable>
 <costList>
     <Steel>10</Steel>
-    <MW2_Gun_SO14_BR>1</MW2_Gun_SO14_BR>
+    <MWII_Gun_SO14_BR>1</MWII_Gun_SO14_BR>
     <ComponentIndustrial>3</ComponentIndustrial>
   </costList>
 
@@ -927,7 +927,7 @@
         <range>37</range>
         <burstShotCount>2</burstShotCount>
         <ticksBetweenBurstShots>14</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_SO14</soundCast>
+        <soundCast>MWP_Shot_SemiBR</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -977,7 +977,7 @@
 
   <!-- SO-14 SNP -->
 <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_SO14_SNP_BR</defName>
+    <defName>MWII_Gun_SO14_SNP_BR</defName>
     <label>SO-14 SNP (M1A)</label>
     <description>A compact variant of a traditional battle rifle platform, adapted for use in confined and urban environments. Its shortened configuration emphasizes maneuverability while retaining the platform’s characteristic power and suitability for close-to-mid range engagements.</description>
     <graphicData>
@@ -1013,7 +1013,7 @@
 <smeltable>true</smeltable>
 <costList>
     <Steel>10</Steel>
-    <MW2_Gun_SO14_BR>1</MW2_Gun_SO14_BR>
+    <MWII_Gun_SO14_BR>1</MWII_Gun_SO14_BR>
     <ComponentIndustrial>1</ComponentIndustrial>
   </costList>
 
@@ -1026,7 +1026,7 @@
         <range>42</range>
         <burstShotCount>1</burstShotCount>
         <ticksBetweenBurstShots>5</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_SO14</soundCast>
+        <soundCast>MWP_Shot_SemiBR</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -1077,7 +1077,7 @@
   <!-- SO-14  Wooden -->
 
 <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_SO14_Wooden_BR</defName>
+    <defName>MWII_Gun_SO14_Wooden_BR</defName>
     <label>SO-14 Wooden (M1A)</label>
     <description>A compact variant of a traditional battle rifle platform, adapted for use in confined and urban environments. Its shortened configuration emphasizes maneuverability while retaining the platform’s characteristic power and suitability for close-to-mid range engagements.</description>
     <graphicData>
@@ -1126,7 +1126,7 @@
         <range>34</range>
         <burstShotCount>2</burstShotCount>
         <ticksBetweenBurstShots>5</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_SO14</soundCast>
+        <soundCast>MWP_Shot_SemiBR</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -1184,7 +1184,7 @@
 
 
  <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_TAQV_BR</defName>
+    <defName>MWII_Gun_TAQV_BR</defName>
     <label>TAQ V (SCAR-H)</label>
     <description>A modular heavy service rifle built around a robust operating system and reinforced construction. Its configurable layout supports consistent performance and adaptability across demanding infantry roles and varied combat environments.</description>
     <graphicData>
@@ -1233,7 +1233,7 @@
         <range>33</range>
         <burstShotCount>4</burstShotCount>
         <ticksBetweenBurstShots>9</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_TAQV</soundCast>
+        <soundCast>MWP_Shot_AutoBR</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -1284,7 +1284,7 @@
 
   <!-- TAQ-V INF -->
    <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_TAQV_INF_BR</defName>
+    <defName>MWII_Gun_TAQV_INF_BR</defName>
     <label>TAQ V INF (SCAR-H)</label>
     <description>A modular heavy service rifle built around a robust operating system and reinforced construction. Its configurable layout supports consistent performance and adaptability across demanding infantry roles and varied combat environments. INF stands for Infantry. This variant represents the standardise weapon used by a soldier. It's good in build and good at medium to long range.</description>
     <graphicData>
@@ -1322,7 +1322,7 @@
 <smeltable>true</smeltable>
 <costList>
     <Steel>5</Steel>
-    <MW2_Gun_TAQV_BR>1</MW2_Gun_TAQV_BR>
+    <MWII_Gun_TAQV_BR>1</MWII_Gun_TAQV_BR>
     <ComponentIndustrial>1</ComponentIndustrial>
   </costList>
 
@@ -1335,7 +1335,7 @@
         <range>38</range>
         <burstShotCount>3</burstShotCount>
         <ticksBetweenBurstShots>11</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_TAQV</soundCast>
+        <soundCast>MWP_Shot_AutoBR</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -1384,7 +1384,7 @@
   </ThingDef>
   <!-- TAQ-V  CQC -->
    <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_TAQV_CQC_BR</defName>
+    <defName>MWII_Gun_TAQV_CQC_BR</defName>
     <label>TAQ V CQC (SCAR-H)</label>
     <description>A modular heavy service rifle built around a robust operating system and reinforced construction. Its configurable layout supports consistent performance and adaptability across demanding infantry roles and varied combat environments. CQC stands for Close Quaters Combat. This variant is designed for upclose encounters like room clearing and urban warfare. Sacrifices long range for better short range accuracy.</description>
     <graphicData>
@@ -1421,7 +1421,7 @@
 <smeltable>true</smeltable>
 <costList>
     <Steel>3</Steel>
-    <MW2_Gun_TAQV_BR>1</MW2_Gun_TAQV_BR>
+    <MWII_Gun_TAQV_BR>1</MWII_Gun_TAQV_BR>
     <ComponentIndustrial>1</ComponentIndustrial>
   </costList>
 
@@ -1434,7 +1434,7 @@
         <range>35</range>
         <burstShotCount>3</burstShotCount>
         <ticksBetweenBurstShots>11</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_TAQV</soundCast>
+        <soundCast>MWP_Shot_AutoBR</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -1483,7 +1483,7 @@
   </ThingDef>
   <!-- TAQ-V  SF -->
    <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_TAQV_SF_BR</defName>
+    <defName>MWII_Gun_TAQV_SF_BR</defName>
     <label>TAQ V SF (SCAR-H)</label>
     <description>A modular heavy service rifle built around a robust operating system and reinforced construction. Its configurable layout supports consistent performance and adaptability across demanding infantry roles and varied combat environments. SF stands for Special Forces. This variant is equipped with a suppressor and more quality teched gear. Perfect for anyone who needs to be stealthy and efficient.</description>
     <graphicData>
@@ -1520,7 +1520,7 @@
 <smeltable>true</smeltable>
 <costList>
     <Steel>10</Steel>
-    <MW2_Gun_TAQV_BR>1</MW2_Gun_TAQV_BR>
+    <MWII_Gun_TAQV_BR>1</MWII_Gun_TAQV_BR>
     <ComponentIndustrial>2</ComponentIndustrial>
   </costList>
 
@@ -1533,7 +1533,7 @@
         <range>35</range>
         <burstShotCount>3</burstShotCount>
         <ticksBetweenBurstShots>11</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_TAQVSup</soundCast>
+        <soundCast>MWP_Shot_AutoBRSup</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -1574,7 +1574,7 @@
   
   <!-- TAQ-V  THM -->
    <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_TAQV_THM_BR</defName>
+    <defName>MWII_Gun_TAQV_THM_BR</defName>
     <label>TAQ V THM (SCAR-H)</label>
     <description>A modular heavy service rifle built around a robust operating system and reinforced construction. Its configurable layout supports consistent performance and adaptability across demanding infantry roles and varied combat environments.</description>
     <graphicData>
@@ -1611,7 +1611,7 @@
 <smeltable>true</smeltable>
 <costList>
     <Steel>10</Steel>
-    <MW2_Gun_TAQV_BR>1</MW2_Gun_TAQV_BR>
+    <MWII_Gun_TAQV_BR>1</MWII_Gun_TAQV_BR>
     <ComponentIndustrial>3</ComponentIndustrial>
   </costList>
 
@@ -1624,7 +1624,7 @@
         <range>37</range>
         <burstShotCount>3</burstShotCount>
         <ticksBetweenBurstShots>11</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_TAQV</soundCast>
+        <soundCast>MWP_Shot_AutoBR</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -1681,7 +1681,7 @@
 
 
 	<ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_FTACRecon_BR</defName>
+    <defName>MWII_Gun_FTACRecon_BR</defName>
     <label>FTAC Recon (458 AR-15)</label>
     <description>A large-bore AR-pattern rifle configured for high-impact performance at short to medium distances. Its design emphasizes force and terminal effect over speed, adapting the familiar AR layout to a heavier, more deliberate style of engagement.</description>
     <graphicData>
@@ -1729,7 +1729,7 @@
         <range>34</range>
         <burstShotCount>3</burstShotCount>
         <ticksBetweenBurstShots>5</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_FTACRecon</soundCast>
+        <soundCast>MWP_Shot_SemiBR</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -1780,7 +1780,7 @@
   
   <!-- FTAC Recon INF -->
   <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_FTACRecon_INF_BR</defName>
+    <defName>MWII_Gun_FTACRecon_INF_BR</defName>
     <label>FTAC Recon INF (458 AR-15)</label>
     <description>A large-bore AR-pattern rifle configured for high-impact performance at short to medium distances. Its design emphasizes force and terminal effect over speed, adapting the familiar AR layout to a heavier, more deliberate style of engagement. INF stands for Infantry. This variant represents the standardise weapon used by a soldier. It's good in build and good at medium to long range.</description>
     <graphicData>
@@ -1818,7 +1818,7 @@
 <smeltable>true</smeltable>
 <costList>
     <Steel>5</Steel>
-    <MW2_Gun_FTACRecon_BR>1</MW2_Gun_FTACRecon_BR>
+    <MWII_Gun_FTACRecon_BR>1</MWII_Gun_FTACRecon_BR>
     <ComponentIndustrial>1</ComponentIndustrial>
   </costList>
 
@@ -1831,7 +1831,7 @@
         <range>39</range>
         <burstShotCount>3</burstShotCount>
         <ticksBetweenBurstShots>11</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_FTACRecon</soundCast>
+        <soundCast>MWP_Shot_SemiBR</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -1882,7 +1882,7 @@
   </ThingDef>
   <!-- FTAC Recon  CQC -->
    <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_FTACRecon_CQC_BR</defName>
+    <defName>MWII_Gun_FTACRecon_CQC_BR</defName>
     <label>FTAC Recon CQC (458 AR-15)</label>
     <description>A large-bore AR-pattern rifle configured for high-impact performance at short to medium distances. Its design emphasizes force and terminal effect over speed, adapting the familiar AR layout to a heavier, more deliberate style of engagement.  CQC stands for Close Quaters Combat. This variant is designed for upclose encounters like room clearing and urban warfare. Sacrifices long range for better short range accuracy.</description>
     <graphicData>
@@ -1919,7 +1919,7 @@
 <smeltable>true</smeltable>
 <costList>
     <Steel>3</Steel>
-    <MW2_Gun_FTACRecon_BR>1</MW2_Gun_FTACRecon_BR>
+    <MWII_Gun_FTACRecon_BR>1</MWII_Gun_FTACRecon_BR>
     <ComponentIndustrial>1</ComponentIndustrial>
   </costList>
 
@@ -1932,7 +1932,7 @@
         <range>36</range>
         <burstShotCount>3</burstShotCount>
         <ticksBetweenBurstShots>11</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_FTACRecon</soundCast>
+        <soundCast>MWP_Shot_SemiBR</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -1983,7 +1983,7 @@
     </ThingDef>
   <!-- FTAC Recon  SF -->
    <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_FTACRecon_SF_BR</defName>
+    <defName>MWII_Gun_FTACRecon_SF_BR</defName>
     <label>FTAC Recon SF (458 AR-15)</label>
     <description>A large-bore AR-pattern rifle configured for high-impact performance at short to medium distances. Its design emphasizes force and terminal effect over speed, adapting the familiar AR layout to a heavier, more deliberate style of engagement.</description>
     <graphicData>
@@ -2020,7 +2020,7 @@
 <smeltable>true</smeltable>
 <costList>
     <Steel>10</Steel>
-    <MW2_Gun_FTACRecon_BR>1</MW2_Gun_FTACRecon_BR>
+    <MWII_Gun_FTACRecon_BR>1</MWII_Gun_FTACRecon_BR>
     <ComponentIndustrial>2</ComponentIndustrial>
   </costList>
 
@@ -2033,7 +2033,7 @@
         <range>36</range>
         <burstShotCount>3</burstShotCount>
         <ticksBetweenBurstShots>11</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_FTACRecon</soundCast>
+        <soundCast>MWP_Shot_SemiBR</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -2078,7 +2078,7 @@
    
   <!-- FTAC Recon  THM -->
 	 <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_FTACRecon_THM_BR</defName>
+    <defName>MWII_Gun_FTACRecon_THM_BR</defName>
     <label>FTAC Recon THM (458 AR-15)</label>
     <description>A large-bore AR-pattern rifle configured for high-impact performance at short to medium distances. Its design emphasizes force and terminal effect over speed, adapting the familiar AR layout to a heavier, more deliberate style of engagement.</description>
     <graphicData>
@@ -2115,7 +2115,7 @@
 <smeltable>true</smeltable>
 <costList>
     <Steel>10</Steel>
-    <MW2_Gun_FTACRecon_BR>1</MW2_Gun_FTACRecon_BR>
+    <MWII_Gun_FTACRecon_BR>1</MWII_Gun_FTACRecon_BR>
     <ComponentIndustrial>3</ComponentIndustrial>
   </costList>
 
@@ -2128,7 +2128,7 @@
         <range>37</range>
         <burstShotCount>3</burstShotCount>
         <ticksBetweenBurstShots>11</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_FTACRecon</soundCast>
+        <soundCast>MWP_Shot_SemiBR</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -2180,11 +2180,11 @@
    
 <!-- FTAC Recon SNP -->
 <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_FTACRecon_SNP_BR</defName>
+    <defName>MWII_Gun_FTACRecon_SNP_BR</defName>
     <label>FTAC Recon SNP (458 AR-15)</label>
     <description>A large-bore AR-pattern rifle configured for high-impact performance at short to medium distances. Its design emphasizes force and terminal effect over speed, adapting the familiar AR layout to a heavier, more deliberate style of engagement.</description>
     <graphicData>
-      <texPath>Things/Weapons/FTAC Recon</texPath>
+      <texPath>Things/Weapons/Variants/SNP/FTAC Recon SNP</texPath>
       <graphicClass>Graphic_Single</graphicClass>
 	  <drawSize>1.1</drawSize>
     </graphicData>
@@ -2217,7 +2217,7 @@
 <smeltable>true</smeltable>
 <costList>
     <Steel>10</Steel>
-    <MW2_Gun_FTACRecon_BR>1</MW2_Gun_FTACRecon_BR>
+    <MWII_Gun_FTACRecon_BR>1</MWII_Gun_FTACRecon_BR>
     <ComponentIndustrial>1</ComponentIndustrial>
   </costList>
 
@@ -2230,7 +2230,7 @@
         <range>42</range>
         <burstShotCount>1</burstShotCount>
         <ticksBetweenBurstShots>5</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_FTACRecon</soundCast>
+        <soundCast>MWP_Shot_SemiBR</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -2282,7 +2282,7 @@
                                                                           <!-- RM227, Cronen Squall -->	
 	
   <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_CronenSquall_BR</defName>
+    <defName>MWII_Gun_CronenSquall_BR</defName>
     <label>Cronen Squall (RM227)</label>
     <description>A next-generation service rifle concept built around a compact layout and unconventional internal geometry. Its design emphasizes reduced overall length, modern materials, and integration with contemporary infantry systems, reflecting a shift toward forward-looking small-arms development rather than incremental refinement.</description>
     <graphicData>
@@ -2332,7 +2332,7 @@
         <range>33</range>
         <burstShotCount>4</burstShotCount>
         <ticksBetweenBurstShots>9</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_CronenSquall</soundCast>
+        <soundCast>MWP_Shot_AutoBR</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -2380,7 +2380,7 @@
   </ThingDef>
   <!-- Cronen Squall INF -->
    <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_CronenSquall_INF_BR</defName>
+    <defName>MWII_Gun_CronenSquall_INF_BR</defName>
     <label>Cronen Squall INF (RM227)</label>
     <description>A next-generation service rifle concept built around a compact layout and unconventional internal geometry. Its design emphasizes reduced overall length, modern materials, and integration with contemporary infantry systems, reflecting a shift toward forward-looking small-arms development rather than incremental refinement. INF stands for Infantry. This variant represents the standardise weapon used by a soldier. It's good in build and good at medium to long range.</description>
     <graphicData>
@@ -2419,7 +2419,7 @@
 <smeltable>true</smeltable>
 <costList>
     <Steel>5</Steel>
-    <MW2_Gun_CronenSquall_BR>1</MW2_Gun_CronenSquall_BR>
+    <MWII_Gun_CronenSquall_BR>1</MWII_Gun_CronenSquall_BR>
     <ComponentIndustrial>1</ComponentIndustrial>
   </costList>
 
@@ -2432,7 +2432,7 @@
         <range>38</range>
         <burstShotCount>3</burstShotCount>
         <ticksBetweenBurstShots>9</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_CronenSquall</soundCast>
+        <soundCast>MWP_Shot_AutoBR</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -2481,7 +2481,7 @@
   </ThingDef>
   <!-- Cronen Squall  CQC -->
   <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_CronenSquall_CQC_BR</defName>
+    <defName>MWII_Gun_CronenSquall_CQC_BR</defName>
     <label>Cronen Squall CQC (RM227)</label>
     <description>A next-generation service rifle concept built around a compact layout and unconventional internal geometry. Its design emphasizes reduced overall length, modern materials, and integration with contemporary infantry systems, reflecting a shift toward forward-looking small-arms development rather than incremental refinement.  CQC stands for Close Quaters Combat. This variant is designed for upclose encounters like room clearing and urban warfare. Sacrifices long range for better short range accuracy.</description>
     <graphicData>
@@ -2519,7 +2519,7 @@
 <smeltable>true</smeltable>
 <costList>
     <Steel>3</Steel>
-    <MW2_Gun_CronenSquall_BR>1</MW2_Gun_CronenSquall_BR>
+    <MWII_Gun_CronenSquall_BR>1</MWII_Gun_CronenSquall_BR>
     <ComponentIndustrial>1</ComponentIndustrial>
   </costList>
 
@@ -2532,7 +2532,7 @@
         <range>35</range>
         <burstShotCount>3</burstShotCount>
         <ticksBetweenBurstShots>9</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_CronenSquall</soundCast>
+        <soundCast>MWP_Shot_AutoBR</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -2580,7 +2580,7 @@
   </ThingDef>
   <!-- Cronen Squall  SF -->
   <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_CronenSquall_SF_BR</defName>
+    <defName>MWII_Gun_CronenSquall_SF_BR</defName>
     <label>Cronen Squall SF (RM227)</label>
     <description>A next-generation service rifle concept built around a compact layout and unconventional internal geometry. Its design emphasizes reduced overall length, modern materials, and integration with contemporary infantry systems, reflecting a shift toward forward-looking small-arms development rather than incremental refinement. SF stands for Special Forces. This variant is equipped with a suppressor and more quality teched gear. Perfect for anyone who needs to be stealthy and efficient.</description>
     <graphicData>
@@ -2618,7 +2618,7 @@
 <smeltable>true</smeltable>
 <costList>
     <Steel>10</Steel>
-    <MW2_Gun_CronenSquall_BR>1</MW2_Gun_CronenSquall_BR>
+    <MWII_Gun_CronenSquall_BR>1</MWII_Gun_CronenSquall_BR>
     <ComponentIndustrial>2</ComponentIndustrial>
   </costList>
 
@@ -2631,7 +2631,7 @@
         <range>35</range>
         <burstShotCount>3</burstShotCount>
         <ticksBetweenBurstShots>9</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_CronenSquall</soundCast>
+        <soundCast>MWP_Shot_AutoBR</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -2671,7 +2671,7 @@
   
   <!-- Cronen Squall  THM -->
   <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_CronenSquall_THM_BR</defName>
+    <defName>MWII_Gun_CronenSquall_THM_BR</defName>
     <label>Cronen Squall THM (RM227)</label>
     <description>A next-generation service rifle concept built around a compact layout and unconventional internal geometry. Its design emphasizes reduced overall length, modern materials, and integration with contemporary infantry systems, reflecting a shift toward forward-looking small-arms development rather than incremental refinement.</description>
     <graphicData>
@@ -2709,7 +2709,7 @@
 <smeltable>true</smeltable>
 <costList>
     <Steel>10</Steel>
-    <MW2_Gun_CronenSquall_BR>1</MW2_Gun_CronenSquall_BR>
+    <MWII_Gun_CronenSquall_BR>1</MWII_Gun_CronenSquall_BR>
     <ComponentIndustrial>3</ComponentIndustrial>
   </costList>
 
@@ -2722,7 +2722,7 @@
         <range>36</range>
         <burstShotCount>3</burstShotCount>
         <ticksBetweenBurstShots>9</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_CronenSquall</soundCast>
+        <soundCast>MWP_Shot_AutoBR</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -2772,7 +2772,7 @@
 
 <!-- Cronen Squall SNP -->
 <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_CronenSquall_SNP_BR</defName>
+    <defName>MWII_Gun_CronenSquall_SNP_BR</defName>
     <label>Cronen Squall SNP (RM227)</label>
     <description>A next-generation service rifle concept built around a compact layout and unconventional internal geometry. Its design emphasizes reduced overall length, modern materials, and integration with contemporary infantry systems, reflecting a shift toward forward-looking small-arms development rather than incremental refinement.</description>
     <graphicData>
@@ -2810,7 +2810,7 @@
 <smeltable>true</smeltable>
 <costList>
     <Steel>10</Steel>
-    <MW2_Gun_CronenSquall_BR>1</MW2_Gun_CronenSquall_BR>
+    <MWII_Gun_CronenSquall_BR>1</MWII_Gun_CronenSquall_BR>
     <ComponentIndustrial>1</ComponentIndustrial>
   </costList>
 
@@ -2823,7 +2823,7 @@
         <range>41</range>
         <burstShotCount>2</burstShotCount>
         <ticksBetweenBurstShots>9</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_CronenSquall</soundCast>
+        <soundCast>MWP_Shot_AutoBR</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -2869,7 +2869,8 @@
     </weaponTags>
 
   </ThingDef>
-                                                                                                  <!-- MW 2019 -->
+ 
+                                                                                                     <!-- MW 2019 -->
                                                             <!-- Oden, ASh-12 -->
   <ThingDef ParentName="GOGWeaponGun">
     <defName>MW19_Gun_Oden_BR</defName>
@@ -3369,107 +3370,7 @@
     </weaponTags>
 
   </ThingDef>
-  <!-- Oden IAR -->
-    <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW19_Gun_Oden_IAR_BR</defName>
-    <label>Oden IAR (ASh-12)</label>
-    <description>A heavy bullpup rifle chambered for massive subsonic rounds, built to deliver devastating stopping power at close range. Its compact layout keeps it manageable despite its size, though the powerful ammunition produces heavy recoil and limited effective range.</description>
-    <graphicData>
-      <texPath>Things/Weapons/Variants/IAR/Oden IAR</texPath>
-      <graphicClass>Graphic_Single</graphicClass>
-      <drawSize>1</drawSize>
-    </graphicData>
-    <soundInteract>MWP_Interact_Oden</soundInteract>
-	<techLevel>Industrial</techLevel>
-	  <thingCategories>
-    <li>MWP_ThingCategory_BR_IAR</li>
-  </thingCategories>
-    <statBases>
-      <WorkToMake>3000</WorkToMake>
-      <Mass>6</Mass>
-      <AccuracyTouch>0.55</AccuracyTouch>
-      <AccuracyShort>0.7</AccuracyShort>
-      <AccuracyMedium>0.7</AccuracyMedium>
-      <AccuracyLong>0.55</AccuracyLong>
-      <RangedWeapon_Cooldown>1.0</RangedWeapon_Cooldown>
-    </statBases>
-<recipeMaker>
-    <researchPrerequisites>
-	<li>GOG_Research_Futurism</li>
-  <li>GOG_Research_Bullpup</li>
-  <li>GOG_Research_ACOGs</li>
-  <li>GOG_Research_RifleLMG</li>
-</researchPrerequisites>
-  <skillRequirements>
-    <Crafting>8</Crafting>
-  </skillRequirements>
-  <recipeUsers Inherit="False">
-    <li>MWP_CraftingTable</li>
-  </recipeUsers>
-</recipeMaker>
-<smeltable>true</smeltable>
-<costList>
-    <Steel>20</Steel>
-    <MW19_Gun_Oden_BR>1</MW19_Gun_Oden_BR>
-    <ComponentIndustrial>3</ComponentIndustrial>
-  </costList>
-
-    <verbs>
-      <li>
-        <verbClass>Verb_Shoot</verbClass>
-		<hasStandardCommand>true</hasStandardCommand>
-        <defaultProjectile>GOG_127x55_Bullet</defaultProjectile>
-        <warmupTime>1.2</warmupTime>
-        <range>37</range>
-        <burstShotCount>4</burstShotCount>
-        <ticksBetweenBurstShots>10</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_SemiBR</soundCast>
-        <muzzleFlashScale>8</muzzleFlashScale>
-      </li>
-    </verbs>
-
-    <tools>
-      <li>
-        <label>stock</label>
-        <capacities>
-          <li>Blunt</li>
-        </capacities>
-        <power>6</power>
-        <cooldownTime>1.2</cooldownTime>
-      </li>
-      <li>
-        <label>barrel</label>
-        <capacities>
-          <li>Poke</li>
-        </capacities>
-        <power>7</power>
-        <cooldownTime>1.3</cooldownTime>
-      </li>
-    </tools>
-	<modExtensions>
-			<li Class="MuzzleFlash.MuzzleFlashProps" MayRequire="IssacZhuang.MuzzleFlash">
-				<def>MF_StandardMuzzleFalshTwo</def>
-				<drawSize>(0.6,0.6)</drawSize>
-				<offsets>
-					<li>(0.5,0.064)</li>
-				</offsets>
-			</li>
-		</modExtensions>
-    <equippedStatOffsets>
-  <MoveSpeed>-0.25</MoveSpeed>
-</equippedStatOffsets>
-
-    <weaponTags>
-      <li>Gun</li>
-      <li>IndustrialGunAdvanced</li>
-	  <li>IndustrialGun</li>
-	  <li>MWPAR</li>
-	  <li>MWP</li>
-    <li>MWPRUS</li>
-    <li>MWPINSURGENT</li>
-    </weaponTags>
-
-  </ThingDef>
+ 
 
   <!-- Oden SNP -->
 <ThingDef ParentName="GOGWeaponGun">
@@ -4062,7 +3963,7 @@
 
   </ThingDef>	
 
- 
+  
 
   <!-- SCAR-17 SNP -->
 
@@ -4192,7 +4093,7 @@
     </statBases>
 <recipeMaker>
     <researchPrerequisites>
-	<li>GOG_Research_AdvGasOperations</li>
+	<li>GOG_Research_Modernisation</li>
 </researchPrerequisites>
   <skillRequirements>
     <Crafting>6</Crafting>
@@ -4291,7 +4192,6 @@
     </statBases>
 <recipeMaker>
     <researchPrerequisites>
-	<li>GOG_Research_AdvGasOperations</li>
   <li>GOG_Research_ACOGs</li>
 </researchPrerequisites>
   <skillRequirements>
@@ -4392,7 +4292,6 @@
     </statBases>
 <recipeMaker>
     <researchPrerequisites>
-	<li>GOG_Research_AdvGasOperations</li>
   <li>GOG_Research_Holographics</li>
 </researchPrerequisites>
   <skillRequirements>
@@ -4492,7 +4391,6 @@
     </statBases>
 <recipeMaker>
     <researchPrerequisites>
-	<li>GOG_Research_AdvGasOperations</li>
   <li>GOG_Research_QuickSup</li>
 </researchPrerequisites>
   <skillRequirements>
@@ -4566,6 +4464,7 @@
     </weaponTags>
 
   </ThingDef>
+ 
   <!-- TR2 THM -->
 <ThingDef ParentName="GOGWeaponGun">
     <defName>MW19_Gun_TR2_THM_BR</defName>
@@ -4592,7 +4491,6 @@
     </statBases>
 <recipeMaker>
     <researchPrerequisites>
-	<li>GOG_Research_AdvGasOperations</li>
   <li>GOG_Research_THMScopes</li>
 </researchPrerequisites>
   <skillRequirements>
@@ -4693,7 +4591,6 @@
     </statBases>
 <recipeMaker>
     <researchPrerequisites>
-	<li>GOG_Research_AdvGasOperations</li>
   <li>GOG_Research_VariScopes</li>
 </researchPrerequisites>
   <skillRequirements>
@@ -4754,6 +4651,7 @@
 				</offsets>
 			</li>
 		</modExtensions>
+
     <weaponTags>
       <li>Gun</li>
       <li>IndustrialGunAdvanced</li>
@@ -4767,5 +4665,6 @@
 
   </ThingDef>
 </Defs> 
+
 
                                                                          

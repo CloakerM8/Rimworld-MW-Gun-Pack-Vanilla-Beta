@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Defs>
-                                                                                       <!-- MW2 2022 -->
+                                                                                       <!-- MWII 2022 -->
   
                                                                            <!-- P220, P890 -->
   <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_P890_PST</defName>
+    <defName>MWII_Gun_P890_PST</defName>
     <label>P890 (P220)</label>
     <description>A streamlined handgun designed for straightforward handling and precise shot placement. Chambered for a heavier cartridge, it delivers strong stopping power with a steady, deliberate firing rhythm while maintaining a relatively slim profile.</description>
     <graphicData>
@@ -53,7 +53,7 @@
         <range>28</range>
         <burstShotCount>2</burstShotCount>
         <ticksBetweenBurstShots>7</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_P890</soundCast>
+        <soundCast>MWP_Shot_AutoPistol</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -100,7 +100,7 @@
   </ThingDef>
   <!-- P890 INF -->
   <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_P890_INF_PST</defName>
+    <defName>MWII_Gun_P890_INF_PST</defName>
     <label>P890 INF (P220)</label>
     <description>A streamlined handgun designed for straightforward handling and precise shot placement. Chambered for a heavier cartridge, it delivers strong stopping power with a steady, deliberate firing rhythm while maintaining a relatively slim profile. INF stands for Infantry. This variant represents the standardise weapon used by a soldier. It's good in build and good at medium to long range.</description>
     <graphicData>
@@ -137,7 +137,7 @@
 <smeltable>true</smeltable>
 <costList>
     <Steel>5</Steel>
-    <MW2_Gun_P890_PST>1</MW2_Gun_P890_PST>
+    <MWII_Gun_P890_PST>1</MWII_Gun_P890_PST>
     <ComponentIndustrial>1</ComponentIndustrial>
   </costList>
 
@@ -150,7 +150,7 @@
         <range>30</range>
         <burstShotCount>2</burstShotCount>
         <ticksBetweenBurstShots>7</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_P890</soundCast>
+        <soundCast>MWP_Shot_AutoPistol</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -198,7 +198,7 @@
   </ThingDef>
   <!-- P890  SF -->
 <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_P890_SF_PST</defName>
+    <defName>MWII_Gun_P890_SF_PST</defName>
     <label>P890 SF (P220)</label>
     <description>A streamlined handgun designed for straightforward handling and precise shot placement. Chambered for a heavier cartridge, it delivers strong stopping power with a steady, deliberate firing rhythm while maintaining a relatively slim profile. SF stands for Special Forces. This variant is equipped with a suppressor and more quality teched gear. Perfect for anyone who needs to be stealthy and efficient.</description>
     <graphicData>
@@ -234,7 +234,7 @@
 <smeltable>true</smeltable>
 <costList>
     <Steel>10</Steel>
-    <MW2_Gun_P890_PST>1</MW2_Gun_P890_PST>
+    <MWII_Gun_P890_PST>1</MWII_Gun_P890_PST>
     <ComponentIndustrial>2</ComponentIndustrial>
   </costList>
 
@@ -247,7 +247,7 @@
         <range>30</range>
         <burstShotCount>2</burstShotCount>
         <ticksBetweenBurstShots>7</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_P890_Sup</soundCast>
+        <soundCast>MWP_Shot_AutoPistolSup</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -285,7 +285,7 @@
   </ThingDef>
   <!-- P890  SNP -->
 		 <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_P890_SNP_PST</defName>
+    <defName>MWII_Gun_P890_SNP_PST</defName>
     <label>P890 SNP (P220)</label>
     <description>A streamlined handgun designed for straightforward handling and precise shot placement. Chambered for a heavier cartridge, it delivers strong stopping power with a steady, deliberate firing rhythm while maintaining a relatively slim profile.</description>
     <graphicData>
@@ -321,7 +321,7 @@
 <smeltable>true</smeltable>
 <costList>
     <Steel>10</Steel>
-    <MW2_Gun_P890_PST>1</MW2_Gun_P890_PST>
+    <MWII_Gun_P890_PST>1</MWII_Gun_P890_PST>
     <ComponentIndustrial>1</ComponentIndustrial>
   </costList>
 
@@ -334,7 +334,7 @@
         <range>36</range>
         <burstShotCount>2</burstShotCount>
         <ticksBetweenBurstShots>7</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_P890</soundCast>
+        <soundCast>MWP_Shot_AutoPistol</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -387,7 +387,7 @@
                                                                            <!-- Desert Eagle, 50 GS  -->
 															  
 	<ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_50GS_PST</defName>
+    <defName>MWII_Gun_50GS_PST</defName>
     <label>.50 GS (Desert Eagle)</label>
     <description>Built around a gas-operated system rarely seen in handguns, this design delivers extreme power at the cost of weight and recoil. Its heavy frame helps manage the force, but each shot remains deliberate, favoring impact over speed.</description>
     <graphicData>
@@ -435,7 +435,7 @@
         <range>30</range>
         <burstShotCount>1</burstShotCount>
         <ticksBetweenBurstShots>8</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_50GS</soundCast>
+        <soundCast>MWP_Shot_HandCannon</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -485,7 +485,7 @@
 															  
   <!-- 50 GS INF -->
   <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_50GS_INF_PST</defName>
+    <defName>MWII_Gun_50GS_INF_PST</defName>
     <label>.50 GS INF (Desert Eagle)</label>
     <description>Built around a gas-operated system rarely seen in handguns, this design delivers extreme power at the cost of weight and recoil. Its heavy frame helps manage the force, but each shot remains deliberate, favoring impact over speed.</description>
     <graphicData>
@@ -523,7 +523,7 @@
 <smeltable>true</smeltable>
 <costList>
     <Steel>5</Steel>
-    <MW2_Gun_50GS_PST>1</MW2_Gun_50GS_PST>
+    <MWII_Gun_50GS_PST>1</MWII_Gun_50GS_PST>
     <ComponentIndustrial>1</ComponentIndustrial>
   </costList>
 
@@ -536,7 +536,7 @@
         <range>35</range>
         <burstShotCount>1</burstShotCount>
         <ticksBetweenBurstShots>8</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_50GS</soundCast>
+        <soundCast>MWP_Shot_HandCannon</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -588,7 +588,7 @@
   
   <!-- 50 GS  SF -->
 <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_50GS_SF_PST</defName>
+    <defName>MWII_Gun_50GS_SF_PST</defName>
     <label>.50 GS SF (Desert Eagle)</label>
     <description>Built around a gas-operated system rarely seen in handguns, this design delivers extreme power at the cost of weight and recoil. Its heavy frame helps manage the force, but each shot remains deliberate, favoring impact over speed. SF stands for Special Forces. This variant is equipped with a suppressor and more quality teched gear. Perfect for anyone who needs to be stealthy and efficient.</description>
     <graphicData>
@@ -624,7 +624,7 @@
 <smeltable>true</smeltable>
 <costList>
     <Steel>10</Steel>
-    <MW2_Gun_50GS_PST>1</MW2_Gun_50GS_PST>
+    <MWII_Gun_50GS_PST>1</MWII_Gun_50GS_PST>
     <ComponentIndustrial>2</ComponentIndustrial>
   </costList>
 
@@ -637,7 +637,7 @@
         <range>32</range>
         <burstShotCount>1</burstShotCount>
         <ticksBetweenBurstShots>8</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_50GS_Sup</soundCast>
+        <soundCast>MWP_Shot_HandCannonSup</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -677,7 +677,7 @@
   </ThingDef>														  
   <!-- 50 GS  SNP -->
     <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_50GS_SNP_PST</defName>
+    <defName>MWII_Gun_50GS_SNP_PST</defName>
     <label>.50 GS SNP (Desert Eagle)</label>
     <description>Built around a gas-operated system rarely seen in handguns, this design delivers extreme power at the cost of weight and recoil. Its heavy frame helps manage the force, but each shot remains deliberate, favoring impact over speed.</description>
     <graphicData>
@@ -713,7 +713,7 @@
 <smeltable>true</smeltable>
 <costList>
     <Steel>10</Steel>
-    <MW2_Gun_50GS_PST>1</MW2_Gun_50GS_PST>
+    <MWII_Gun_50GS_PST>1</MWII_Gun_50GS_PST>
     <ComponentIndustrial>1</ComponentIndustrial>
   </costList>
 
@@ -726,7 +726,7 @@
         <range>38</range>
         <burstShotCount>1</burstShotCount>
         <ticksBetweenBurstShots>8</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_50GS</soundCast>
+        <soundCast>MWP_Shot_HandCannon</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -779,7 +779,7 @@
 
                                                                              <!-- Glock 17, X12  -->
 <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_X12_PST</defName>
+    <defName>MWII_Gun_X12_PST</defName>
     <label>X12 (Glock 17)</label>
     <description>A streamlined handgun designed for straightforward handling and precise shot placement. Chambered for a heavier cartridge, it delivers strong stopping power with a steady, deliberate firing rhythm while maintaining a relatively slim profile.</description>
     <graphicData>
@@ -828,7 +828,7 @@
         <range>28</range>
         <burstShotCount>3</burstShotCount>
         <ticksBetweenBurstShots>6</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_X12</soundCast>
+        <soundCast>MWP_Shot_AutoPistol</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -881,7 +881,7 @@
 															  
   <!-- X12 INF -->
   <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_X12_INF_PST</defName>
+    <defName>MWII_Gun_X12_INF_PST</defName>
     <label>X12 INF (Glock 17)</label>
     <description>A streamlined handgun designed for straightforward handling and precise shot placement. Chambered for a heavier cartridge, it delivers strong stopping power with a steady, deliberate firing rhythm while maintaining a relatively slim profile. INF stands for Infantry. This variant represents the standardise weapon used by a soldier. It's good in build and good at medium to long range.</description>
     <graphicData>
@@ -918,7 +918,7 @@
 <smeltable>true</smeltable>
 <costList>
     <Steel>5</Steel>
-    <MW2_Gun_X12_PST>1</MW2_Gun_X12_PST>
+    <MWII_Gun_X12_PST>1</MWII_Gun_X12_PST>
     <ComponentIndustrial>1</ComponentIndustrial>
   </costList>
 
@@ -931,7 +931,7 @@
         <range>33</range>
         <burstShotCount>3</burstShotCount>
         <ticksBetweenBurstShots>6</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_X12</soundCast>
+        <soundCast>MWP_Shot_AutoPistol</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -983,7 +983,7 @@
   
   <!-- X12  SF -->
 <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_X12_SF_PST</defName>
+    <defName>MWII_Gun_X12_SF_PST</defName>
     <label>X12 SF (Glock 17)</label>
     <description>A streamlined handgun designed for straightforward handling and precise shot placement. Chambered for a heavier cartridge, it delivers strong stopping power with a steady, deliberate firing rhythm while maintaining a relatively slim profile. SF stands for Special Forces. This variant is equipped with a suppressor and more quality teched gear. Perfect for anyone who needs to be stealthy and efficient.</description>
     <graphicData>
@@ -1019,7 +1019,7 @@
 <smeltable>true</smeltable>
 <costList>
     <Steel>10</Steel>
-    <MW2_Gun_X12_PST>1</MW2_Gun_X12_PST>
+    <MWII_Gun_X12_PST>1</MWII_Gun_X12_PST>
     <ComponentIndustrial>4</ComponentIndustrial>
   </costList>
 
@@ -1032,7 +1032,7 @@
         <range>30</range>
         <burstShotCount>3</burstShotCount>
         <ticksBetweenBurstShots>6</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_X12_Sup</soundCast>
+        <soundCast>MWP_Shot_AutoPistolSup</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -1071,7 +1071,7 @@
   </ThingDef>	
   <!-- X12  SNP -->
 			<ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_X12_SNP_PST</defName>
+    <defName>MWII_Gun_X12_SNP_PST</defName>
     <label>X12 SNP (Glock 17)</label>
     <description>A streamlined handgun designed for straightforward handling and precise shot placement. Chambered for a heavier cartridge, it delivers strong stopping power with a steady, deliberate firing rhythm while maintaining a relatively slim profile.</description>
     <graphicData>
@@ -1107,7 +1107,7 @@
 <smeltable>true</smeltable>
 <costList>
     <Steel>10</Steel>
-    <MW2_Gun_X12_PST>1</MW2_Gun_X12_PST>
+    <MWII_Gun_X12_PST>1</MWII_Gun_X12_PST>
     <ComponentIndustrial>1</ComponentIndustrial>
   </costList>
 
@@ -1120,7 +1120,7 @@
         <range>36</range>
         <burstShotCount>3</burstShotCount>
         <ticksBetweenBurstShots>6</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_X12</soundCast>
+        <soundCast>MWP_Shot_AutoPistol</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -1172,7 +1172,7 @@
  
                                                                                <!-- S&W 300 Magnum, Basilisk  -->
 	<ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_Basilisk_PST</defName>
+    <defName>MWII_Gun_Basilisk_PST</defName>
     <label>Basilisk (300 Magnum)</label>
     <description>A high-power cartridge designed for long-range performance, delivering strong velocity and energy over extended distances. Its increased recoil reflects its capability, favoring precision and impact where range and penetration are critical.</description>
     <graphicData>
@@ -1220,7 +1220,7 @@
         <range>30</range>
         <burstShotCount>1</burstShotCount>
         <ticksBetweenBurstShots>8</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_Basilisk</soundCast>
+        <soundCast>MWP_Shot_Revolver</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -1268,7 +1268,7 @@
 															  
   <!-- Basilisk INF -->
   <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_Basilisk_INF_PST</defName>
+    <defName>MWII_Gun_Basilisk_INF_PST</defName>
     <label>Basilisk INF (300 Magnum)</label>
     <description>A high-power cartridge designed for long-range performance, delivering strong velocity and energy over extended distances. Its increased recoil reflects its capability, favoring precision and impact where range and penetration are critical.</description>
     <graphicData>
@@ -1306,7 +1306,7 @@
 <smeltable>true</smeltable>
 <costList>
     <Steel>10</Steel>
-    <MW2_Gun_Basilisk_PST>1</MW2_Gun_Basilisk_PST>
+    <MWII_Gun_Basilisk_PST>1</MWII_Gun_Basilisk_PST>
     <ComponentIndustrial>1</ComponentIndustrial>
   </costList>
 
@@ -1319,7 +1319,7 @@
         <range>35</range>
         <burstShotCount>1</burstShotCount>
         <ticksBetweenBurstShots>8</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_Basilisk</soundCast>
+        <soundCast>MWP_Shot_Revolver</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -1366,7 +1366,7 @@
   <!-- Basilisk   SNP -->
 
    <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_Basilisk_SNP_PST</defName>
+    <defName>MWII_Gun_Basilisk_SNP_PST</defName>
     <label>Basilisk SNP (300 Magnum)</label>
     <description>A high-power cartridge designed for long-range performance, delivering strong velocity and energy over extended distances. Its increased recoil reflects its capability, favoring precision and impact where range and penetration are critical.</description>
     <graphicData>
@@ -1403,7 +1403,7 @@
 <smeltable>true</smeltable>
 <costList>
     <Steel>10</Steel>
-    <MW2_Gun_Basilisk_PST>1</MW2_Gun_Basilisk_PST>
+    <MWII_Gun_Basilisk_PST>1</MWII_Gun_Basilisk_PST>
     <ComponentIndustrial>1</ComponentIndustrial>
   </costList>
 
@@ -1416,7 +1416,7 @@
         <range>38</range>
         <burstShotCount>1</burstShotCount>
         <ticksBetweenBurstShots>8</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_Basilisk</soundCast>
+        <soundCast>MWP_Shot_Revolver</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -1465,7 +1465,7 @@
                                                                                <!-- Glock 18, X13 Auto  -->
 															  
 		<ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_X13Auto_PST</defName>
+    <defName>MWII_Gun_X13Auto_PST</defName>
     <label>X13 Auto (Glock 18)</label>
     <description>A fully automatic handgun built for extreme rate of fire in a compact form. Its lightweight frame allows rapid bursts at close range, emphasizing volume and speed over precision.</description>
     <graphicData>
@@ -1514,7 +1514,7 @@
         <range>25</range>
         <burstShotCount>5</burstShotCount>
         <ticksBetweenBurstShots>4</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_X12</soundCast>
+        <soundCast>MWP_Shot_AutoPistol</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -1565,7 +1565,7 @@
 															  
   <!-- X13 Auto INF -->
   <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_X13Auto_INF_PST</defName>
+    <defName>MWII_Gun_X13Auto_INF_PST</defName>
     <label>X13 Auto INF (Glock 18)</label>
     <description>A fully automatic handgun built for extreme rate of fire in a compact form. Its lightweight frame allows rapid bursts at close range, emphasizing volume and speed over precision. INF stands for Infantry. This variant represents the standardise weapon used by a soldier. It's good in build and good at medium to long range.</description>
     <graphicData>
@@ -1603,7 +1603,7 @@
 <smeltable>true</smeltable>
 <costList>
     <Steel>5</Steel>
-    <MW2_Gun_X13Auto_PST>1</MW2_Gun_X13Auto_PST>
+    <MWII_Gun_X13Auto_PST>1</MWII_Gun_X13Auto_PST>
     <ComponentIndustrial>1</ComponentIndustrial>
   </costList>
 
@@ -1616,7 +1616,7 @@
         <range>30</range>
         <burstShotCount>6</burstShotCount>
         <ticksBetweenBurstShots>4</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_X12</soundCast>
+        <soundCast>MWP_Shot_AutoPistol</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -1664,7 +1664,7 @@
   
   <!-- X13 Auto  SF -->
 <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_X13Auto_SF_PST</defName>
+    <defName>MWII_Gun_X13Auto_SF_PST</defName>
     <label>X13 Auto SF (Glock 18)</label>
     <description>A fully automatic handgun built for extreme rate of fire in a compact form. Its lightweight frame allows rapid bursts at close range, emphasizing volume and speed over precision. SF stands for Special Forces. This variant is equipped with a suppressor and more quality teched gear. Perfect for anyone who needs to be stealthy and efficient.</description>
     <graphicData>
@@ -1701,7 +1701,7 @@
 <smeltable>true</smeltable>
 <costList>
     <Steel>10</Steel>
-    <MW2_Gun_X13Auto_PST>1</MW2_Gun_X13Auto_PST>
+    <MWII_Gun_X13Auto_PST>1</MWII_Gun_X13Auto_PST>
     <ComponentIndustrial>2</ComponentIndustrial>
   </costList>
 
@@ -1714,7 +1714,7 @@
         <range>28</range>
         <burstShotCount>6</burstShotCount>
         <ticksBetweenBurstShots>4</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_X12_Sup</soundCast>
+        <soundCast>MWP_Shot_AutoPistolSup</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -1752,7 +1752,7 @@
   </ThingDef>		
   <!-- X13 Auto SNP -->
 	<ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_X13Auto_SNP_PST</defName>
+    <defName>MWII_Gun_X13Auto_SNP_PST</defName>
     <label>X13 Auto SNP (Glock 18)</label>
     <description>A fully automatic handgun built for extreme rate of fire in a compact form. Its lightweight frame allows rapid bursts at close range, emphasizing volume and speed over precision.</description>
     <graphicData>
@@ -1789,7 +1789,7 @@
 <smeltable>true</smeltable>
 <costList>
     <Steel>10</Steel>
-    <MW2_Gun_X13Auto_PST>1</MW2_Gun_X13Auto_PST>
+    <MWII_Gun_X13Auto_PST>1</MWII_Gun_X13Auto_PST>
     <ComponentIndustrial>1</ComponentIndustrial>
   </costList>
 
@@ -1802,7 +1802,7 @@
         <range>33</range>
         <burstShotCount>5</burstShotCount>
         <ticksBetweenBurstShots>4</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_X12</soundCast>
+        <soundCast>MWP_Shot_AutoPistol</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -1854,7 +1854,7 @@
                                                                                <!-- G18 Roni, X13 Impact  -->
 															  
 		<ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_X13Impact_PST</defName>
+    <defName>MWII_Gun_X13Impact_PST</defName>
     <label>X13 Impact (Glock 18 Roni)</label>
     <description>Housed within a stabilizing conversion kit, this configuration transforms the platform into a compact carbine-style system. Added support points and improved handling make its high rate of fire more controllable, extending its effectiveness beyond typical handgun range.</description>
     <graphicData>
@@ -1904,7 +1904,7 @@
         <range>29</range>
         <burstShotCount>5</burstShotCount>
         <ticksBetweenBurstShots>4</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_X12</soundCast>
+        <soundCast>MWP_Shot_AutoPistol</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -1952,7 +1952,7 @@
 															  
   <!-- X13 Impact INF -->
 <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_X13Impact_INF_PST</defName>
+    <defName>MWII_Gun_X13Impact_INF_PST</defName>
     <label>X13 Impact INF (Glock 18 Roni)</label>
     <description>Housed within a stabilizing conversion kit, this configuration transforms the platform into a compact carbine-style system. Added support points and improved handling make its high rate of fire more controllable, extending its effectiveness beyond typical handgun range.</description>
     <graphicData>
@@ -1990,7 +1990,7 @@
 <smeltable>true</smeltable>
 <costList>
     <Steel>5</Steel>
-    <MW2_Gun_X13Impact_PST>1</MW2_Gun_X13Impact_PST>
+    <MWII_Gun_X13Impact_PST>1</MWII_Gun_X13Impact_PST>
     <ComponentIndustrial>1</ComponentIndustrial>
   </costList>
 
@@ -2003,7 +2003,7 @@
         <range>34</range>
         <burstShotCount>5</burstShotCount>
         <ticksBetweenBurstShots>4</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_X12</soundCast>
+        <soundCast>MWP_Shot_AutoPistol</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -2054,7 +2054,7 @@
   
   <!-- X13 Impact  SF -->
 	<ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_X13Impact_SF_PST</defName>
+    <defName>MWII_Gun_X13Impact_SF_PST</defName>
     <label>X13 Impact SF (Glock 18 Roni)</label>
     <description>Housed within a stabilizing conversion kit, this configuration transforms the platform into a compact carbine-style system. Added support points and improved handling make its high rate of fire more controllable, extending its effectiveness beyond typical handgun range. SF stands for Special Forces. This variant is equipped with a suppressor and more quality teched gear. Perfect for anyone who needs to be stealthy and efficient.</description>
     <graphicData>
@@ -2091,7 +2091,7 @@
 <smeltable>true</smeltable>
 <costList>
     <Steel>10</Steel>
-    <MW2_Gun_X13Impact_PST>1</MW2_Gun_X13Impact_PST>
+    <MWII_Gun_X13Impact_PST>1</MWII_Gun_X13Impact_PST>
     <ComponentIndustrial>2</ComponentIndustrial>
   </costList>
 
@@ -2104,7 +2104,7 @@
         <range>31</range>
         <burstShotCount>5</burstShotCount>
         <ticksBetweenBurstShots>4</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_X12_Sup</soundCast>
+        <soundCast>MWP_Shot_AutoPistolSup</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -2140,7 +2140,7 @@
     </ThingDef>
   <!-- X13 Impact  SNP -->
     	<ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_X13Impact_SNP_PST</defName>
+    <defName>MWII_Gun_X13Impact_SNP_PST</defName>
     <label>X13 Impact SNP (Glock 18 Roni)</label>
     <description>Housed within a stabilizing conversion kit, this configuration transforms the platform into a compact carbine-style system. Added support points and improved handling make its high rate of fire more controllable, extending its effectiveness beyond typical handgun range.</description>
     <graphicData>
@@ -2177,7 +2177,7 @@
 <smeltable>true</smeltable>
 <costList>
     <Steel>10</Steel>
-    <MW2_Gun_X13Impact_PST>1</MW2_Gun_X13Impact_PST>
+    <MWII_Gun_X13Impact_PST>1</MWII_Gun_X13Impact_PST>
     <ComponentIndustrial>1</ComponentIndustrial>
   </costList>
 
@@ -2190,7 +2190,7 @@
         <range>37</range>
         <burstShotCount>5</burstShotCount>
         <ticksBetweenBurstShots>4</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_X12</soundCast>
+        <soundCast>MWP_Shot_AutoPistol</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -2241,7 +2241,7 @@
 
                                                                                <!--  Deagle Auto Mod, GS Magna  -->
 		<ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_50GSMagna_PST</defName>
+    <defName>MWII_Gun_50GSMagna_PST</defName>
     <label>.50 GS Magna (Deagle Auto Mod)</label>
     <description>Modified for automatic fire, this configuration pushes the platform beyond its original design limits. The heavy frame helps absorb some of the force, but its extreme recoil and power make it difficult to control, favoring raw output over precision.</description>
     <graphicData>
@@ -2277,7 +2277,7 @@
 <smeltable>true</smeltable>
 <costList>
     <Steel>10</Steel>
-    <MW2_Gun_50GS_PST>1</MW2_Gun_50GS_PST>
+    <MWII_Gun_50GS_PST>1</MWII_Gun_50GS_PST>
     <ComponentIndustrial>3</ComponentIndustrial>
   </costList>
 
@@ -2290,7 +2290,7 @@
         <range>30</range>
         <burstShotCount>2</burstShotCount>
         <ticksBetweenBurstShots>8</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_50GS</soundCast>
+        <soundCast>MWP_Shot_HandCannon</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -2338,7 +2338,7 @@
 															  
   <!-- GS Magna INF -->
   <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_50GSMagna_INF_PST</defName>
+    <defName>MWII_Gun_50GSMagna_INF_PST</defName>
     <label>.50 GS Magna INF (Deagle Auto Mod)</label>
     <description>Modified for automatic fire, this configuration pushes the platform beyond its original design limits. The heavy frame helps absorb some of the force, but its extreme recoil and power make it difficult to control, favoring raw output over precision. INF stands for Infantry. This variant represents the standardise weapon used by a soldier. It's good in build and good at medium to long range.</description>
     <graphicData>
@@ -2375,7 +2375,7 @@
 <smeltable>true</smeltable>
 <costList>
     <Steel>5</Steel>
-    <MW2_Gun_50GSMagna_PST>1</MW2_Gun_50GSMagna_PST>
+    <MWII_Gun_50GSMagna_PST>1</MWII_Gun_50GSMagna_PST>
     <ComponentIndustrial>1</ComponentIndustrial>
   </costList>
 
@@ -2388,7 +2388,7 @@
         <range>35</range>
         <burstShotCount>2</burstShotCount>
         <ticksBetweenBurstShots>8</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_50GS</soundCast>
+        <soundCast>MWP_Shot_HandCannon</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -2435,7 +2435,7 @@
   
   <!-- GS Magna  SF -->
 <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_50GSMagna_SF_PST</defName>
+    <defName>MWII_Gun_50GSMagna_SF_PST</defName>
     <label>.50 GS Magna SF (Deagle Auto Mod)</label>
     <description>Modified for automatic fire, this configuration pushes the platform beyond its original design limits. The heavy frame helps absorb some of the force, but its extreme recoil and power make it difficult to control, favoring raw output over precision. SF stands for Special Forces. This variant is equipped with a suppressor and more quality teched gear. Perfect for anyone who needs to be stealthy and efficient.</description>
     <graphicData>
@@ -2472,7 +2472,7 @@
 <smeltable>true</smeltable>
 <costList>
     <Steel>10</Steel>
-    <MW2_Gun_50GSMagna_PST>1</MW2_Gun_50GSMagna_PST>
+    <MWII_Gun_50GSMagna_PST>1</MWII_Gun_50GSMagna_PST>
     <ComponentIndustrial>3</ComponentIndustrial>
   </costList>
 
@@ -2485,7 +2485,7 @@
         <range>32</range>
         <burstShotCount>2</burstShotCount>
         <ticksBetweenBurstShots>8</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_50GS_Sup</soundCast>
+        <soundCast>MWP_Shot_HandCannonSup</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -2523,7 +2523,7 @@
   </ThingDef>				
   <!-- GS Magna  SNP -->
    <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_50GSMagna_SNP_PST</defName>
+    <defName>MWII_Gun_50GSMagna_SNP_PST</defName>
     <label>.50 GS Magna SNP (Deagle Auto Mod)</label>
     <description>Modified for automatic fire, this configuration pushes the platform beyond its original design limits. The heavy frame helps absorb some of the force, but its extreme recoil and power make it difficult to control, favoring raw output over precision.</description>
     <graphicData>
@@ -2560,7 +2560,7 @@
 <smeltable>true</smeltable>
 <costList>
     <Steel>10</Steel>
-    <MW2_Gun_50GSMagna_PST>1</MW2_Gun_50GSMagna_PST>
+    <MWII_Gun_50GSMagna_PST>1</MWII_Gun_50GSMagna_PST>
     <ComponentIndustrial>1</ComponentIndustrial>
   </costList>
 
@@ -2573,7 +2573,7 @@
         <range>38</range>
         <burstShotCount>2</burstShotCount>
         <ticksBetweenBurstShots>8</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_50GS</soundCast>
+        <soundCast>MWP_Shot_HandCannon</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -2621,7 +2621,7 @@
                                                                                <!-- TEC-9, FTAC Siege  -->
 															  
 	<ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_FTACSiege_PST</defName>
+    <defName>MWII_Gun_FTACSiege_PST</defName>
     <label>FTAC Siege (TEC-9)</label>
     <description>A simple automatic weapon built around a blowback system with a tubular receiver. Its high rate of fire and large magazine capacity favor sustained bursts at close range, though its basic design makes control more difficult during continuous fire.</description>
     <graphicData>
@@ -2669,7 +2669,7 @@
         <range>25</range>
         <burstShotCount>5</burstShotCount>
         <ticksBetweenBurstShots>4</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_FTACSiege</soundCast>
+        <soundCast>MWP_Shot_MachinePistol</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -2717,7 +2717,7 @@
 															  
   <!-- FTAC Siege INF -->
   <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_FTACSiege_INF_PST</defName>
+    <defName>MWII_Gun_FTACSiege_INF_PST</defName>
     <label>FTAC Siege INF (TEC-9)</label>
     <description>A simple automatic weapon built around a blowback system with a tubular receiver. Its high rate of fire and large magazine capacity favor sustained bursts at close range, though its basic design makes control more difficult during continuous fire.</description>
     <graphicData>
@@ -2755,7 +2755,7 @@
 <smeltable>true</smeltable>
 <costList>
     <Steel>5</Steel>
-    <MW2_Gun_FTACSiege_PST>1</MW2_Gun_FTACSiege_PST>
+    <MWII_Gun_FTACSiege_PST>1</MWII_Gun_FTACSiege_PST>
     <ComponentIndustrial>1</ComponentIndustrial>
   </costList>
 
@@ -2768,7 +2768,7 @@
         <range>30</range>
         <burstShotCount>5</burstShotCount>
         <ticksBetweenBurstShots>4</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_FTACSiege</soundCast>
+        <soundCast>MWP_Shot_MachinePistol</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -2816,7 +2816,7 @@
   
   <!-- FTAC Siege  SF -->
 <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_FTACSiege_SF_PST</defName>
+    <defName>MWII_Gun_FTACSiege_SF_PST</defName>
     <label>FTAC Siege SF (TEC-9)</label>
     <description>A simple automatic weapon built around a blowback system with a tubular receiver. Its high rate of fire and large magazine capacity favor sustained bursts at close range, though its basic design makes control more difficult during continuous fire. SF stands for Special Forces. This variant is equipped with a supressor and more quality teched gear. Perfect for anyone who needs to be stealthy and efficent.</description>
     <graphicData>
@@ -2853,7 +2853,7 @@
 <smeltable>true</smeltable>
 <costList>
     <Steel>10</Steel>
-    <MW2_Gun_FTACSiege_PST>1</MW2_Gun_FTACSiege_PST>
+    <MWII_Gun_FTACSiege_PST>1</MWII_Gun_FTACSiege_PST>
     <ComponentIndustrial>2</ComponentIndustrial>
   </costList>
 
@@ -2866,7 +2866,7 @@
         <range>27</range>
         <burstShotCount>5</burstShotCount>
         <ticksBetweenBurstShots>4</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_FTACSiege_Sup</soundCast>
+        <soundCast>MWP_Shot_MachinePistolSup</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -2904,7 +2904,7 @@
   </ThingDef>			
   <!-- FTAC Siege  SNP -->
   <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_FTACSiege_SNP_PST</defName>
+    <defName>MWII_Gun_FTACSiege_SNP_PST</defName>
     <label>FTAC Siege SNP (TEC-9)</label>
     <description>A simple automatic weapon built around a blowback system with a tubular receiver. Its high rate of fire and large magazine capacity favor sustained bursts at close range, though its basic design makes control more difficult during continuous fire.</description>
     <graphicData>
@@ -2941,7 +2941,7 @@
 <smeltable>true</smeltable>
 <costList>
     <Steel>10</Steel>
-    <MW2_Gun_FTACSiege_PST>1</MW2_Gun_FTACSiege_PST>
+    <MWII_Gun_FTACSiege_PST>1</MWII_Gun_FTACSiege_PST>
     <ComponentIndustrial>1</ComponentIndustrial>
   </costList>
 
@@ -2954,7 +2954,7 @@
         <range>25</range>
         <burstShotCount>5</burstShotCount>
         <ticksBetweenBurstShots>4</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_FTACSiege</soundCast>
+        <soundCast>MWP_Shot_MachinePistol</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -3004,7 +3004,7 @@
                                                                                  <!-- Staccato P, 9MM Daemon  -->
 															  
 	<ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_9MMDaemon_PST</defName>
+    <defName>MWII_Gun_9MMDaemon_PST</defName>
     <label>9MM Daemon (Staccato P)</label>
     <description>A precision-focused handgun built on a refined frame with a crisp trigger and strong recoil control. Its design favors fast, accurate shooting, allowing confident shot placement during rapid engagements.</description>
     <graphicData>
@@ -3052,7 +3052,7 @@
         <range>28</range>
         <burstShotCount>3</burstShotCount>
         <ticksBetweenBurstShots>7</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_9MMDaemon</soundCast>
+        <soundCast>MWP_Shot_AutoPistol</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -3100,7 +3100,7 @@
 															  
   <!-- 9MM Daemon INF -->
   <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_9MMDaemon_INF_PST</defName>
+    <defName>MWII_Gun_9MMDaemon_INF_PST</defName>
     <label>9MM Daemon INF (Staccato P)</label>
     <description>A precision-focused handgun built on a refined frame with a crisp trigger and strong recoil control. Its design favors fast, accurate shooting, allowing confident shot placement during rapid engagements. INF stands for Infantry. This variant represents the standardise weapon used by a soldier. It's good in build and good at medium to long range.</description>
     <graphicData>
@@ -3137,7 +3137,7 @@
 <smeltable>true</smeltable>
 <costList>
     <Steel>5</Steel>
-    <MW2_Gun_9MMDaemon_PST>1</MW2_Gun_9MMDaemon_PST>
+    <MWII_Gun_9MMDaemon_PST>1</MWII_Gun_9MMDaemon_PST>
     <ComponentIndustrial>1</ComponentIndustrial>
   </costList>
 
@@ -3150,7 +3150,7 @@
         <range>43</range>
         <burstShotCount>3</burstShotCount>
         <ticksBetweenBurstShots>7</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_9MMDaemon</soundCast>
+        <soundCast>MWP_Shot_AutoPistol</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -3197,7 +3197,7 @@
   </ThingDef>		
   <!-- 9MM Daemon  SF -->
 <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_9MMDaemon_SF_PST</defName>
+    <defName>MWII_Gun_9MMDaemon_SF_PST</defName>
     <label>9MM Daemon SF (Staccato P)</label>
     <description>A precision-focused handgun built on a refined frame with a crisp trigger and strong recoil control. Its design favors fast, accurate shooting, allowing confident shot placement during rapid engagements. SF stands for Special Forces. This variant is equipped with a suppressor and more quality teched gear. Perfect for anyone who needs to be stealthy and efficient.</description>
     <graphicData>
@@ -3233,7 +3233,7 @@
 <smeltable>true</smeltable>
 <costList>
     <Steel>10</Steel>
-    <MW2_Gun_9MMDaemon_PST>1</MW2_Gun_9MMDaemon_PST>
+    <MWII_Gun_9MMDaemon_PST>1</MWII_Gun_9MMDaemon_PST>
     <ComponentIndustrial>2</ComponentIndustrial>
   </costList>
 
@@ -3246,7 +3246,7 @@
         <range>30</range>
         <burstShotCount>3</burstShotCount>
         <ticksBetweenBurstShots>7</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_9MMDaemon</soundCast>
+        <soundCast>MWP_Shot_AutoPistol</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -3285,7 +3285,7 @@
   </ThingDef>		
   <!-- 9MM Daemon  SNP -->
    <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_9MMDaemon_SNP_PST</defName>
+    <defName>MWII_Gun_9MMDaemon_SNP_PST</defName>
     <label>9MM Daemon SNP (Staccato P)</label>
     <description>A precision-focused handgun built on a refined frame with a crisp trigger and strong recoil control. Its design favors fast, accurate shooting, allowing confident shot placement during rapid engagements.</description>
     <graphicData>
@@ -3321,7 +3321,7 @@
 <smeltable>true</smeltable>
 <costList>
     <Steel>10</Steel>
-    <MW2_Gun_9MMDaemon_PST>1</MW2_Gun_9MMDaemon_PST>
+    <MWII_Gun_9MMDaemon_PST>1</MWII_Gun_9MMDaemon_PST>
     <ComponentIndustrial>1</ComponentIndustrial>
   </costList>
 
@@ -3334,7 +3334,7 @@
         <range>36</range>
         <burstShotCount>3</burstShotCount>
         <ticksBetweenBurstShots>7</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_9MMDaemon</soundCast>
+        <soundCast>MWP_Shot_AutoPistol</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>

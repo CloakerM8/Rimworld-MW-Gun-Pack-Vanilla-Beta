@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8" ?>
 <Defs>
-                                                                                                 <!-- MW2 2022 -->
+                                                                                                 <!-- MWII 2022 -->
                                                             <!-- M4A1 URGI, M4 -->
   <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_M4_AR</defName>
+    <defName>MWII_Gun_M4_AR</defName>
     <label>M4 (M4 URGI)</label>
     <description>A modern, mission-ready assault rifle built around an improved upper receiver architecture. It emphasizes modularity and adaptability, featuring a free-floating handguard designed for seamless integration of optics, aiming devices, and tactical accessories. Balanced handling, controllable recoil, and a consistent rate of fire make it effective across close to mid-range engagements, allowing operators to tailor the platform to aggressive, mobile fighting or more deliberate, precision-focused roles.</description>
     <graphicData>
@@ -52,7 +52,7 @@
         <range>31</range>
         <burstShotCount>6</burstShotCount>
         <ticksBetweenBurstShots>5</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_M4URGI</soundCast>
+        <soundCast>MWP_Shot_ARStyle</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -98,7 +98,7 @@
 
   <!-- M4 INF -->
    <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_M4_INF_AR</defName>
+    <defName>MWII_Gun_M4_INF_AR</defName>
     <label>M4 INF (M4 URGI)</label>
     <description>A modern, mission-ready assault rifle built around an improved upper receiver architecture. It emphasizes modularity and adaptability, featuring a free-floating handguard designed for seamless integration of optics, aiming devices, and tactical accessories. Balanced handling, controllable recoil, and a consistent rate of fire make it effective across close to mid-range engagements, allowing operators to tailor the platform to aggressive, mobile fighting or more deliberate, precision-focused roles. INF stands for Infantry. This variant represents the standardise weapon used by a soldier. It's good in build and good at medium to long range.</description>
     <graphicData>
@@ -135,7 +135,7 @@
 <smeltable>true</smeltable>
 <costList>
     <Steel>5</Steel>
-    <MW2_Gun_M4_AR>1</MW2_Gun_M4_AR>
+    <MWII_Gun_M4_AR>1</MWII_Gun_M4_AR>
     <ComponentIndustrial>1</ComponentIndustrial>
   </costList>
 
@@ -148,7 +148,7 @@
         <range>36</range>
         <burstShotCount>6</burstShotCount>
         <ticksBetweenBurstShots>5</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_M4URGI</soundCast>
+        <soundCast>MWP_Shot_ARStyle</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -193,7 +193,7 @@
   </ThingDef>
   <!-- M4 CQC -->
   <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_M4_CQC_AR</defName>
+    <defName>MWII_Gun_M4_CQC_AR</defName>
     <label>M4 CQC (M4 URGI)</label>
     <description>A modern, mission-ready assault rifle built around an improved upper receiver architecture. It emphasizes modularity and adaptability, featuring a free-floating handguard designed for seamless integration of optics, aiming devices, and tactical accessories. Balanced handling, controllable recoil, and a consistent rate of fire make it effective across close to mid-range engagements, allowing operators to tailor the platform to aggressive, mobile fighting or more deliberate, precision-focused roles. CQC stands for Close Quaters Combat. This variant is designed for upclose encounters like room clearing and urban warfare. Sacrifices long range for better short range accuracy.</description>
     <graphicData>
@@ -229,7 +229,7 @@
 <smeltable>true</smeltable>
 <costList>
 <Steel>3</Steel>
-<MW2_Gun_M4_AR>1</MW2_Gun_M4_AR>
+<MWII_Gun_M4_AR>1</MWII_Gun_M4_AR>
 <ComponentIndustrial>1</ComponentIndustrial>
   </costList>
 
@@ -242,7 +242,7 @@
         <range>33</range>
         <burstShotCount>5</burstShotCount>
         <ticksBetweenBurstShots>5</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_M4URGI</soundCast>
+        <soundCast>MWP_Shot_ARStyle</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -288,7 +288,7 @@
 
   <!-- M4 SF -->
    <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_M4_SF_AR</defName>
+    <defName>MWII_Gun_M4_SF_AR</defName>
     <label>M4 SF (M4 URGI)</label>
     <description>A modern, mission-ready assault rifle built around an improved upper receiver architecture. It emphasizes modularity and adaptability, featuring a free-floating handguard designed for seamless integration of optics, aiming devices, and tactical accessories. Balanced handling, controllable recoil, and a consistent rate of fire make it effective across close to mid-range engagements, allowing operators to tailor the platform to aggressive, mobile fighting or more deliberate, precision-focused roles. SF stands for Special Forces. This variant is equipped with a supressor and more quality teched gear. Perfect for anyone who needs to be stealthy and efficient.</description>
     <graphicData>
@@ -324,7 +324,7 @@
 <smeltable>true</smeltable>
 <costList>
 <Steel>10</Steel>
-<MW2_Gun_M4_AR>1</MW2_Gun_M4_AR>
+<MWII_Gun_M4_AR>1</MWII_Gun_M4_AR>
 <ComponentIndustrial>2</ComponentIndustrial>
   </costList>
 
@@ -337,7 +337,7 @@
         <range>33</range>
         <burstShotCount>5</burstShotCount>
         <ticksBetweenBurstShots>5</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_M4URGISup</soundCast>
+        <soundCast>MWP_Shot_ARStyleSup</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -377,7 +377,7 @@
 
   <!-- M4 THM -->
    <ThingDef ParentName="GOGWeaponGun">
- <defName>MW2_Gun_M4_THM_AR</defName>
+ <defName>MWII_Gun_M4_THM_AR</defName>
     <label>M4 THM (M4 URGI)</label>
     <description>A modern, mission-ready assault rifle built around an improved upper receiver architecture. It emphasizes modularity and adaptability, featuring a free-floating handguard designed for seamless integration of optics, aiming devices, and tactical accessories. Balanced handling, controllable recoil, and a consistent rate of fire make it effective across close to mid-range engagements, allowing operators to tailor the platform to aggressive, mobile fighting or more deliberate, precision-focused roles. THM stands for Thermals. This variant is equipped with a Thermal Scope. Being able to see your target lit up like a Christmas Tree makes target acquisition easier. However, when the target gets closer it becomes harder to see.</description>
     <graphicData>
@@ -413,7 +413,7 @@
 <smeltable>true</smeltable>
 <costList>
 <Steel>10</Steel>
-<MW2_Gun_M4_AR>1</MW2_Gun_M4_AR>
+<MWII_Gun_M4_AR>1</MWII_Gun_M4_AR>
 <ComponentIndustrial>3</ComponentIndustrial>
   </costList>
 
@@ -426,7 +426,7 @@
         <range>36</range>
         <burstShotCount>5</burstShotCount>
         <ticksBetweenBurstShots>5</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_M4URGI</soundCast>
+        <soundCast>MWP_Shot_ARStyle</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -472,7 +472,7 @@
 
     <!-- M4 SNP -->
   <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_M4_SNP_AR</defName>
+    <defName>MWII_Gun_M4_SNP_AR</defName>
     <label>M4 SNP(M4 URGI)</label>
     <description>A modern, mission-ready assault rifle built around an improved upper receiver architecture. It emphasizes modularity and adaptability, featuring a free-floating handguard designed for seamless integration of optics, aiming devices, and tactical accessories. Balanced handling, controllable recoil, and a consistent rate of fire make it effective across close to mid-range engagements, allowing operators to tailor the platform to aggressive, mobile fighting or more deliberate, precision-focused roles. SNP stands for Sniper. Not everyone is a Marksman but that doesn't stop someone from trying. Lowering the ammo count for more better LR accuracy and range.</description>
     <graphicData>
@@ -508,7 +508,7 @@
 <smeltable>true</smeltable>
 <costList>
     <Steel>10</Steel>
-    <MW2_Gun_M4_AR>1</MW2_Gun_M4_AR>
+    <MWII_Gun_M4_AR>1</MWII_Gun_M4_AR>
     <ComponentIndustrial>1</ComponentIndustrial>
   </costList>
 
@@ -521,7 +521,7 @@
         <range>38</range>
         <burstShotCount>6</burstShotCount>
         <ticksBetweenBurstShots>5</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_M4URGI</soundCast>
+        <soundCast>MWP_Shot_ARStyle</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -571,7 +571,7 @@
   <!-- M4 Classic -->
 
   <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_M4_Classic_AR</defName>
+    <defName>MWII_Gun_M4_Classic_AR</defName>
     <label>M4 Classic (M4A1)</label>
     <description>A modern, mission-ready assault rifle built around an improved upper receiver architecture. It emphasizes modularity and adaptability, featuring a free-floating handguard designed for seamless integration of optics, aiming devices, and tactical accessories. Balanced handling, controllable recoil, and a consistent rate of fire make it effective across close to mid-range engagements, allowing operators to tailor the platform to aggressive, mobile fighting or more deliberate, precision-focused roles.</description>
     <graphicData>
@@ -620,7 +620,7 @@
         <range>31</range>
         <burstShotCount>5</burstShotCount>
         <ticksBetweenBurstShots>5</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_M4URGI</soundCast>
+        <soundCast>MWP_Shot_ARStyle</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -670,7 +670,7 @@
 
    <!-- M4 Iraq -->
   <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_M4_Iraq_AR</defName>
+    <defName>MWII_Gun_M4_Iraq_AR</defName>
     <label>M4 Iraq (M4A1)</label>
     <description>A modern, mission-ready assault rifle built around an improved upper receiver architecture. It emphasizes modularity and adaptability, featuring a free-floating handguard designed for seamless integration of optics, aiming devices, and tactical accessories. Balanced handling, controllable recoil, and a consistent rate of fire make it effective across close to mid-range engagements, allowing operators to tailor the platform to aggressive, mobile fighting or more deliberate, precision-focused roles. Special Variant.</description>
     <graphicData>
@@ -706,7 +706,7 @@
 <smeltable>true</smeltable>
 <costList>
     <Steel>3</Steel>
-    <MW2_Gun_M4_Classic_AR>1</MW2_Gun_M4_Classic_AR>
+    <MWII_Gun_M4_Classic_AR>1</MWII_Gun_M4_Classic_AR>
     <ComponentIndustrial>1</ComponentIndustrial>
   </costList>
 
@@ -719,7 +719,7 @@
         <range>33</range>
         <burstShotCount>5</burstShotCount>
         <ticksBetweenBurstShots>5</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_M4URGI</soundCast>
+        <soundCast>MWP_Shot_ARStyle</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -771,7 +771,7 @@
                                                               <!-- SCAR-L, TAQ-56 -->
                                                   
 		<ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_TAQ56_AR</defName>
+    <defName>MWII_Gun_TAQ56_AR</defName>
     <label>TAQ 56 (SCAR-L)</label>
     <description>A modular service rifle built to provide flexibility across diverse combat environments. Designed to replace the M4, it emphasizes durability, ergonomic handling, and compatibility with modern optics and accessories, making it suitable for both close-quarters and mid-range engagements.</description>
     <graphicData>
@@ -820,7 +820,7 @@
         <range>31</range>
         <burstShotCount>4</burstShotCount>
         <ticksBetweenBurstShots>8</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_TAQ56</soundCast>
+        <soundCast>MWP_Shot_ARStyle</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -868,7 +868,7 @@
 															  
   <!-- TAQ56 INF -->
   		<ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_TAQ56_INF_AR</defName>
+    <defName>MWII_Gun_TAQ56_INF_AR</defName>
     <label>TAQ 56 INF (SCAR-L)</label>
     <description>A modular service rifle built to provide flexibility across diverse combat environments. Designed for an intermediate cartridge, it emphasizes durability, ergonomic handling, and compatibility with modern optics and accessories, making it suitable for both close-quarters and mid-range engagements. INF stands for Infantry. This variant represents the standardise weapon used by a soldier. It's good in build and good at medium to long range. INF stands for Infantry. This variant represents the standardise weapon used by a soldier. It's good in build and good at medium to long range.</description>
     <graphicData>
@@ -906,7 +906,7 @@
 <smeltable>true</smeltable>
 <costList>
 <Steel>5</Steel>
-    <MW2_Gun_TAQ56_AR>1</MW2_Gun_TAQ56_AR>
+    <MWII_Gun_TAQ56_AR>1</MWII_Gun_TAQ56_AR>
     <ComponentIndustrial>1</ComponentIndustrial>
   </costList>
 
@@ -919,7 +919,7 @@
         <range>36</range>
         <burstShotCount>3</burstShotCount>
         <ticksBetweenBurstShots>10</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_TAQ56</soundCast>
+        <soundCast>MWP_Shot_ARStyle</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -966,7 +966,7 @@
   </ThingDef>		
   <!-- TAQ56 CQC -->
   		<ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_TAQ56_CQC_AR</defName>
+    <defName>MWII_Gun_TAQ56_CQC_AR</defName>
     <label>TAQ 56 CQC (SCAR-L)</label>
     <description>A modular service rifle built to provide flexibility across diverse combat environments. Designed to replace the M4, it emphasizes durability, ergonomic handling, and compatibility with modern optics and accessories, making it suitable for both close-quarters and mid-range engagements. CQC stands for Close Quaters Combat. This variant is designed for upclose encounters like room clearing and urban warfare. Sacrifices long range for better short range accuracy.</description>
     <graphicData>
@@ -1003,7 +1003,7 @@
 <smeltable>true</smeltable>
 <costList>
 <Steel>3</Steel>
-<MW2_Gun_TAQ56_AR>1</MW2_Gun_TAQ56_AR>
+<MWII_Gun_TAQ56_AR>1</MWII_Gun_TAQ56_AR>
 <ComponentIndustrial>1</ComponentIndustrial>
   </costList>
 
@@ -1016,7 +1016,7 @@
         <range>33</range>
         <burstShotCount>3</burstShotCount>
         <ticksBetweenBurstShots>10</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_TAQ56</soundCast>
+        <soundCast>MWP_Shot_ARStyle</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -1063,7 +1063,7 @@
   </ThingDef>	
   <!-- TAQ56 SF -->
   <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_TAQ56_SF_AR</defName>
+    <defName>MWII_Gun_TAQ56_SF_AR</defName>
     <label>TAQ 56 SF (SCAR-L)</label>
     <description>A modular service rifle built to provide flexibility across diverse combat environments. Designed to replace the M4, it emphasizes durability, ergonomic handling, and compatibility with modern optics and accessories, making it suitable for both close-quarters and mid-range engagements. SF stands for Special Forces. This variant is equipped with a supressor and more quality teched gear. Perfect for anyone who needs to be stealthy and efficient.</description>
     <graphicData>
@@ -1100,7 +1100,7 @@
 <smeltable>true</smeltable>
 <costList>
 <Steel>10</Steel>
-<MW2_Gun_TAQ56_AR>1</MW2_Gun_TAQ56_AR>
+<MWII_Gun_TAQ56_AR>1</MWII_Gun_TAQ56_AR>
 <ComponentIndustrial>2</ComponentIndustrial>
   </costList>
 
@@ -1113,7 +1113,7 @@
         <range>33</range>
         <burstShotCount>3</burstShotCount>
         <ticksBetweenBurstShots>10</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_TAQ56Sup</soundCast>
+        <soundCast>MWP_Shot_ARStyleSup</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -1152,7 +1152,7 @@
 											  
   <!-- TAQ56 THM -->
   		<ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_TAQ56_THM_AR</defName>
+    <defName>MWII_Gun_TAQ56_THM_AR</defName>
     <label>TAQ 56 THM (SCAR-L)</label>
     <description>A modular service rifle built to provide flexibility across diverse combat environments. Designed to replace the M4, it emphasizes durability, ergonomic handling, and compatibility with modern optics and accessories, making it suitable for both close-quarters and mid-range engagements. THM stands for Thermals. This variant is equipped with a Thermal Scope. Being able to see your target lit up like a Christmas Tree makes target acquisition easier. However, when the target gets closer it becomes harder to see.</description>
     <graphicData>
@@ -1189,7 +1189,7 @@
 <smeltable>true</smeltable>
 <costList>
 <Steel>10</Steel>
-<MW2_Gun_TAQ56_AR>1</MW2_Gun_TAQ56_AR>
+<MWII_Gun_TAQ56_AR>1</MWII_Gun_TAQ56_AR>
 <ComponentIndustrial>3</ComponentIndustrial>
   </costList>
 
@@ -1202,7 +1202,7 @@
         <range>34</range>
         <burstShotCount>3</burstShotCount>
         <ticksBetweenBurstShots>10</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_TAQ56</soundCast>
+        <soundCast>MWP_Shot_ARStyle</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -1250,7 +1250,7 @@
 
     <!-- TAQ56 SNP -->
 <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_TAQ56_SNP_AR</defName>
+    <defName>MWII_Gun_TAQ56_SNP_AR</defName>
     <label>TAQ 56 SNP (SCAR-L)</label>
     <description>A modular service rifle built to provide flexibility across diverse combat environments. Designed to replace the M4, it emphasizes durability, ergonomic handling, and compatibility with modern optics and accessories, making it suitable for both close-quarters and mid-range engagements. SNP stands for Sniper. Not everyone is a Marksman but that doesn't stop someone from trying. Lowering the ammo count for more better LR accuracy and range.</description>
     <graphicData>
@@ -1287,7 +1287,7 @@
 <smeltable>true</smeltable>
 <costList>
     <Steel>10</Steel>
-    <MW2_Gun_TAQ56_AR>1</MW2_Gun_TAQ56_AR>
+    <MWII_Gun_TAQ56_AR>1</MWII_Gun_TAQ56_AR>
     <ComponentIndustrial>1</ComponentIndustrial>
   </costList>
 
@@ -1300,7 +1300,7 @@
         <range>39</range>
         <burstShotCount>2</burstShotCount>
         <ticksBetweenBurstShots>8</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_TAQ56</soundCast>
+        <soundCast>MWP_Shot_ARStyle</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -1351,7 +1351,7 @@
                                                                 <!-- AK-103, Kastov 762 -->
 
 		<ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_Kastov762_AR</defName>
+    <defName>MWII_Gun_Kastov762_AR</defName>
     <label>Kastov 762 (AK-103)</label>
     <description>A modernized assault rifle that returns to the 7.62 cartridge, diverging from the earlier 5.45‑caliber of Soviet Rifles. Retaining the platform’s well‑known reliability, it emphasizes durability and consistent performance across a wide range of combat conditions.</description>
     <graphicData>
@@ -1399,7 +1399,7 @@
         <range>32</range>
         <burstShotCount>4</burstShotCount>
         <ticksBetweenBurstShots>8</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_Kastov762</soundCast>
+        <soundCast>MWP_Shot_AKStyle</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -1446,7 +1446,7 @@
 													  
   <!-- Kastov 762 INF -->
   		<ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_Kastov762_INF_AR</defName>
+    <defName>MWII_Gun_Kastov762_INF_AR</defName>
     <label>Kastov 762 INF (AK-103)</label>
     <description>A modernized assault rifle that returns to the 7.62 cartridge, diverging from the earlier 5.45‑caliber of Soviet Rifles. Retaining the platform’s well‑known reliability, it emphasizes durability and consistent performance across a wide range of combat conditions. INF stands for Infantry. This variant represents the standardise weapon used by a soldier. It's good in build and good at medium to long range. INF stands for Infantry. This variant represents the standardise weapon used by a soldier. It's good in build and good at medium to long range.</description>
     <graphicData>
@@ -1484,7 +1484,7 @@
 <smeltable>true</smeltable>
 <costList>
 <Steel>5</Steel>
-    <MW2_Gun_Kastov762_AR>1</MW2_Gun_Kastov762_AR>
+    <MWII_Gun_Kastov762_AR>1</MWII_Gun_Kastov762_AR>
     <ComponentIndustrial>1</ComponentIndustrial>
   </costList>
 
@@ -1497,7 +1497,7 @@
         <range>34</range>
         <burstShotCount>3</burstShotCount>
         <ticksBetweenBurstShots>10</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_Kastov762</soundCast>
+        <soundCast>MWP_Shot_AKStyle</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -1543,7 +1543,7 @@
   </ThingDef>
   <!-- Kastov 762 CQC -->
   		<ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_Kastov762_CQC_AR</defName>
+    <defName>MWII_Gun_Kastov762_CQC_AR</defName>
     <label>Kastov 762 CQC (AK-103)</label>
     <description>A modernized assault rifle that returns to the 7.62 cartridge, diverging from the earlier 5.45‑caliber of Soviet Rifles. Retaining the platform’s well‑known reliability, it emphasizes durability and consistent performance across a wide range of combat conditions. CQC stands for Close Quaters Combat. This variant is designed for upclose encounters like room clearing and urban warfare. Sacrifices long range for better short range accuracy.</description>
     <graphicData>
@@ -1580,7 +1580,7 @@
 <smeltable>true</smeltable>
 <costList>
 <Steel>3</Steel>
-<MW2_Gun_Kastov762_AR>1</MW2_Gun_Kastov762_AR>
+<MWII_Gun_Kastov762_AR>1</MWII_Gun_Kastov762_AR>
 <ComponentIndustrial>1</ComponentIndustrial>
   </costList>
 
@@ -1593,7 +1593,7 @@
         <range>32</range>
         <burstShotCount>3</burstShotCount>
         <ticksBetweenBurstShots>10</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_Kastov762</soundCast>
+        <soundCast>MWP_Shot_AKStyle</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -1639,7 +1639,7 @@
   </ThingDef>
   <!-- Kastov 762 SF -->
   		<ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_Kastov762_SF_AR</defName>
+    <defName>MWII_Gun_Kastov762_SF_AR</defName>
     <label>Kastov 762 SF (AK-103)</label>
     <description>A modernized assault rifle that returns to the 7.62 cartridge, diverging from the earlier 5.45‑caliber of Soviet Rifles. Retaining the platform’s well‑known reliability, it emphasizes durability and consistent performance across a wide range of combat conditions. SF stands for Special Forces. This variant is equipped with a supressor and more quality teched gear. Perfect for anyone who needs to be stealthy and efficient.</description>
     <graphicData>
@@ -1676,7 +1676,7 @@
 <smeltable>true</smeltable>
 <costList>
 <Steel>10</Steel>
-<MW2_Gun_Kastov762_AR>1</MW2_Gun_Kastov762_AR>
+<MWII_Gun_Kastov762_AR>1</MWII_Gun_Kastov762_AR>
 <ComponentIndustrial>2</ComponentIndustrial>
   </costList>
 
@@ -1689,7 +1689,7 @@
         <range>32</range>
         <burstShotCount>3</burstShotCount>
         <ticksBetweenBurstShots>10</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_Kastov762</soundCast>
+        <soundCast>MWP_Shot_AKStyle</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -1727,7 +1727,7 @@
  
   <!-- Kastov 762 THM -->
   <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_Kastov762_THM_AR</defName>
+    <defName>MWII_Gun_Kastov762_THM_AR</defName>
     <label>Kastov 762 THM (AK-103)</label>
     <description>A modernized assault rifle that returns to the 7.62 cartridge, diverging from the earlier 5.45‑caliber of Soviet Rifles. Retaining the platform’s well‑known reliability, it emphasizes durability and consistent performance across a wide range of combat conditions. THM stands for Thermals. This variant is equipped with a Thermal Scope. Being able to see your target lit up like a Christmas Tree makes target acquisition easier. However, when the target gets closer it becomes harder to see.</description>
     <graphicData>
@@ -1764,7 +1764,7 @@
 <smeltable>true</smeltable>
 <costList>
 <Steel>10</Steel>
-<MW2_Gun_Kastov762_AR>1</MW2_Gun_Kastov762_AR>
+<MWII_Gun_Kastov762_AR>1</MWII_Gun_Kastov762_AR>
 <ComponentIndustrial>3</ComponentIndustrial>
   </costList>
 
@@ -1777,7 +1777,7 @@
         <range>32</range>
         <burstShotCount>3</burstShotCount>
         <ticksBetweenBurstShots>10</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_Kastov762</soundCast>
+        <soundCast>MWP_Shot_AKStyle</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -1921,7 +1921,7 @@
 </ThingDef>
    <!-- Kastov 762 Zenitco -->
   		<ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_Kastov762_Zenitco_AR</defName>
+    <defName>MWII_Gun_Kastov762_Zenitco_AR</defName>
     <label>Kastov 762 Zenitco (AK-103)</label>
     <description>A modernized assault rifle that returns to the 7.62 cartridge, diverging from the earlier 5.45‑caliber of Soviet Rifles. Retaining the platform’s well‑known reliability, it emphasizes durability and consistent performance across a wide range of combat conditions. INF stands for Infantry. This variant represents the standardise weapon used by a soldier. It's good in build and good at medium to long range. INF stands for Infantry. This variant represents the standardise weapon used by a soldier. It's good in build and good at medium to long range.</description>
     <graphicData>
@@ -1971,7 +1971,7 @@
         <range>34</range>
         <burstShotCount>3</burstShotCount>
         <ticksBetweenBurstShots>10</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_Kastov762</soundCast>
+        <soundCast>MWP_Shot_AKStyle</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -2019,7 +2019,7 @@
                                                                  <!-- HK33, Lachmann 556 -->
 														  
 	<ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_Lachmann556_AR</defName>
+    <defName>MWII_Gun_Lachmann556_AR</defName>
     <label>Lachmann 556 (HK33)</label>
     <description>A streamlined assault rifle with a distinctly mechanical character, built around a proven operating system. Its balanced handling and dependable performance give it a purposeful feel in sustained engagements, favoring control and consistency over unnecessary complexity.</description>
     <graphicData>
@@ -2068,7 +2068,7 @@
         <range>31</range>
         <burstShotCount>5</burstShotCount>
         <ticksBetweenBurstShots>7</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_Lachmann556</soundCast>
+        <soundCast>MWP_Shot_ARStyle</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -2115,7 +2115,7 @@
 															  
   <!-- Lachmann 556 INF -->
   <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_Lachmann556_INF_AR</defName>
+    <defName>MWII_Gun_Lachmann556_INF_AR</defName>
     <label>Lachmann 556 INF (HK33)</label>
     <description>A streamlined assault rifle with a distinctly mechanical character, built around a proven operating system. Its balanced handling and dependable performance give it a purposeful feel in sustained engagements, favoring control and consistency over unnecessary complexity. INF stands for Infantry. This variant represents the standardise weapon used by a soldier. It's good in build and good at medium to long range.</description>
     <graphicData>
@@ -2152,7 +2152,7 @@
 <smeltable>true</smeltable>
 <costList>
     <Steel>5</Steel>
-    <MW2_Gun_Lachmann556_AR>1</MW2_Gun_Lachmann556_AR>
+    <MWII_Gun_Lachmann556_AR>1</MWII_Gun_Lachmann556_AR>
     <ComponentIndustrial>1</ComponentIndustrial>
   </costList>
 
@@ -2165,7 +2165,7 @@
         <range>36</range>
         <burstShotCount>3</burstShotCount>
         <ticksBetweenBurstShots>9</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_Lachmann556</soundCast>
+        <soundCast>MWP_Shot_ARStyle</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -2211,7 +2211,7 @@
   </ThingDef>														  
   <!-- Lachmann 556 CQC -->
   	<ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_Lachmann556_CQC_AR</defName>
+    <defName>MWII_Gun_Lachmann556_CQC_AR</defName>
     <label>Lachmann 556 CQC (HK33)</label>
     <description>A streamlined assault rifle with a distinctly mechanical character, built around a proven operating system. Its balanced handling and dependable performance give it a purposeful feel in sustained engagements, favoring control and consistency over unnecessary complexity. CQC stands for Close Quaters Combat. This variant is designed for upclose encounters like room clearing and urban warfare. Sacrifices long range for better short range accuracy.</description>
     <graphicData>
@@ -2247,7 +2247,7 @@
 <smeltable>true</smeltable>
 <costList>
 <Steel>3</Steel>
-<MW2_Gun_Lachmann556_AR>1</MW2_Gun_Lachmann556_AR>
+<MWII_Gun_Lachmann556_AR>1</MWII_Gun_Lachmann556_AR>
 <ComponentIndustrial>1</ComponentIndustrial>
   </costList>
 
@@ -2260,7 +2260,7 @@
         <range>33</range>
         <burstShotCount>3</burstShotCount>
         <ticksBetweenBurstShots>9</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_Lachmann556</soundCast>
+        <soundCast>MWP_Shot_ARStyle</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -2307,7 +2307,7 @@
 
   <!-- Lachmann 556 SF -->
   <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_Lachmann556_SF_AR</defName>
+    <defName>MWII_Gun_Lachmann556_SF_AR</defName>
     <label>Lachmann 556 SF (HK33)</label>
     <description>A streamlined assault rifle with a distinctly mechanical character, built around a proven operating system. Its balanced handling and dependable performance give it a purposeful feel in sustained engagements, favoring control and consistency over unnecessary complexity. SF stands for Special Forces. This variant is equipped with a supressor and more quality teched gear. Perfect for anyone who needs to be stealthy and efficient.</description>
     <graphicData>
@@ -2343,7 +2343,7 @@
 <smeltable>true</smeltable>
 <costList>
 <Steel>10</Steel>
-<MW2_Gun_Lachmann556_AR>1</MW2_Gun_Lachmann556_AR>
+<MWII_Gun_Lachmann556_AR>1</MWII_Gun_Lachmann556_AR>
 <ComponentIndustrial>2</ComponentIndustrial>
   </costList>
 
@@ -2356,7 +2356,7 @@
         <range>33</range>
         <burstShotCount>3</burstShotCount>
         <ticksBetweenBurstShots>9</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_Lachmann556Sup</soundCast>
+        <soundCast>MWP_Shot_ARStyleSup</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -2396,7 +2396,7 @@
  												  
   <!-- Lachmann 556 THM -->
   <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_Lachmann556_THM_AR</defName>
+    <defName>MWII_Gun_Lachmann556_THM_AR</defName>
     <label>Lachmann 556 THM (HK33)</label>
     <description>A streamlined assault rifle with a distinctly mechanical character, built around a proven operating system. Its balanced handling and dependable performance give it a purposeful feel in sustained engagements, favoring control and consistency over unnecessary complexity. THM stands for Thermals. This variant is equipped with a Thermal Scope. Being able to see your target lit up like a Christmas Tree makes target acquisition easier. However, when the target gets closer it becomes harder to see.</description>
     <graphicData>
@@ -2432,7 +2432,7 @@
 <smeltable>true</smeltable>
 <costList>
 <Steel>10</Steel>
-<MW2_Gun_Lachmann556_AR>1</MW2_Gun_Lachmann556_AR>
+<MWII_Gun_Lachmann556_AR>1</MWII_Gun_Lachmann556_AR>
 <ComponentIndustrial>3</ComponentIndustrial>
   </costList>
 
@@ -2445,7 +2445,7 @@
         <range>34</range>
         <burstShotCount>3</burstShotCount>
         <ticksBetweenBurstShots>9</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_Lachmann556</soundCast>
+        <soundCast>MWP_Shot_ARStyle</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -2492,7 +2492,7 @@
   
     <!-- Lachmann 556 SNP -->
 <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_Lachmann556_SNP_AR</defName>
+    <defName>MWII_Gun_Lachmann556_SNP_AR</defName>
     <label>Lachmann 556 SNP(HK33)</label>
     <description>A streamlined assault rifle with a distinctly mechanical character, built around a proven operating system. Its balanced handling and dependable performance give it a purposeful feel in sustained engagements, favoring control and consistency over unnecessary complexity.</description>
     <graphicData>
@@ -2528,7 +2528,7 @@
 <smeltable>true</smeltable>
 <costList>
     <Steel>10</Steel>
-    <MW2_Gun_Lachmann556_AR>1</MW2_Gun_Lachmann556_AR>
+    <MWII_Gun_Lachmann556_AR>1</MWII_Gun_Lachmann556_AR>
     <ComponentIndustrial>1</ComponentIndustrial>
   </costList>
 
@@ -2541,7 +2541,7 @@
         <range>39</range>
         <burstShotCount>3</burstShotCount>
         <ticksBetweenBurstShots>7</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_Lachmann556</soundCast>
+        <soundCast>MWP_Shot_ARStyle</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -2595,7 +2595,7 @@
 					
 
   <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_STB556_AR</defName>
+    <defName>MWII_Gun_STB556_AR</defName>
     <label>STB 556 (AUG A3)</label>
     <description>A modern bullpup rifle defined by its compact layout and distinctive profile. Designed to balance maneuverability with practical effectiveness, it emphasizes clean lines, integrated features, and a refined approach to contemporary infantry weapon design.</description>
     <graphicData>
@@ -2645,7 +2645,7 @@
         <range>31</range>
         <burstShotCount>6</burstShotCount>
         <ticksBetweenBurstShots>7</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_STB556</soundCast>
+        <soundCast>MWP_Shot_ARStyle</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -2692,7 +2692,7 @@
   </ThingDef>                                                                
   <!-- STB 556 INF -->
   <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_STB556_INF_AR</defName>
+    <defName>MWII_Gun_STB556_INF_AR</defName>
     <label>STB 556 INF (AUG A3)</label>
     <description>A modern bullpup rifle defined by its compact layout and distinctive profile. Designed to balance maneuverability with practical effectiveness, it emphasizes clean lines, integrated features, and a refined approach to contemporary infantry weapon design. INF stands for Infantry. This variant represents the standardise weapon used by a soldier. It's good in build and good at medium to long range.</description>
     <graphicData>
@@ -2730,7 +2730,7 @@
 <smeltable>true</smeltable>
 <costList>
     <Steel>5</Steel>
-    <MW2_Gun_STB556_AR>1</MW2_Gun_STB556_AR>
+    <MWII_Gun_STB556_AR>1</MWII_Gun_STB556_AR>
     <ComponentIndustrial>1</ComponentIndustrial>
   </costList>
 
@@ -2743,7 +2743,7 @@
         <range>36</range>
         <burstShotCount>3</burstShotCount>
         <ticksBetweenBurstShots>8</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_STB556</soundCast>
+        <soundCast>MWP_Shot_ARStyle</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -2790,7 +2790,7 @@
   </ThingDef>                                       
   <!-- STB 556 CQC -->
   <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_STB556_CQC_AR</defName>
+    <defName>MWII_Gun_STB556_CQC_AR</defName>
     <label>STB 556 CQC (AUG A3)</label>
     <description>A modern bullpup rifle defined by its compact layout and distinctive profile. Designed to balance maneuverability with practical effectiveness, it emphasizes clean lines, integrated features, and a refined approach to contemporary infantry weapon design. CQC stands for Close Quaters Combat. This variant is designed for upclose encounters like room clearing and urban warfare. Sacrifices long range for better short range accuracy.</description>
     <graphicData>
@@ -2827,7 +2827,7 @@
 <smeltable>true</smeltable>
 <costList>
 <Steel>3</Steel>
-<MW2_Gun_STB556_AR>1</MW2_Gun_STB556_AR>
+<MWII_Gun_STB556_AR>1</MWII_Gun_STB556_AR>
 <ComponentIndustrial>1</ComponentIndustrial>
   </costList>
 
@@ -2840,7 +2840,7 @@
         <range>33</range>
         <burstShotCount>3</burstShotCount>
         <ticksBetweenBurstShots>8</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_STB556</soundCast>
+        <soundCast>MWP_Shot_ARStyle</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -2887,7 +2887,7 @@
   </ThingDef>                                       
   <!-- STB 556 SF -->
   <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_STB556_SF_AR</defName>
+    <defName>MWII_Gun_STB556_SF_AR</defName>
     <label>STB 556 SF (AUG A3)</label>
     <description>A modern bullpup rifle defined by its compact layout and distinctive profile. Designed to balance maneuverability with practical effectiveness, it emphasizes clean lines, integrated features, and a refined approach to contemporary infantry weapon design. SF stands for Special Forces. This variant is equipped with a supressor and more quality teched gear. Perfect for anyone who needs to be stealthy and efficient.</description>
     <graphicData>
@@ -2924,7 +2924,7 @@
 <smeltable>true</smeltable>
 <costList>
 <Steel>10</Steel>
-<MW2_Gun_STB556_AR>1</MW2_Gun_STB556_AR>
+<MWII_Gun_STB556_AR>1</MWII_Gun_STB556_AR>
 <ComponentIndustrial>2</ComponentIndustrial>
   </costList>
 
@@ -2937,7 +2937,7 @@
         <range>33</range>
         <burstShotCount>3</burstShotCount>
         <ticksBetweenBurstShots>8</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_STB556Sup</soundCast>
+        <soundCast>MWP_Shot_ARStyleSup</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -2976,7 +2976,7 @@
                                                                 
   <!-- STB 556 THM -->
   <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_STB556_THM_AR</defName>
+    <defName>MWII_Gun_STB556_THM_AR</defName>
     <label>STB 556 THM (AUG A3)</label>
     <description>A modern bullpup rifle defined by its compact layout and distinctive profile. Designed to balance maneuverability with practical effectiveness, it emphasizes clean lines, integrated features, and a refined approach to contemporary infantry weapon design. THM stands for Thermals. This variant is equipped with a Thermal Scope. Being able to see your target lit up like a Christmas Tree makes target acquisition easier. However, when the target gets closer it becomes harder to see.</description>
     <graphicData>
@@ -3013,7 +3013,7 @@
 <smeltable>true</smeltable>
 <costList>
 <Steel>10</Steel>
-<MW2_Gun_STB556_AR>1</MW2_Gun_STB556_AR>
+<MWII_Gun_STB556_AR>1</MWII_Gun_STB556_AR>
 <ComponentIndustrial>3</ComponentIndustrial>
   </costList>
 
@@ -3026,7 +3026,7 @@
         <range>34</range>
         <burstShotCount>3</burstShotCount>
         <ticksBetweenBurstShots>8</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_STB556</soundCast>
+        <soundCast>MWP_Shot_ARStyle</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -3074,7 +3074,7 @@
   
   <!-- STB 556 SNP -->
 <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_STB556_SNP_AR</defName>
+    <defName>MWII_Gun_STB556_SNP_AR</defName>
     <label>STB 556 SNP (AUG A3)</label>
     <description>A modern bullpup rifle defined by its compact layout and distinctive profile. Designed to balance maneuverability with practical effectiveness, it emphasizes clean lines, integrated features, and a refined approach to contemporary infantry weapon design.</description>
     <graphicData>
@@ -3111,7 +3111,7 @@
 <smeltable>true</smeltable>
 <costList>
     <Steel>30</Steel>
-    <MW2_Gun_STB556_AR>1</MW2_Gun_STB556_AR>
+    <MWII_Gun_STB556_AR>1</MWII_Gun_STB556_AR>
     <ComponentIndustrial>1</ComponentIndustrial>
   </costList>
 
@@ -3124,7 +3124,7 @@
         <range>39</range>
         <burstShotCount>2</burstShotCount>
         <ticksBetweenBurstShots>7</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_STB556</soundCast>
+        <soundCast>MWP_Shot_ARStyle</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -3174,7 +3174,7 @@
   </ThingDef>   
   <!-- STB 556 Classic -->
   <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_STB556_Classic_AR</defName>
+    <defName>MWII_Gun_STB556_Classic_AR</defName>
     <label>STB 556 Classic (AUG A3)</label>
     <description>A modern bullpup rifle defined by its compact layout and distinctive profile. Designed to balance maneuverability with practical effectiveness, it emphasizes clean lines, integrated features, and a refined approach to contemporary infantry weapon design. Special Variant.</description>
     <graphicData>
@@ -3211,7 +3211,7 @@
 <smeltable>true</smeltable>
 <costList>
     <Steel>8</Steel>
-    <MW2_Gun_STB556_AR>1</MW2_Gun_STB556_AR>
+    <MWII_Gun_STB556_AR>1</MWII_Gun_STB556_AR>
     <ComponentIndustrial>1</ComponentIndustrial>
   </costList>
 
@@ -3224,7 +3224,7 @@
         <range>36</range>
         <burstShotCount>3</burstShotCount>
         <ticksBetweenBurstShots>8</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_STB556</soundCast>
+        <soundCast>MWP_Shot_ARStyle</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -3274,7 +3274,7 @@
 															  
                                                            
  <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_M16_AR</defName>
+    <defName>MWII_Gun_M16_AR</defName>
     <label>M16 (M16A4)</label>
     <description>A full-length service rifle characterized by its orderly profile and controlled three-round burst firing mode. Designed around stability and repeatability, it reflects a methodical approach to infantry combat that favors precision and fire discipline over excess.</description>
     <graphicData>
@@ -3323,7 +3323,7 @@
         <range>33</range>
         <burstShotCount>3</burstShotCount>
         <ticksBetweenBurstShots>3</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_M16</soundCast>
+        <soundCast>MWP_Shot_ARStyle</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -3375,7 +3375,7 @@
 
   <!-- M16 INF -->
    <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_M16_INF_AR</defName>
+    <defName>MWII_Gun_M16_INF_AR</defName>
     <label>M16 INF (M16A4)</label>
     <description>A full-length service rifle characterized by its orderly profile and controlled three-round burst firing mode. Designed around stability and repeatability, it reflects a methodical approach to infantry combat that favors precision and fire discipline over excess.</description>
     <graphicData>
@@ -3412,7 +3412,7 @@
 <smeltable>true</smeltable>
 <costList>
 <Steel>5</Steel>
-    <MW2_Gun_M16_AR>1</MW2_Gun_M16_AR>
+    <MWII_Gun_M16_AR>1</MWII_Gun_M16_AR>
     <ComponentIndustrial>1</ComponentIndustrial>
   </costList>
 
@@ -3425,7 +3425,7 @@
         <range>38</range>
         <burstShotCount>3</burstShotCount>
         <ticksBetweenBurstShots>3</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_M16</soundCast>
+        <soundCast>MWP_Shot_ARStyle</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -3477,7 +3477,7 @@
 
   <!-- M16 CQC -->
    <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_M16_CQC_AR</defName>
+    <defName>MWII_Gun_M16_CQC_AR</defName>
     <label>M16 CQC (M16A4)</label>
     <description>A full-length service rifle characterized by its orderly profile and controlled three-round burst firing mode. Designed around stability and repeatability, it reflects a methodical approach to infantry combat that favors precision and fire discipline over excess.</description>
     <graphicData>
@@ -3513,7 +3513,7 @@
 <smeltable>true</smeltable>
 <costList>
 <Steel>3</Steel>
-<MW2_Gun_M16_AR>1</MW2_Gun_M16_AR>
+<MWII_Gun_M16_AR>1</MWII_Gun_M16_AR>
 <ComponentIndustrial>1</ComponentIndustrial>
   </costList>
 
@@ -3526,7 +3526,7 @@
         <range>20</range>
         <burstShotCount>3</burstShotCount>
         <ticksBetweenBurstShots>3</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_M16</soundCast>
+        <soundCast>MWP_Shot_ARStyle</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -3577,7 +3577,7 @@
     </ThingDef>
   <!-- M16 SF -->
   <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_M16_SF_AR</defName>
+    <defName>MWII_Gun_M16_SF_AR</defName>
     <label>M16 SF (M16A4)</label>
     <description>A full-length service rifle characterized by its orderly profile and controlled three-round burst firing mode. Designed around stability and repeatability, it reflects a methodical approach to infantry combat that favors precision and fire discipline over excess. SF stands for Special Forces. This variant is equipped with a suppressor and more quality teched gear. Perfect for anyone who needs to be stealthy and efficient.</description>
     <graphicData>
@@ -3613,7 +3613,7 @@
 <smeltable>true</smeltable>
 <costList>
 <Steel>10</Steel>
-<MW2_Gun_M16_AR>1</MW2_Gun_M16_AR>
+<MWII_Gun_M16_AR>1</MWII_Gun_M16_AR>
 <ComponentIndustrial>2</ComponentIndustrial>
   </costList>
 
@@ -3626,7 +3626,7 @@
         <range>35</range>
         <burstShotCount>3</burstShotCount>
         <ticksBetweenBurstShots>3</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_M16Sup</soundCast>
+        <soundCast>MWP_Shot_ARStyleSup</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -3670,7 +3670,7 @@
   <!-- M16 THM -->
   
   <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_M16_THM_AR</defName>
+    <defName>MWII_Gun_M16_THM_AR</defName>
     <label>M16 THM (M16A4)</label>
     <description>A full-length service rifle characterized by its orderly profile and controlled three-round burst firing mode. Designed around stability and repeatability, it reflects a methodical approach to infantry combat that favors precision and fire discipline over excess. THM stands for Thermals. This variant is equipped with a Thermal Scope. Being able to see your target lit up like a Christmas Tree makes target acquisition easier. However, when the target gets closer it becomes harder to see.</description>
     <graphicData>
@@ -3706,7 +3706,7 @@
 <smeltable>true</smeltable>
 <costList>
 <Steel>10</Steel>
-<MW2_Gun_M16_AR>1</MW2_Gun_M16_AR>
+<MWII_Gun_M16_AR>1</MWII_Gun_M16_AR>
 <ComponentIndustrial>3</ComponentIndustrial>
   </costList>
 
@@ -3719,7 +3719,7 @@
         <range>36</range>
         <burstShotCount>3</burstShotCount>
         <ticksBetweenBurstShots>3</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_M16</soundCast>
+        <soundCast>MWP_Shot_ARStyle</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -3773,7 +3773,7 @@
 
     <!-- M16 SNP -->
  <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_M16_SNP_AR</defName>
+    <defName>MWII_Gun_M16_SNP_AR</defName>
     <label>M16 SNP (M16A4)</label>
     <description>A full-length service rifle characterized by its orderly profile and controlled three-round burst firing mode. Designed around stability and repeatability, it reflects a methodical approach to infantry combat that favors precision and fire discipline over excess.</description>
     <graphicData>
@@ -3809,7 +3809,7 @@
 <smeltable>true</smeltable>
 <costList>
     <Steel>10</Steel>
-    <MW2_Gun_M16_AR>1</MW2_Gun_M16_AR>
+    <MWII_Gun_M16_AR>1</MWII_Gun_M16_AR>
     <ComponentIndustrial>6</ComponentIndustrial>
   </costList>
 
@@ -3822,7 +3822,7 @@
         <range>41</range>
         <burstShotCount>3</burstShotCount>
         <ticksBetweenBurstShots>3</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_M16</soundCast>
+        <soundCast>MWP_Shot_ARStyle</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -3879,7 +3879,7 @@
 															  
                                                            
  <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_M16_Classic_AR</defName>
+    <defName>MWII_Gun_M16_Classic_AR</defName>
     <label>M16 Classic (M16A2)</label>
     <description>A full-length service rifle characterized by its orderly profile and controlled three-round burst firing mode. Designed around stability and repeatability, it reflects a methodical approach to infantry combat that favors precision and fire discipline over excess.</description>
     <graphicData>
@@ -3927,7 +3927,7 @@
         <range>33</range>
         <burstShotCount>3</burstShotCount>
         <ticksBetweenBurstShots>3</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_M16</soundCast>
+        <soundCast>MWP_Shot_ARStyle</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -3984,7 +3984,7 @@
 
           <!-- M16 Old School -->
     <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_M16_OldSchool_AR</defName>
+    <defName>MWII_Gun_M16_OldSchool_AR</defName>
     <label>M16 Old School (M16A1)</label>
     <description>A full-length service rifle characterized by its orderly profile and controlled three-round burst firing mode. Designed around stability and repeatability, it reflects a methodical approach to infantry combat that favors precision and fire discipline over excess.</description>
     <graphicData>
@@ -4032,7 +4032,7 @@
         <range>32</range>
         <burstShotCount>3</burstShotCount>
         <ticksBetweenBurstShots>3</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_M16</soundCast>
+        <soundCast>MWP_Shot_ARStyle</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -4089,7 +4089,7 @@
 															  
 	
  <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_Kastov74U_AR</defName>
+    <defName>MWII_Gun_Kastov74U_AR</defName>
     <label>Kastov 74U (AKS-74U)</label>
     <description>A highly compact carbine configured for use in confined environments. Its shortened layout prioritizes maneuverability and rapid handling, making it suitable for vehicle crews, security roles, and close-range engagements.</description>
     <graphicData>
@@ -4138,7 +4138,7 @@
         <range>30</range>
         <burstShotCount>7</burstShotCount>
         <ticksBetweenBurstShots>7</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_Kastov74U</soundCast>
+        <soundCast>MWP_Shot_AKStyle</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -4186,7 +4186,7 @@
 
   <!-- Kastov-74U INF -->
   <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_Kastov74U_INF_AR</defName>
+    <defName>MWII_Gun_Kastov74U_INF_AR</defName>
     <label>Kastov 74U INF (AKS-74U)</label>
     <description>A highly compact carbine configured for use in confined environments. Its shortened layout prioritizes maneuverability and rapid handling, making it suitable for vehicle crews, security roles, and close-range engagements.</description>
     <graphicData>
@@ -4223,7 +4223,7 @@
 <smeltable>true</smeltable>
 <costList>
 <Steel>5</Steel>
-<MW2_Gun_Kastov74U_AR>1</MW2_Gun_Kastov74U_AR>
+<MWII_Gun_Kastov74U_AR>1</MWII_Gun_Kastov74U_AR>
 <ComponentIndustrial>1</ComponentIndustrial>
   </costList>
 
@@ -4236,7 +4236,7 @@
         <range>35</range>
         <burstShotCount>4</burstShotCount>
         <ticksBetweenBurstShots>9</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_Kastov74U</soundCast>
+        <soundCast>MWP_Shot_AKStyle</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -4283,7 +4283,7 @@
   </ThingDef>      
   <!-- Kastov-74U CQC -->
   <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_Kastov74U_CQC_AR</defName>
+    <defName>MWII_Gun_Kastov74U_CQC_AR</defName>
     <label>Kastov 74U CQC (AKS-74U)</label>
     <description>A highly compact carbine configured for use in confined environments. Its shortened layout prioritizes maneuverability and rapid handling, making it suitable for vehicle crews, security roles, and close-range engagements.</description>
     <graphicData>
@@ -4319,7 +4319,7 @@
 <smeltable>true</smeltable>
 <costList>
 <Steel>3</Steel>
-<MW2_Gun_Kastov74U_AR>1</MW2_Gun_Kastov74U_AR>
+<MWII_Gun_Kastov74U_AR>1</MWII_Gun_Kastov74U_AR>
 <ComponentIndustrial>1</ComponentIndustrial>
   </costList>
 
@@ -4332,7 +4332,7 @@
         <range>32</range>
         <burstShotCount>4</burstShotCount>
         <ticksBetweenBurstShots>9</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_Kastov74U</soundCast>
+        <soundCast>MWP_Shot_AKStyle</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -4379,7 +4379,7 @@
   </ThingDef>      
   <!-- Kastov-74U SF -->
   <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_Kastov74U_SF_AR</defName>
+    <defName>MWII_Gun_Kastov74U_SF_AR</defName>
     <label>Kastov 74U SF (AKS-74U)</label>
     <description>A highly compact carbine configured for use in confined environments. Its shortened layout prioritizes maneuverability and rapid handling, making it suitable for vehicle crews, security roles, and close-range engagements. SF stands for Special Forces. This variant is equipped with a supressor and more quality teched gear. Perfect for anyone who needs to be stealthy and efficient.</description>
     <graphicData>
@@ -4415,7 +4415,7 @@
 <smeltable>true</smeltable>
 <costList>
 <Steel>10</Steel>
-<MW2_Gun_Kastov74U_AR>1</MW2_Gun_Kastov74U_AR>
+<MWII_Gun_Kastov74U_AR>1</MWII_Gun_Kastov74U_AR>
 <ComponentIndustrial>2</ComponentIndustrial>
   </costList>
 
@@ -4428,7 +4428,7 @@
         <range>32</range>
         <burstShotCount>4</burstShotCount>
         <ticksBetweenBurstShots>9</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_Kastov74U</soundCast>
+        <soundCast>MWP_Shot_AKStyle</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -4468,7 +4468,7 @@
 
       <!-- Kastov-74U SNP -->
        <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_Kastov74U_SNP_AR</defName>
+    <defName>MWII_Gun_Kastov74U_SNP_AR</defName>
     <label>Kastov 74U SNP (AKS-74U)</label>
     <description>A highly compact carbine configured for use in confined environments. Its shortened layout prioritizes maneuverability and rapid handling, making it suitable for vehicle crews, security roles, and close-range engagements.</description>
     <graphicData>
@@ -4504,7 +4504,7 @@
 <smeltable>true</smeltable>
 <costList>
     <Steel>10</Steel>
-    <MW2_Gun_Kastov74U_AR>1</MW2_Gun_Kastov74U_AR>
+    <MWII_Gun_Kastov74U_AR>1</MWII_Gun_Kastov74U_AR>
     <ComponentIndustrial>1</ComponentIndustrial>
   </costList>
 
@@ -4517,7 +4517,7 @@
         <range>38</range>
         <burstShotCount>4</burstShotCount>
         <ticksBetweenBurstShots>7</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_Kastov74U</soundCast>
+        <soundCast>MWP_Shot_AKStyle</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -4568,7 +4568,7 @@
 
   <!-- Kastov-74U Zenitco -->
   <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_Kastov74U_Zenitco_AR</defName>
+    <defName>MWII_Gun_Kastov74U_Zenitco_AR</defName>
     <label>Kastov 74U Zenitco (AKS-74U)</label>
     <description>A highly compact carbine configured for use in confined environments. Its shortened layout prioritizes maneuverability and rapid handling, making it suitable for vehicle crews, security roles, and close-range engagements.</description>
     <graphicData>
@@ -4617,7 +4617,7 @@
         <range>35</range>
         <burstShotCount>4</burstShotCount>
         <ticksBetweenBurstShots>9</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_Kastov74U</soundCast>
+        <soundCast>MWP_Shot_AKStyle</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -4671,7 +4671,7 @@
 	
                                                                    
 <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_Kastov545_AR</defName>
+    <defName>MWII_Gun_Kastov545_AR</defName>
     <label>Kastov 545 (AK-105)</label>
     <description>A compact modern assault rifle with a purposeful, utilitarian presence. Designed for mobility without abandoning the platform’s familiar character, it balances handling and reliability in environments where space, speed, and durability matter most.</description>
     <graphicData>
@@ -4720,7 +4720,7 @@
         <range>32</range>
         <burstShotCount>5</burstShotCount>
         <ticksBetweenBurstShots>7</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_Kastov762</soundCast>
+        <soundCast>MWP_Shot_AKStyle</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -4769,7 +4769,7 @@
 
   <!-- Kastov 545 INF -->
   <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_Kastov545_INF_AR</defName>
+    <defName>MWII_Gun_Kastov545_INF_AR</defName>
     <label>Kastov 545 INF (AK-105)</label>
     <description>A compact modern assault rifle with a purposeful, utilitarian presence. Designed for mobility without abandoning the platform’s familiar character, it balances handling and reliability in environments where space, speed, and durability matter most.</description>
     <graphicData>
@@ -4807,7 +4807,7 @@
 <smeltable>true</smeltable>
 <costList>
 <Steel>5</Steel>
-<MW2_Gun_Kastov545_AR>1</MW2_Gun_Kastov545_AR>
+<MWII_Gun_Kastov545_AR>1</MWII_Gun_Kastov545_AR>
 <ComponentIndustrial>1</ComponentIndustrial>
   </costList>
 
@@ -4820,7 +4820,7 @@
         <range>37</range>
         <burstShotCount>3</burstShotCount>
         <ticksBetweenBurstShots>9</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_Kastov762</soundCast>
+        <soundCast>MWP_Shot_AKStyle</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -4868,7 +4868,7 @@
   </ThingDef>
   <!-- Kastov 545 CQC -->
   <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_Kastov545_CQC_AR</defName>
+    <defName>MWII_Gun_Kastov545_CQC_AR</defName>
     <label>Kastov 545 CQC (AK-105)</label>
     <description>A compact modern assault rifle with a purposeful, utilitarian presence. Designed for mobility without abandoning the platform’s familiar character, it balances handling and reliability in environments where space, speed, and durability matter most.</description>
     <graphicData>
@@ -4905,7 +4905,7 @@
 <smeltable>true</smeltable>
 <costList>
 <Steel>3</Steel>
-<MW2_Gun_Kastov545_AR>1</MW2_Gun_Kastov545_AR>
+<MWII_Gun_Kastov545_AR>1</MWII_Gun_Kastov545_AR>
 <ComponentIndustrial>1</ComponentIndustrial>
   </costList>
 
@@ -4918,7 +4918,7 @@
         <range>34</range>
         <burstShotCount>3</burstShotCount>
         <ticksBetweenBurstShots>9</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_Kastov762</soundCast>
+        <soundCast>MWP_Shot_AKStyle</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -4965,7 +4965,7 @@
   </ThingDef>
   <!-- Kastov 545 SF -->
   <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_Kastov545_SF_AR</defName>
+    <defName>MWII_Gun_Kastov545_SF_AR</defName>
     <label>Kastov 545 SF (AK-105)</label>
     <description>A compact modern assault rifle with a purposeful, utilitarian presence. Designed for mobility without abandoning the platform’s familiar character, it balances handling and reliability in environments where space, speed, and durability matter most. SF stands for Special Forces. This variant is equipped with a supressor and more quality teched gear. Perfect for anyone who needs to be stealthy and efficient.</description>
     <graphicData>
@@ -5002,7 +5002,7 @@
 <smeltable>true</smeltable>
 <costList>
 <Steel>10</Steel>
-<MW2_Gun_Kastov545_AR>1</MW2_Gun_Kastov545_AR>
+<MWII_Gun_Kastov545_AR>1</MWII_Gun_Kastov545_AR>
 <ComponentIndustrial>2</ComponentIndustrial>
   </costList>
 
@@ -5015,7 +5015,7 @@
         <range>34</range>
         <burstShotCount>3</burstShotCount>
         <ticksBetweenBurstShots>9</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_Kastov762</soundCast>
+        <soundCast>MWP_Shot_AKStyle</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -5054,7 +5054,7 @@
   
   <!-- Kastov 545 THM -->
   <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_Kastov545_THM_AR</defName>
+    <defName>MWII_Gun_Kastov545_THM_AR</defName>
     <label>Kastov 545 THM (AK-105)</label>
     <description>A compact modern assault rifle with a purposeful, utilitarian presence. Designed for mobility without abandoning the platform’s familiar character, it balances handling and reliability in environments where space, speed, and durability matter most. THM stands for Thermals. This variant is equipped with a Thermal Scope. Being able to see your target lit up like a Christmas Tree makes target acquisition easier. However, when the target gets closer it becomes harder to see.</description>
     <graphicData>
@@ -5091,7 +5091,7 @@
 <smeltable>true</smeltable>
 <costList>
 <Steel>10</Steel>
-<MW2_Gun_Kastov545_AR>1</MW2_Gun_Kastov545_AR>
+<MWII_Gun_Kastov545_AR>1</MWII_Gun_Kastov545_AR>
 <ComponentIndustrial>3</ComponentIndustrial>
   </costList>
 
@@ -5104,7 +5104,7 @@
         <range>35</range>
         <burstShotCount>3</burstShotCount>
         <ticksBetweenBurstShots>9</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_Kastov762</soundCast>
+        <soundCast>MWP_Shot_AKStyle</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -5253,7 +5253,7 @@
 
    <!-- Kastov 545 Zenitco -->
   <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_Kastov545_Zenitco_AR</defName>
+    <defName>MWII_Gun_Kastov545_Zenitco_AR</defName>
     <label>Kastov 545 Zenitco (AK-105)</label>
     <description>A compact modern assault rifle with a purposeful, utilitarian presence. Designed for mobility without abandoning the platform’s familiar character, it balances handling and reliability in environments where space, speed, and durability matter most.</description>
     <graphicData>
@@ -5303,7 +5303,7 @@
         <range>37</range>
         <burstShotCount>3</burstShotCount>
         <ticksBetweenBurstShots>9</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_Kastov762</soundCast>
+        <soundCast>MWP_Shot_AKStyle</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -5354,7 +5354,7 @@
 															  
 															  
 	<ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_M13B_AR</defName>
+    <defName>MWII_Gun_M13B_AR</defName>
     <label>M13B (MCX Virtus)</label>
     <description>A modular carbine built to accommodate a wide range of configurations and mission requirements. Its compact layout and modern design emphasize adaptability, allowing it to perform effectively across close‑quarters and mid‑range engagements.</description>
     <graphicData>
@@ -5403,7 +5403,7 @@
         <range>31</range>
         <burstShotCount>5</burstShotCount>
         <ticksBetweenBurstShots>5</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_M13B</soundCast>
+        <soundCast>MWP_Shot_ARStyle</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -5448,7 +5448,7 @@
   </ThingDef>														  
   <!-- M13B INF -->
   <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_M13B_INF_AR</defName>
+    <defName>MWII_Gun_M13B_INF_AR</defName>
     <label>M13B INF (MCX Virtus)</label>
     <description>A modular carbine built to accommodate a wide range of configurations and mission requirements. Its compact layout and modern design emphasize adaptability, allowing it to perform effectively across close‑quarters and mid‑range engagements.</description>
     <graphicData>
@@ -5486,7 +5486,7 @@
 <smeltable>true</smeltable>
 <costList>
 <Steel>5</Steel>
-<MW2_Gun_M13B_AR>1</MW2_Gun_M13B_AR>
+<MWII_Gun_M13B_AR>1</MWII_Gun_M13B_AR>
 <ComponentIndustrial>1</ComponentIndustrial>
   </costList>
 
@@ -5499,7 +5499,7 @@
         <range>36</range>
         <burstShotCount>3</burstShotCount>
         <ticksBetweenBurstShots>8</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_M13B</soundCast>
+        <soundCast>MWP_Shot_ARStyle</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -5544,7 +5544,7 @@
   </ThingDef>														  
   <!-- M13B  CQC -->
   <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_M13B_CQC_AR</defName>
+    <defName>MWII_Gun_M13B_CQC_AR</defName>
     <label>M13B CQC (MCX Virtus)</label>
     <description>A modular carbine built to accommodate a wide range of configurations and mission requirements. Its compact layout and modern design emphasize adaptability, allowing it to perform effectively across close‑quarters and mid‑range engagements.</description>
     <graphicData>
@@ -5581,7 +5581,7 @@
 <smeltable>true</smeltable>
 <costList>
 <Steel>3</Steel>
-<MW2_Gun_M13B_AR>1</MW2_Gun_M13B_AR>
+<MWII_Gun_M13B_AR>1</MWII_Gun_M13B_AR>
 <ComponentIndustrial>1</ComponentIndustrial>
   </costList>
 
@@ -5594,7 +5594,7 @@
         <range>33</range>
         <burstShotCount>3</burstShotCount>
         <ticksBetweenBurstShots>8</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_M13B</soundCast>
+        <soundCast>MWP_Shot_ARStyle</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -5639,7 +5639,7 @@
   </ThingDef>														  
   <!-- M13B  SF -->
   <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_M13B_SF_AR</defName>
+    <defName>MWII_Gun_M13B_SF_AR</defName>
     <label>M13B SF (MCX Virtus)</label>
     <description>A modular carbine built to accommodate a wide range of configurations and mission requirements. Its compact layout and modern design emphasize adaptability, allowing it to perform effectively across close‑quarters and mid‑range engagements. SF stands for Special Forces. This variant is equipped with a supressor and more quality teched gear. Perfect for anyone who needs to be stealthy and efficient.</description>
     <graphicData>
@@ -5676,7 +5676,7 @@
 <smeltable>true</smeltable>
 <costList>
 <Steel>10</Steel>
-<MW2_Gun_M13B_AR>1</MW2_Gun_M13B_AR>
+<MWII_Gun_M13B_AR>1</MWII_Gun_M13B_AR>
 <ComponentIndustrial>2</ComponentIndustrial>
   </costList>
 
@@ -5689,7 +5689,7 @@
         <range>33</range>
         <burstShotCount>3</burstShotCount>
         <ticksBetweenBurstShots>8</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_M13B</soundCast>
+        <soundCast>MWP_Shot_ARStyle</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -5726,7 +5726,7 @@
  											  
   <!-- M13B  THM -->
   <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_M13B_THM_AR</defName>
+    <defName>MWII_Gun_M13B_THM_AR</defName>
     <label>M13B THM (MCX Virtus)</label>
     <description>A modular carbine built to accommodate a wide range of configurations and mission requirements. Its compact layout and modern design emphasize adaptability, allowing it to perform effectively across close‑quarters and mid‑range engagements. THM stands for Thermals. This variant is equipped with a Thermal Scope. Being able to see your target lit up like a Christmas Tree makes target acquisition easier. However, when the target gets closer it becomes harder to see.</description>
     <graphicData>
@@ -5763,7 +5763,7 @@
 <smeltable>true</smeltable>
 <costList>
 <Steel>10</Steel>
-<MW2_Gun_M13B_AR>1</MW2_Gun_M13B_AR>
+<MWII_Gun_M13B_AR>1</MWII_Gun_M13B_AR>
 <ComponentIndustrial>3</ComponentIndustrial>
   </costList>
 
@@ -5776,7 +5776,7 @@
         <range>35</range>
         <burstShotCount>3</burstShotCount>
         <ticksBetweenBurstShots>8</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_M13B</soundCast>
+        <soundCast>MWP_Shot_ARStyle</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -5823,7 +5823,7 @@
 
     <!-- M13B SNP -->
 <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_M13B_SNP_AR</defName>
+    <defName>MWII_Gun_M13B_SNP_AR</defName>
     <label>M13B SNP (MCX Virtus)</label>
     <description>A modular carbine built to accommodate a wide range of configurations and mission requirements. Its compact layout and modern design emphasize adaptability, allowing it to perform effectively across close‑quarters and mid‑range engagements.</description>
     <graphicData>
@@ -5860,7 +5860,7 @@
 <smeltable>true</smeltable>
 <costList>
     <Steel>10</Steel>
-    <MW2_Gun_M13B_AR>1</MW2_Gun_M13B_AR>
+    <MWII_Gun_M13B_AR>1</MWII_Gun_M13B_AR>
     <ComponentIndustrial>1</ComponentIndustrial>
   </costList>
 
@@ -5873,7 +5873,7 @@
         <range>39</range>
         <burstShotCount>3</burstShotCount>
         <ticksBetweenBurstShots>5</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_M13B</soundCast>
+        <soundCast>MWP_Shot_ARStyle</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -5929,7 +5929,7 @@
   
   
     <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_Chimera_AR</defName>
+    <defName>MWII_Gun_Chimera_AR</defName>
     <label>Chimera (Honey Badger)</label>
     <description>A compact, purpose‑built carbine designed around an integral sound suppression system. Its streamlined layout emphasizes reduced signature and controlled handling in confined environments, while maintaining compatibility with modern accessories and modular components.</description>
     <graphicData>
@@ -5979,7 +5979,7 @@
         <range>30</range>
         <burstShotCount>7</burstShotCount>
         <ticksBetweenBurstShots>5</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_ChimeraSup</soundCast>
+        <soundCast>MWP_Shot_ARStyleSup</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -6017,7 +6017,7 @@
 															  
   <!-- Chimera INF -->
   <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_Chimera_INF_AR</defName>
+    <defName>MWII_Gun_Chimera_INF_AR</defName>
     <label>Chimera INF (Honey Badger)</label>
     <description>A compact, purpose‑built carbine designed around an integral sound suppression system. Its streamlined layout emphasizes reduced signature and controlled handling in confined environments, while maintaining compatibility with modern accessories and modular components.</description>
     <graphicData>
@@ -6056,7 +6056,7 @@
 <smeltable>true</smeltable>
 <costList>
 <Steel>5</Steel>
-<MW2_Gun_Chimera_AR>1</MW2_Gun_Chimera_AR>
+<MWII_Gun_Chimera_AR>1</MWII_Gun_Chimera_AR>
 <ComponentIndustrial>1</ComponentIndustrial>
   </costList>
 
@@ -6069,7 +6069,7 @@
         <range>32</range>
         <burstShotCount>4</burstShotCount>
         <ticksBetweenBurstShots>9</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_ChimeraSup</soundCast>
+        <soundCast>MWP_Shot_ARStyleSup</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -6106,7 +6106,7 @@
   </ThingDef>			
   <!-- Chimera  CQC -->
       <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_Chimera_CQC_AR</defName>
+    <defName>MWII_Gun_Chimera_CQC_AR</defName>
     <label>Chimera CQC (Honey Badger)</label>
     <description>A compact, purpose‑built carbine designed around an integral sound suppression system. Its streamlined layout emphasizes reduced signature and controlled handling in confined environments, while maintaining compatibility with modern accessories and modular components.</description>
     <graphicData>
@@ -6144,7 +6144,7 @@
 <smeltable>true</smeltable>
 <costList>
 <Steel>3</Steel>
-<MW2_Gun_Chimera_AR>1</MW2_Gun_Chimera_AR>
+<MWII_Gun_Chimera_AR>1</MWII_Gun_Chimera_AR>
 <ComponentIndustrial>1</ComponentIndustrial>
   </costList>
 
@@ -6157,7 +6157,7 @@
         <range>32</range>
         <burstShotCount>4</burstShotCount>
         <ticksBetweenBurstShots>9</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_ChimeraSup</soundCast>
+        <soundCast>MWP_Shot_ARStyleSup</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -6196,7 +6196,7 @@
 
   <!-- Chimera  THM -->
   <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_Chimera_THM_AR</defName>
+    <defName>MWII_Gun_Chimera_THM_AR</defName>
     <label>Chimera THM (Honey Badger)</label>
     <description>A compact, purpose‑built carbine designed around an integral sound suppression system. Its streamlined layout emphasizes reduced signature and controlled handling in confined environments, while maintaining compatibility with modern accessories and modular components. THM stands for Thermals. This variant is equipped with a Thermal Scope. Being able to see your target lit up like a Christmas Tree makes target acquisition easier. However, when the target gets closer it becomes harder to see.</description>
     <graphicData>
@@ -6234,7 +6234,7 @@
 <smeltable>true</smeltable>
 <costList>
 <Steel>10</Steel>
-<MW2_Gun_Chimera_AR>1</MW2_Gun_Chimera_AR>
+<MWII_Gun_Chimera_AR>1</MWII_Gun_Chimera_AR>
 <ComponentIndustrial>3</ComponentIndustrial>
   </costList>
 
@@ -6247,7 +6247,7 @@
         <range>30</range>
         <burstShotCount>4</burstShotCount>
         <ticksBetweenBurstShots>9</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_ChimeraSup</soundCast>
+        <soundCast>MWP_Shot_ARStyleSup</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -6284,7 +6284,7 @@
   </ThingDef>														  														    
   <!-- Chimera  UNSP -->
 <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_Chimera_UNSP_AR</defName>
+    <defName>MWII_Gun_Chimera_UNSP_AR</defName>
     <label>Chimera UNSP (Honey Badger)</label>
     <description>A compact, purpose‑built carbine designed around an integral sound suppression system. Its streamlined layout emphasizes reduced signature and controlled handling in confined environments, while maintaining compatibility with modern accessories and modular components.</description>
     <graphicData>
@@ -6321,7 +6321,7 @@
 <smeltable>true</smeltable>
 <costList>
     <Steel>5</Steel>
-    <MW2_Gun_Chimera_AR>1</MW2_Gun_Chimera_AR>
+    <MWII_Gun_Chimera_AR>1</MWII_Gun_Chimera_AR>
     <ComponentIndustrial>1</ComponentIndustrial>
   </costList>
 
@@ -6334,7 +6334,7 @@
         <range>32</range>
         <burstShotCount>4</burstShotCount>
         <ticksBetweenBurstShots>9</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_Chimera</soundCast>
+        <soundCast>MWP_Shot_ARStyle</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -6380,7 +6380,7 @@
 
     <!-- Chimera SNP -->
  <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_Chimera_SNP_AR</defName>
+    <defName>MWII_Gun_Chimera_SNP_AR</defName>
     <label>Chimera SNP (Honey Badger)</label>
     <description>A compact, purpose‑built carbine designed around an integral sound suppression system. Its streamlined layout emphasizes reduced signature and controlled handling in confined environments, while maintaining compatibility with modern accessories and modular components.</description>
     <graphicData>
@@ -6418,7 +6418,7 @@
 <smeltable>true</smeltable>
 <costList>
     <Steel>10</Steel>
-    <MW2_Gun_Chimera_AR>1</MW2_Gun_Chimera_AR>
+    <MWII_Gun_Chimera_AR>1</MWII_Gun_Chimera_AR>
     <ComponentIndustrial>1</ComponentIndustrial>
   </costList>
 
@@ -6431,7 +6431,7 @@
         <range>38</range>
         <burstShotCount>3</burstShotCount>
         <ticksBetweenBurstShots>5</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_ChimeraSup</soundCast>
+        <soundCast>MWP_Shot_ARStyleSup</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -6475,7 +6475,7 @@
 
 															  
 		<ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_ISOHemlock_AR</defName>
+    <defName>MWII_Gun_ISOHemlock_AR</defName>
     <label>ISO Hemlock (APC-556)</label>
     <description>A modern service rifle built around a clean, industrial layout and precision manufacturing. Its design emphasizes structural rigidity, controlled handling, and seamless integration with contemporary accessories, reflecting a focus on consistency and modern infantry standards.</description>
     <graphicData>
@@ -6523,7 +6523,7 @@
         <range>32</range>
         <burstShotCount>5</burstShotCount>
         <ticksBetweenBurstShots>7</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_ISOHemlock</soundCast>
+        <soundCast>MWP_Shot_ARStyle</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -6570,7 +6570,7 @@
 															  
   <!-- ISO Hemlock INF -->
   <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_ISOHemlock_INF_AR</defName>
+    <defName>MWII_Gun_ISOHemlock_INF_AR</defName>
     <label>ISO Hemlock INF (APC-556)</label>
     <description>A modern service rifle built around a clean, industrial layout and precision manufacturing. Its design emphasizes structural rigidity, controlled handling, and seamless integration with contemporary accessories, reflecting a focus on consistency and modern infantry standards.</description>
     <graphicData>
@@ -6608,7 +6608,7 @@
 <smeltable>true</smeltable>
 <costList>
 <Steel>5</Steel>
-<MW2_Gun_ISOHemlock_AR>1</MW2_Gun_ISOHemlock_AR>
+<MWII_Gun_ISOHemlock_AR>1</MWII_Gun_ISOHemlock_AR>
 <ComponentIndustrial>1</ComponentIndustrial>
   </costList>
 
@@ -6621,7 +6621,7 @@
         <range>34</range>
         <burstShotCount>5</burstShotCount>
         <ticksBetweenBurstShots>7</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_ISOHemlock</soundCast>
+        <soundCast>MWP_Shot_ARStyle</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -6667,7 +6667,7 @@
   </ThingDef>								  														  														
   <!-- ISO Hemlock  CQC -->
  		<ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_ISOHemlock_CQC_AR</defName>
+    <defName>MWII_Gun_ISOHemlock_CQC_AR</defName>
     <label>ISO Hemlock CQC (APC-556)</label>
     <description>A modern service rifle built around a clean, industrial layout and precision manufacturing. Its design emphasizes structural rigidity, controlled handling, and seamless integration with contemporary accessories, reflecting a focus on consistency and modern infantry standards.</description>
     <graphicData>
@@ -6704,7 +6704,7 @@
 <smeltable>true</smeltable>
 <costList>
 <Steel>3</Steel>
-<MW2_Gun_ISOHemlock_AR>1</MW2_Gun_ISOHemlock_AR>
+<MWII_Gun_ISOHemlock_AR>1</MWII_Gun_ISOHemlock_AR>
 <ComponentIndustrial>1</ComponentIndustrial>
   </costList>
 
@@ -6717,7 +6717,7 @@
         <range>34</range>
         <burstShotCount>5</burstShotCount>
         <ticksBetweenBurstShots>7</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_ISOHemlock</soundCast>
+        <soundCast>MWP_Shot_ARStyle</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -6763,7 +6763,7 @@
   </ThingDef>	 
   <!-- ISO Hemlock  SF -->
   <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_ISOHemlock_SF_AR</defName>
+    <defName>MWII_Gun_ISOHemlock_SF_AR</defName>
     <label>ISO Hemlock SF (APC-556)</label>
     <description>A modern service rifle built around a clean, industrial layout and precision manufacturing. Its design emphasizes structural rigidity, controlled handling, and seamless integration with contemporary accessories, reflecting a focus on consistency and modern infantry standards. SF stands for Special Forces. This variant is equipped with a supressor and more quality teched gear. Perfect for anyone who needs to be stealthy and efficient.</description>
     <graphicData>
@@ -6800,7 +6800,7 @@
 <smeltable>true</smeltable>
 <costList>
 <Steel>10</Steel>
-<MW2_Gun_ISOHemlock_AR>1</MW2_Gun_ISOHemlock_AR>
+<MWII_Gun_ISOHemlock_AR>1</MWII_Gun_ISOHemlock_AR>
 <ComponentIndustrial>2</ComponentIndustrial>
   </costList>
 
@@ -6813,7 +6813,7 @@
         <range>34</range>
         <burstShotCount>5</burstShotCount>
         <ticksBetweenBurstShots>7</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_ISOHemlock</soundCast>
+        <soundCast>MWP_Shot_ARStyle</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -6851,7 +6851,7 @@
  
   <!-- ISO Hemlock  THM -->
 <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_ISOHemlock_THM_AR</defName>
+    <defName>MWII_Gun_ISOHemlock_THM_AR</defName>
     <label>ISO Hemlock THM (APC-556)</label>
     <description>A modern service rifle built around a clean, industrial layout and precision manufacturing. Its design emphasizes structural rigidity, controlled handling, and seamless integration with contemporary accessories, reflecting a focus on consistency and modern infantry standards. THM stands for Thermals. This variant is equipped with a Thermal Scope. Being able to see your target lit up like a Christmas Tree makes target acquisition easier. However, when the target gets closer it becomes harder to see.</description>
     <graphicData>
@@ -6888,7 +6888,7 @@
 <smeltable>true</smeltable>
 <costList>
 <Steel>10</Steel>
-<MW2_Gun_ISOHemlock_AR>1</MW2_Gun_ISOHemlock_AR>
+<MWII_Gun_ISOHemlock_AR>1</MWII_Gun_ISOHemlock_AR>
 <ComponentIndustrial>3</ComponentIndustrial>
   </costList>
 
@@ -6901,7 +6901,7 @@
         <range>32</range>
         <burstShotCount>5</burstShotCount>
         <ticksBetweenBurstShots>7</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_ISOHemlock</soundCast>
+        <soundCast>MWP_Shot_ARStyle</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -6949,7 +6949,7 @@
 
     <!-- ISO Hemlock SNP -->
 <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_ISOHemlock_SNP_AR</defName>
+    <defName>MWII_Gun_ISOHemlock_SNP_AR</defName>
     <label>ISO Hemlock SNP (APC-556)</label>
     <description>A modern service rifle built around a clean, industrial layout and precision manufacturing. Its design emphasizes structural rigidity, controlled handling, and seamless integration with contemporary accessories, reflecting a focus on consistency and modern infantry standards.</description>
     <graphicData>
@@ -6986,7 +6986,7 @@
 <smeltable>true</smeltable>
 <costList>
     <Steel>10</Steel>
-    <MW2_Gun_ISOHemlock_AR>1</MW2_Gun_ISOHemlock_AR>
+    <MWII_Gun_ISOHemlock_AR>1</MWII_Gun_ISOHemlock_AR>
     <ComponentIndustrial>1</ComponentIndustrial>
   </costList>
 
@@ -6999,7 +6999,7 @@
         <range>40</range>
         <burstShotCount>2</burstShotCount>
         <ticksBetweenBurstShots>7</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_ISOHemlock</soundCast>
+        <soundCast>MWP_Shot_ARStyle</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -7055,7 +7055,7 @@
                                                             
 															  
 			<ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_TempusRazorback_AR</defName>
+    <defName>MWII_Gun_TempusRazorback_AR</defName>
     <label>Tempus Razorback (Hellion)</label>
     <description>A modern bullpup rifle built around a compact layout and enclosed action. Its configuration places the operating components to the rear, reducing overall length while preserving effective barrel performance and compatibility with contemporary optics and accessories.</description>
     <graphicData>
@@ -7104,7 +7104,7 @@
         <range>31</range>
         <burstShotCount>6</burstShotCount>
         <ticksBetweenBurstShots>6</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_Razorback</soundCast>
+        <soundCast>MWP_Shot_ARStyle</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -7151,7 +7151,7 @@
 															  
   <!-- Tempus Razorback INF -->
   <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_TempusRazorback_INF_AR</defName>
+    <defName>MWII_Gun_TempusRazorback_INF_AR</defName>
     <label>Tempus Razorback INF (Hellion)</label>
     <description>A modern bullpup rifle built around a compact layout and enclosed action. Its configuration places the operating components to the rear, reducing overall length while preserving effective barrel performance and compatibility with contemporary optics and accessories.</description>
     <graphicData>
@@ -7190,7 +7190,7 @@
 <smeltable>true</smeltable>
 <costList>
 <Steel>5</Steel>
-<MW2_Gun_TempusRazorback_AR>1</MW2_Gun_TempusRazorback_AR>
+<MWII_Gun_TempusRazorback_AR>1</MWII_Gun_TempusRazorback_AR>
 <ComponentIndustrial>1</ComponentIndustrial>
   </costList>
 
@@ -7203,7 +7203,7 @@
         <range>36</range>
         <burstShotCount>6</burstShotCount>
         <ticksBetweenBurstShots>6</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_Razorback</soundCast>
+        <soundCast>MWP_Shot_ARStyle</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -7249,7 +7249,7 @@
   </ThingDef>															  
   <!-- Tempus Razorback CQC -->
   			<ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_TempusRazorback_CQC_AR</defName>
+    <defName>MWII_Gun_TempusRazorback_CQC_AR</defName>
     <label>Tempus Razorback CQC (Hellion)</label>
     <description>A modern bullpup rifle built around a compact layout and enclosed action. Its configuration places the operating components to the rear, reducing overall length while preserving effective barrel performance and compatibility with contemporary optics and accessories.</description>
     <graphicData>
@@ -7287,7 +7287,7 @@
 <smeltable>true</smeltable>
 <costList>
 <Steel>3</Steel>
-<MW2_Gun_TempusRazorback_AR>1</MW2_Gun_TempusRazorback_AR>
+<MWII_Gun_TempusRazorback_AR>1</MWII_Gun_TempusRazorback_AR>
 <ComponentIndustrial>1</ComponentIndustrial>
   </costList>
 
@@ -7300,7 +7300,7 @@
         <range>33</range>
         <burstShotCount>6</burstShotCount>
         <ticksBetweenBurstShots>6</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_Razorback</soundCast>
+        <soundCast>MWP_Shot_ARStyle</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -7345,7 +7345,7 @@
      </ThingDef>
   <!-- Tempus Razorback SF -->
   			<ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_TempusRazorback_SF_AR</defName>
+    <defName>MWII_Gun_TempusRazorback_SF_AR</defName>
     <label>Tempus Razorback SF (Hellion)</label>
     <description>A modern bullpup rifle built around a compact layout and enclosed action. Its configuration places the operating components to the rear, reducing overall length while preserving effective barrel performance and compatibility with contemporary optics and accessories. SF stands for Special Forces. This variant is equipped with a supressor and more quality teched gear. Perfect for anyone who needs to be stealthy and efficient.</description>
     <graphicData>
@@ -7383,7 +7383,7 @@
 <smeltable>true</smeltable>
 <costList>
 <Steel>10</Steel>
-<MW2_Gun_TempusRazorback_AR>1</MW2_Gun_TempusRazorback_AR>
+<MWII_Gun_TempusRazorback_AR>1</MWII_Gun_TempusRazorback_AR>
 <ComponentIndustrial>2</ComponentIndustrial>
   </costList>
 
@@ -7396,7 +7396,7 @@
         <range>31</range>
         <burstShotCount>6</burstShotCount>
         <ticksBetweenBurstShots>6</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_Razorback</soundCast>
+        <soundCast>MWP_Shot_ARStyle</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -7432,7 +7432,7 @@
  											  
   <!-- Tempus Razorback THM -->
 <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_TempusRazorback_THM_AR</defName>
+    <defName>MWII_Gun_TempusRazorback_THM_AR</defName>
     <label>Tempus Razorback THM (Hellion)</label>
     <description>A modern bullpup rifle built around a compact layout and enclosed action. Its configuration places the operating components to the rear, reducing overall length while preserving effective barrel performance and compatibility with contemporary optics and accessories. THM stands for Thermals. This variant is equipped with a Thermal Scope. Being able to see your target lit up like a Christmas Tree makes target acquisition easier. However, when the target gets closer it becomes harder to see.</description>
     <graphicData>
@@ -7470,7 +7470,7 @@
 <smeltable>true</smeltable>
 <costList>
 <Steel>10</Steel>
-<MW2_Gun_TempusRazorback_AR>1</MW2_Gun_TempusRazorback_AR>
+<MWII_Gun_TempusRazorback_AR>1</MWII_Gun_TempusRazorback_AR>
 <ComponentIndustrial>3</ComponentIndustrial>
   </costList>
 
@@ -7483,7 +7483,7 @@
         <range>34</range>
         <burstShotCount>6</burstShotCount>
         <ticksBetweenBurstShots>6</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_Razorback</soundCast>
+        <soundCast>MWP_Shot_ARStyle</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -7530,7 +7530,7 @@
   
     <!-- Tempus Razorback SNP -->
 <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_TempusRazorback_SNP_AR</defName>
+    <defName>MWII_Gun_TempusRazorback_SNP_AR</defName>
     <label>Tempus Razorback SNP (Hellion)</label>
     <description>A modern bullpup rifle built around a compact layout and enclosed action. Its configuration places the operating components to the rear, reducing overall length while preserving effective barrel performance and compatibility with contemporary optics and accessories.</description>
     <graphicData>
@@ -7568,7 +7568,7 @@
 <smeltable>true</smeltable>
 <costList>
     <Steel>10</Steel>
-    <MW2_Gun_TempusRazorback_AR>1</MW2_Gun_TempusRazorback_AR>
+    <MWII_Gun_TempusRazorback_AR>1</MWII_Gun_TempusRazorback_AR>
     <ComponentIndustrial>1</ComponentIndustrial>
   </costList>
 
@@ -7581,7 +7581,7 @@
         <range>39</range>
         <burstShotCount>3</burstShotCount>
         <ticksBetweenBurstShots>6</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_Razorback</soundCast>
+        <soundCast>MWP_Shot_ARStyle</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -7634,7 +7634,7 @@
 
 
 				<ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_IXOL_AR</defName>
+    <defName>MWII_Gun_IXOL_AR</defName>
     <label>IOXL (VHS-D2)</label>
     <description>A modern bullpup service rifle configured for compact handling and efficient use of space. Integrated sighting systems and a rear‑mounted action reduce overall length while maintaining practical performance, supporting use with contemporary infantry equipment and accessories.</description>
     <graphicData>
@@ -7684,7 +7684,7 @@
         <range>34</range>
         <burstShotCount>6</burstShotCount>
         <ticksBetweenBurstShots>6</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_Razorback</soundCast>
+        <soundCast>MWP_Shot_ARStyle</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -7731,7 +7731,7 @@
                                                                           
   <!-- IXOL SF -->
    <ThingDef ParentName="GOGWeaponGun">
-<defName>MW2_Gun_IXOL_SF_AR</defName>
+<defName>MWII_Gun_IXOL_SF_AR</defName>
     <label>IOXL SF (VHS-D2)</label>
     <description>A modern bullpup service rifle configured for compact handling and efficient use of space. Integrated sighting systems and a rear‑mounted action reduce overall length while maintaining practical performance, supporting use with contemporary infantry equipment and accessories. SF stands for Special Forces. This variant is equipped with a supressor and more quality teched gear. Perfect for anyone who needs to be stealthy and efficient.</description>
     <graphicData>
@@ -7770,7 +7770,7 @@
 <smeltable>true</smeltable>
 <costList>
 <Steel>10</Steel>
-<MW2_Gun_IXOL_AR>1</MW2_Gun_IXOL_AR>
+<MWII_Gun_IXOL_AR>1</MWII_Gun_IXOL_AR>
 <ComponentIndustrial>2</ComponentIndustrial>
   </costList>
 
@@ -7783,7 +7783,7 @@
         <range>34</range>
         <burstShotCount>6</burstShotCount>
         <ticksBetweenBurstShots>6</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_Razorback</soundCast>
+        <soundCast>MWP_Shot_ARStyle</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -7827,7 +7827,7 @@
 
 															  
 				<ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_FRavancer_AR</defName>
+    <defName>MWII_Gun_FRavancer_AR</defName>
     <label>FR Avancer (Famas Felin)</label>
     <description>A modernized bullpup service rifle configured for integration with digital infantry systems. Its compact layout, integrated electronics, and dedicated mounting interfaces reflect an emphasis on networked combat, situational awareness, and compatibility with contemporary soldier equipment.</description>
     <graphicData>
@@ -7876,7 +7876,7 @@
         <range>31</range>
         <burstShotCount>6</burstShotCount>
         <ticksBetweenBurstShots>4</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_FRavancer</soundCast>
+        <soundCast>MWP_Shot_Famas</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -7921,7 +7921,7 @@
 															  
   <!-- FR Avancer INF -->
   	<ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_FRavancer_INF_AR</defName>
+    <defName>MWII_Gun_FRavancer_INF_AR</defName>
     <label>FR Avancer INF (Famas Felin)</label>
     <description>A modernized bullpup service rifle configured for integration with digital infantry systems. Its compact layout, integrated electronics, and dedicated mounting interfaces reflect an emphasis on networked combat, situational awareness, and compatibility with contemporary soldier equipment.</description>
     <graphicData>
@@ -7960,7 +7960,7 @@
 <smeltable>true</smeltable>
 <costList>
 <Steel>5</Steel>
-<MW2_Gun_FRavancer_AR>1</MW2_Gun_FRavancer_AR>
+<MWII_Gun_FRavancer_AR>1</MWII_Gun_FRavancer_AR>
 <ComponentIndustrial>1</ComponentIndustrial>
   </costList>
 
@@ -7973,7 +7973,7 @@
         <range>36</range>
         <burstShotCount>6</burstShotCount>
         <ticksBetweenBurstShots>4</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_FRavancer</soundCast>
+        <soundCast>MWP_Shot_Famas</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -8018,7 +8018,7 @@
   </ThingDef>																  
   <!-- FR Avancer  CQC -->
 <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_FRavancer_CQC_AR</defName>
+    <defName>MWII_Gun_FRavancer_CQC_AR</defName>
     <label>FR Avancer CQC (Famas Felin)</label>
     <description>A modernized bullpup service rifle configured for integration with digital infantry systems. Its compact layout, integrated electronics, and dedicated mounting interfaces reflect an emphasis on networked combat, situational awareness, and compatibility with contemporary soldier equipment.</description>
     <graphicData>
@@ -8056,7 +8056,7 @@
 <smeltable>true</smeltable>
 <costList>
 <Steel>3</Steel>
-<MW2_Gun_FRavancer_AR>1</MW2_Gun_FRavancer_AR>
+<MWII_Gun_FRavancer_AR>1</MWII_Gun_FRavancer_AR>
 <ComponentIndustrial>1</ComponentIndustrial>
   </costList>
 
@@ -8069,7 +8069,7 @@
         <range>36</range>
         <burstShotCount>6</burstShotCount>
         <ticksBetweenBurstShots>4</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_FRavancer</soundCast>
+        <soundCast>MWP_Shot_Famas</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -8114,7 +8114,7 @@
   </ThingDef>																  
   <!-- FR Avancer  SF -->
 <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_FRavancer_SF_AR</defName>
+    <defName>MWII_Gun_FRavancer_SF_AR</defName>
     <label>FR Avancer SF (Famas Felin)</label>
     <description>A modernized bullpup service rifle configured for integration with digital infantry systems. Its compact layout, integrated electronics, and dedicated mounting interfaces reflect an emphasis on networked combat, situational awareness, and compatibility with contemporary soldier equipment. SF stands for Special Forces. This variant is equipped with a suppressor and more quality tech gear. Perfect for anyone who needs to be stealthy and efficient.</description>
     <graphicData>
@@ -8152,7 +8152,7 @@
 <smeltable>true</smeltable>
 <costList>
 <Steel>10</Steel>
-<MW2_Gun_FRavancer_AR>1</MW2_Gun_FRavancer_AR>
+<MWII_Gun_FRavancer_AR>1</MWII_Gun_FRavancer_AR>
 <ComponentIndustrial>2</ComponentIndustrial>
   </costList>
 
@@ -8165,7 +8165,7 @@
         <range>33</range>
         <burstShotCount>6</burstShotCount>
         <ticksBetweenBurstShots>4</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_FRavancer</soundCast>
+        <soundCast>MWP_Shot_Famas</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -8202,7 +8202,7 @@
  														  
   <!-- FR Avancer  THM -->
 <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_FRavancer_THM_AR</defName>
+    <defName>MWII_Gun_FRavancer_THM_AR</defName>
     <label>FR Avancer THM (Famas Felin)</label>
     <description>A modernized bullpup service rifle configured for integration with digital infantry systems. Its compact layout, integrated electronics, and dedicated mounting interfaces reflect an emphasis on networked combat, situational awareness, and compatibility with contemporary soldier equipment. THM stands for Thermals. This variant is equipped with a Thermal Scope. Being able to see your target lit up like a Christmas Tree makes target acquisition easier. However, when the target gets closer it becomes harder to see.</description>
     <graphicData>
@@ -8240,7 +8240,7 @@
 <smeltable>true</smeltable>
 <costList>
 <Steel>10</Steel>
-<MW2_Gun_FRavancer_AR>1</MW2_Gun_FRavancer_AR>
+<MWII_Gun_FRavancer_AR>1</MWII_Gun_FRavancer_AR>
 <ComponentIndustrial>3</ComponentIndustrial>
   </costList>
 
@@ -8253,7 +8253,7 @@
         <range>34</range>
         <burstShotCount>6</burstShotCount>
         <ticksBetweenBurstShots>4</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_FRavancer</soundCast>
+        <soundCast>MWP_Shot_Famas</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -8299,7 +8299,7 @@
  
       <!-- FR Avancer SNP -->
 	<ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_FRavancer_SNP_AR</defName>
+    <defName>MWII_Gun_FRavancer_SNP_AR</defName>
     <label>FR Avancer SNP (Famas Felin)</label>
     <description>A modernized bullpup service rifle configured for integration with digital infantry systems. Its compact layout, integrated electronics, and dedicated mounting interfaces reflect an emphasis on networked combat, situational awareness, and compatibility with contemporary soldier equipment.</description>
     <graphicData>
@@ -8337,7 +8337,7 @@
 <smeltable>true</smeltable>
 <costList>
     <Steel>10</Steel>
-    <MW2_Gun_FRavancer_AR>1</MW2_Gun_FRavancer_AR>
+    <MWII_Gun_FRavancer_AR>1</MWII_Gun_FRavancer_AR>
     <ComponentIndustrial>1</ComponentIndustrial>
   </costList>
 
@@ -8350,7 +8350,7 @@
         <range>39</range>
         <burstShotCount>3</burstShotCount>
         <ticksBetweenBurstShots>4</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_FRavancer</soundCast>
+        <soundCast>MWP_Shot_Famas</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -8399,7 +8399,7 @@
                                                                            <!-- MCX Ratter, M13C -->
 															  
 		<ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_M13C_AR</defName>
+    <defName>MWII_Gun_M13C_AR</defName>
     <label>M13C (MCX Ratter)</label>
     <description>A highly compact carbine configured for short‑barrel operation and modern modular standards. Its reduced overall length and contemporary layout prioritize use in confined environments while maintaining compatibility with current optics, accessories, and configuration systems.</description>
     <graphicData>
@@ -8448,7 +8448,7 @@
         <range>30</range>
         <burstShotCount>5</burstShotCount>
         <ticksBetweenBurstShots>5</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_M13C</soundCast>
+        <soundCast>MWP_Shot_Carbine</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -8495,7 +8495,7 @@
 															  
   <!-- M13C INF -->
   <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_M13C_INF_AR</defName>
+    <defName>MWII_Gun_M13C_INF_AR</defName>
     <label>M13C INF (MCX Ratter)</label>
     <description>A highly compact carbine configured for short‑barrel operation and modern modular standards. Its reduced overall length and contemporary layout prioritize use in confined environments while maintaining compatibility with current optics, accessories, and configuration systems.</description>
     <graphicData>
@@ -8533,7 +8533,7 @@
 <smeltable>true</smeltable>
 <costList>
 <Steel>5</Steel>
-<MW2_Gun_M13C_AR>1</MW2_Gun_M13C_AR>
+<MWII_Gun_M13C_AR>1</MWII_Gun_M13C_AR>
 <ComponentIndustrial>1</ComponentIndustrial>
   </costList>
 
@@ -8546,7 +8546,7 @@
         <range>35</range>
         <burstShotCount>5</burstShotCount>
         <ticksBetweenBurstShots>5</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_M13C</soundCast>
+        <soundCast>MWP_Shot_Carbine</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -8592,7 +8592,7 @@
   </ThingDef>															
   <!-- M13C  CQC -->
   <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_M13C_CQC_AR</defName>
+    <defName>MWII_Gun_M13C_CQC_AR</defName>
     <label>M13C CQC (MCX Ratter)</label>
     <description>A highly compact carbine configured for short‑barrel operation and modern modular standards. Its reduced overall length and contemporary layout prioritize use in confined environments while maintaining compatibility with current optics, accessories, and configuration systems.</description>
     <graphicData>
@@ -8629,7 +8629,7 @@
 <smeltable>true</smeltable>
 <costList>
 <Steel>3</Steel>
-<MW2_Gun_M13C_AR>1</MW2_Gun_M13C_AR>
+<MWII_Gun_M13C_AR>1</MWII_Gun_M13C_AR>
 <ComponentIndustrial>1</ComponentIndustrial>
   </costList>
 
@@ -8642,7 +8642,7 @@
         <range>32</range>
         <burstShotCount>4</burstShotCount>
         <ticksBetweenBurstShots>8</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_M13C</soundCast>
+        <soundCast>MWP_Shot_Carbine</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -8687,7 +8687,7 @@
   </ThingDef>															
   <!-- M13C  SF -->
   <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_M13C_SF_AR</defName>
+    <defName>MWII_Gun_M13C_SF_AR</defName>
     <label>M13C SF (MCX Ratter)</label>
     <description>A highly compact carbine configured for short‑barrel operation and modern modular standards. Its reduced overall length and contemporary layout prioritize use in confined environments while maintaining compatibility with current optics, accessories, and configuration systems. SF stands for Special Forces. This variant is equipped with a supressor and more quality teched gear. Perfect for anyone who needs to be stealthy and efficent.</description>
     <graphicData>
@@ -8724,7 +8724,7 @@
 <smeltable>true</smeltable>
 <costList>
 <Steel>10</Steel>
-<MW2_Gun_M13C_AR>1</MW2_Gun_M13C_AR>
+<MWII_Gun_M13C_AR>1</MWII_Gun_M13C_AR>
 <ComponentIndustrial>2</ComponentIndustrial>
   </costList>
 
@@ -8737,7 +8737,7 @@
         <range>32</range>
         <burstShotCount>5</burstShotCount>
         <ticksBetweenBurstShots>5</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_M13C</soundCast>
+        <soundCast>MWP_Shot_Carbine</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -8775,7 +8775,7 @@
   														
   <!-- M13C  THM -->
   <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_M13C_THM_AR</defName>
+    <defName>MWII_Gun_M13C_THM_AR</defName>
     <label>M13C THM (MCX Ratter)</label>
     <description>A highly compact carbine configured for short‑barrel operation and modern modular standards. Its reduced overall length and contemporary layout prioritize use in confined environments while maintaining compatibility with current optics, accessories, and configuration systems. THM stands for Thermals. This variant is equipped with a Thermal Scope. Being able to see your target lit up like a Christmas Tree makes target acquisition easier. However, when the target gets closer it becomes harder to see.</description>
     <graphicData>
@@ -8812,7 +8812,7 @@
 <smeltable>true</smeltable>
 <costList>
 <Steel>10</Steel>
-<MW2_Gun_M13C_AR>1</MW2_Gun_M13C_AR>
+<MWII_Gun_M13C_AR>1</MWII_Gun_M13C_AR>
 <ComponentIndustrial>3</ComponentIndustrial>
   </costList>
 
@@ -8825,7 +8825,7 @@
         <range>33</range>
         <burstShotCount>5</burstShotCount>
         <ticksBetweenBurstShots>5</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_M13C</soundCast>
+        <soundCast>MWP_Shot_Carbine</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -8873,7 +8873,7 @@
   
       <!-- M13C SNP -->
        <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_M13C_SNP_AR</defName>
+    <defName>MWII_Gun_M13C_SNP_AR</defName>
     <label>M13C SNP (MCX Ratter)</label>
     <description>A highly compact carbine configured for short‑barrel operation and modern modular standards. Its reduced overall length and contemporary layout prioritize use in confined environments while maintaining compatibility with current optics, accessories, and configuration systems.</description>
     <graphicData>
@@ -8910,7 +8910,7 @@
 <smeltable>true</smeltable>
 <costList>
     <Steel>10</Steel>
-    <MW2_Gun_M13C_AR>1</MW2_Gun_M13C_AR>
+    <MWII_Gun_M13C_AR>1</MWII_Gun_M13C_AR>
     <ComponentIndustrial>1</ComponentIndustrial>
   </costList>
 
@@ -8923,7 +8923,7 @@
         <range>38</range>
         <burstShotCount>5</burstShotCount>
         <ticksBetweenBurstShots>5</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_M13C</soundCast>
+        <soundCast>MWP_Shot_Carbine</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -8972,7 +8972,7 @@
 															
                                                                           
 			<ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_TR76Geist_AR</defName>
+    <defName>MWII_Gun_TR76Geist_AR</defName>
     <label>TR-76 Geist (Malyuk)</label>
     <description>A modern bullpup rifle developed from an existing service‑weapon lineage, reconfigured to reduce overall length while retaining a full‑length barrel. Its compact layout and updated interfaces emphasize efficiency of space and compatibility with contemporary optics and accessories, suited to modern infantry use.</description>
     <graphicData>
@@ -9021,7 +9021,7 @@
         <range>31</range>
         <burstShotCount>5</burstShotCount>
         <ticksBetweenBurstShots>7</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_Geist</soundCast>
+        <soundCast>MWP_Shot_AKStyle</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -9067,7 +9067,7 @@
 															  
   <!-- TR-76 Geist INF -->
   	<ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_TR76Geist_INF_AR</defName>
+    <defName>MWII_Gun_TR76Geist_INF_AR</defName>
     <label>TR-76 Geist INF (Malyuk)</label>
     <description>A modern bullpup rifle developed from an existing service‑weapon lineage, reconfigured to reduce overall length while retaining a full‑length barrel. Its compact layout and updated interfaces emphasize efficiency of space and compatibility with contemporary optics and accessories, suited to modern infantry use.</description>
     <graphicData>
@@ -9106,7 +9106,7 @@
 <smeltable>true</smeltable>
 <costList>
 <Steel>5</Steel>
-<MW2_Gun_TR76Geist_AR>1</MW2_Gun_TR76Geist_AR>
+<MWII_Gun_TR76Geist_AR>1</MWII_Gun_TR76Geist_AR>
 <ComponentIndustrial>1</ComponentIndustrial>
   </costList>
 
@@ -9119,7 +9119,7 @@
         <range>36</range>
         <burstShotCount>5</burstShotCount>
         <ticksBetweenBurstShots>7</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_Geist</soundCast>
+        <soundCast>MWP_Shot_AKStyle</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -9164,7 +9164,7 @@
   </ThingDef>	
   <!-- TR-76 Geist CQC -->
   	<ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_TR76Geist_CQC_AR</defName>
+    <defName>MWII_Gun_TR76Geist_CQC_AR</defName>
     <label>TR-76 Geist CQC (Malyuk)</label>
     <description>A modern bullpup rifle developed from an existing service‑weapon lineage, reconfigured to reduce overall length while retaining a full‑length barrel. Its compact layout and updated interfaces emphasize efficiency of space and compatibility with contemporary optics and accessories, suited to modern infantry use.</description>
     <graphicData>
@@ -9202,7 +9202,7 @@
 <smeltable>true</smeltable>
 <costList>
 <Steel>3</Steel>
-<MW2_Gun_TR76Geist_AR>1</MW2_Gun_TR76Geist_AR>
+<MWII_Gun_TR76Geist_AR>1</MWII_Gun_TR76Geist_AR>
 <ComponentIndustrial>1</ComponentIndustrial>
   </costList>
 
@@ -9215,7 +9215,7 @@
         <range>33</range>
         <burstShotCount>5</burstShotCount>
         <ticksBetweenBurstShots>7</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_Geist</soundCast>
+        <soundCast>MWP_Shot_AKStyle</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -9260,7 +9260,7 @@
   </ThingDef>				
   <!-- TR-76 Geist  SF -->
   			<ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_TR76Geist_SF_AR</defName>
+    <defName>MWII_Gun_TR76Geist_SF_AR</defName>
     <label>TR-76 Geist SF (Malyuk)</label>
     <description>A modern bullpup rifle developed from an existing service‑weapon lineage, reconfigured to reduce overall length while retaining a full‑length barrel. Its compact layout and updated interfaces emphasize efficiency of space and compatibility with contemporary optics and accessories, suited to modern infantry use. SF stands for Special Forces. This variant is equipped with a supressor and more quality teched gear. Perfect for anyone who needs to be stealthy and efficient.</description>
     <graphicData>
@@ -9298,7 +9298,7 @@
 <smeltable>true</smeltable>
 <costList>
 <Steel>10</Steel>
-<MW2_Gun_TR76Geist_AR>1</MW2_Gun_TR76Geist_AR>
+<MWII_Gun_TR76Geist_AR>1</MWII_Gun_TR76Geist_AR>
 <ComponentIndustrial>2</ComponentIndustrial>
   </costList>
 
@@ -9311,7 +9311,7 @@
         <range>33</range>
         <burstShotCount>5</burstShotCount>
         <ticksBetweenBurstShots>7</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_Geist</soundCast>
+        <soundCast>MWP_Shot_AKStyle</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -9348,7 +9348,7 @@
  
   <!-- TR-76 Geist  THM -->
 <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_TR76Geist_THM_AR</defName>
+    <defName>MWII_Gun_TR76Geist_THM_AR</defName>
     <label>TR-76 Geist THM (Malyuk)</label>
     <description>A modern bullpup rifle developed from an existing service‑weapon lineage, reconfigured to reduce overall length while retaining a full‑length barrel. Its compact layout and updated interfaces emphasize efficiency of space and compatibility with contemporary optics and accessories, suited to modern infantry use. THM stands for Thermals. This variant is equipped with a Thermal Scope. Being able to see your target lit up like a Christmas Tree makes target acquisition easier. However, when the target gets closer it becomes harder to see.</description>
     <graphicData>
@@ -9386,7 +9386,7 @@
 <smeltable>true</smeltable>
 <costList>
 <Steel>10</Steel>
-<MW2_Gun_TR76Geist_AR>1</MW2_Gun_TR76Geist_AR>
+<MWII_Gun_TR76Geist_AR>1</MWII_Gun_TR76Geist_AR>
 <ComponentIndustrial>3</ComponentIndustrial>
   </costList>
 
@@ -9399,7 +9399,7 @@
         <range>34</range>
         <burstShotCount>5</burstShotCount>
         <ticksBetweenBurstShots>7</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_Geist</soundCast>
+        <soundCast>MWP_Shot_AKStyle</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -9546,7 +9546,7 @@
 
   <!-- TR-76 Geist NATO -->
   	<ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_TR76Geist_NATO_AR</defName>
+    <defName>MWII_Gun_TR76Geist_NATO_AR</defName>
     <label>TR-76 Geist NATO (Malyuk)</label>
     <description>A modern bullpup rifle developed from an existing service‑weapon lineage, reconfigured to reduce overall length while retaining a full‑length barrel. Its compact layout and updated interfaces emphasize efficiency of space and compatibility with contemporary optics and accessories, suited to modern infantry use.</description>
     <graphicData>
@@ -9584,7 +9584,7 @@
 <smeltable>true</smeltable>
 <costList>
 <Steel>5</Steel>
-<MW2_Gun_TR76Geist_AR>1</MW2_Gun_TR76Geist_AR>
+<MWII_Gun_TR76Geist_AR>1</MWII_Gun_TR76Geist_AR>
 <ComponentIndustrial>1</ComponentIndustrial>
   </costList>
 
@@ -9597,7 +9597,7 @@
         <range>36</range>
         <burstShotCount>5</burstShotCount>
         <ticksBetweenBurstShots>7</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_Geist</soundCast>
+        <soundCast>MWP_Shot_AKStyle</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -9650,7 +9650,7 @@
 
 
 <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_Holger416_AR</defName>
+    <defName>MWII_Gun_Holger416_AR</defName>
     <label>Holger 416 (HK 416)</label>
     <description>A modern service rifle emphasizing mechanical consistency and refined manufacturing. Its external layout follows familiar patterns, while internal design choices reflect a focus on reliability, controllable operation, and compatibility with contemporary infantry equipment and accessories.</description>
     <graphicData>
@@ -9699,7 +9699,7 @@
         <range>31</range>
         <burstShotCount>5</burstShotCount>
         <ticksBetweenBurstShots>5</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_Holger416</soundCast>
+        <soundCast>MWP_Shot_ARStyle</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -9749,7 +9749,7 @@
 
   <!-- Holger 416  INF -->
   <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_Holger416_INF_AR</defName>
+    <defName>MWII_Gun_Holger416_INF_AR</defName>
     <label>Holger 416 INF (HK 416)</label>
     <description>A modern service rifle emphasizing mechanical consistency and refined manufacturing. Its external layout follows familiar patterns, while internal design choices reflect a focus on reliability, controllable operation, and compatibility with contemporary infantry equipment and accessories.</description>
     <graphicData>
@@ -9773,7 +9773,6 @@
     </statBases>
 <recipeMaker>
     <researchPrerequisites>
-	<li>GOG_Research_PicRails</li>
   <li>GOG_Research_ACOGs</li>
 </researchPrerequisites>
   <skillRequirements>
@@ -9787,7 +9786,7 @@
 <smeltable>true</smeltable>
 <costList>
 <Steel>5</Steel>
-<MW2_Gun_Holger416_AR>1</MW2_Gun_Holger416_AR>
+<MWII_Gun_Holger416_AR>1</MWII_Gun_Holger416_AR>
 <ComponentIndustrial>1</ComponentIndustrial>
   </costList>
 
@@ -9800,7 +9799,7 @@
         <range>36</range>
         <burstShotCount>5</burstShotCount>
         <ticksBetweenBurstShots>5</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_Holger416</soundCast>
+        <soundCast>MWP_Shot_ARStyle</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -9849,7 +9848,7 @@
   </ThingDef>
   <!-- Holger 416  CQC -->
    <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_Holger416_CQC_AR</defName>
+    <defName>MWII_Gun_Holger416_CQC_AR</defName>
     <label>Holger 416 CQC (HK 416)</label>
     <description>A modern service rifle emphasizing mechanical consistency and refined manufacturing. Its external layout follows familiar patterns, while internal design choices reflect a focus on reliability, controllable operation, and compatibility with contemporary infantry equipment and accessories.</description>
     <graphicData>
@@ -9886,7 +9885,7 @@
 <smeltable>true</smeltable>
 <costList>
 <Steel>3</Steel>
-<MW2_Gun_Holger416_AR>1</MW2_Gun_Holger416_AR>
+<MWII_Gun_Holger416_AR>1</MWII_Gun_Holger416_AR>
 <ComponentIndustrial>1</ComponentIndustrial>
   </costList>
 
@@ -9899,7 +9898,7 @@
         <range>33</range>
         <burstShotCount>5</burstShotCount>
         <ticksBetweenBurstShots>5</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_Holger416</soundCast>
+        <soundCast>MWP_Shot_ARStyle</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -9948,7 +9947,7 @@
   </ThingDef>
   <!-- Holger 416  SF -->
    <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_Holger416_SF_AR</defName>
+    <defName>MWII_Gun_Holger416_SF_AR</defName>
     <label>Holger 416 SF (HK 416)</label>
     <description>A modern service rifle emphasizing mechanical consistency and refined manufacturing. Its external layout follows familiar patterns, while internal design choices reflect a focus on reliability, controllable operation, and compatibility with contemporary infantry equipment and accessories. SF stands for Special Forces. This variant is equipped with a supressor and more quality teched gear. Perfect for anyone who needs to be stealthy and efficient.</description>
     <graphicData>
@@ -9972,7 +9971,6 @@
     </statBases>
 <recipeMaker>
     <researchPrerequisites>
-	<li>GOG_Research_PicRails</li>
   <li>GOG_Research_QuickSup</li>
 </researchPrerequisites>
   <skillRequirements>
@@ -9985,7 +9983,7 @@
 <smeltable>true</smeltable>
 <costList>
 <Steel>10</Steel>
-<MW2_Gun_Holger416_AR>1</MW2_Gun_Holger416_AR>
+<MWII_Gun_Holger416_AR>1</MWII_Gun_Holger416_AR>
 <ComponentIndustrial>2</ComponentIndustrial>
   </costList>
 
@@ -9998,7 +9996,7 @@
         <range>33</range>
         <burstShotCount>5</burstShotCount>
         <ticksBetweenBurstShots>5</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_Holger416</soundCast>
+        <soundCast>MWP_Shot_ARStyle</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -10039,7 +10037,7 @@
   
   <!-- Holger 416 THM -->
  <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_Holger416_THM_AR</defName>
+    <defName>MWII_Gun_Holger416_THM_AR</defName>
     <label>Holger 416 THM (HK 416)</label>
     <description>A modern service rifle emphasizing mechanical consistency and refined manufacturing. Its external layout follows familiar patterns, while internal design choices reflect a focus on reliability, controllable operation, and compatibility with contemporary infantry equipment and accessories. THM stands for Thermals. This variant is equipped with a Thermal Scope. Being able to see your target lit up like a Christmas Tree makes target acquisition easier. However, when the target gets closer it becomes harder to see.</description>
     <graphicData>
@@ -10076,7 +10074,7 @@
 <smeltable>true</smeltable>
 <costList>
 <Steel>10</Steel>
-<MW2_Gun_Holger416_AR>1</MW2_Gun_Holger416_AR>
+<MWII_Gun_Holger416_AR>1</MWII_Gun_Holger416_AR>
 <ComponentIndustrial>3</ComponentIndustrial>
   </costList>
 
@@ -10089,7 +10087,7 @@
         <range>35</range>
         <burstShotCount>5</burstShotCount>
         <ticksBetweenBurstShots>5</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_Holger416</soundCast>
+        <soundCast>MWP_Shot_ARStyle</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -10139,7 +10137,7 @@
 
       <!-- Holger 416 SNP -->
   <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_Holger416_SNP_AR</defName>
+    <defName>MWII_Gun_Holger416_SNP_AR</defName>
     <label>Holger 416 SNP (HK 416)</label>
     <description>A modern service rifle emphasizing mechanical consistency and refined manufacturing. Its external layout follows familiar patterns, while internal design choices reflect a focus on reliability, controllable operation, and compatibility with contemporary infantry equipment and accessories.</description>
     <graphicData>
@@ -10163,7 +10161,6 @@
     </statBases>
 <recipeMaker>
     <researchPrerequisites>
-	<li>GOG_Research_PicRails</li>
   <li>GOG_Research_VariScopes</li>
 </researchPrerequisites>
   <skillRequirements>
@@ -10176,7 +10173,7 @@
 <smeltable>true</smeltable>
 <costList>
     <Steel>10</Steel>
-    <MW2_Gun_Holger416_AR>1</MW2_Gun_Holger416_AR>
+    <MWII_Gun_Holger416_AR>1</MWII_Gun_Holger416_AR>
     <ComponentIndustrial>1</ComponentIndustrial>
   </costList>
 
@@ -10189,7 +10186,7 @@
         <range>39</range>
         <burstShotCount>3</burstShotCount>
         <ticksBetweenBurstShots>5</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_Holger416</soundCast>
+        <soundCast>MWP_Shot_ARStyle</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -10242,7 +10239,7 @@
                                                                            <!-- MSBS Grot B, GRIM X -->
 															  
 		<ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_GRIMX_AR</defName>
+    <defName>MWII_Gun_GRIMX_AR</defName>
     <label>GRIM X (Grot B)</label>
     <description>A modular bullpup assault rifle combining compact form with full-length barrel performance. Its ergonomic design and configurable components allow operators to maintain control and precision in sustained engagements, offering versatility and reliability across a variety of combat scenarios.</description>
     <graphicData>
@@ -10292,7 +10289,7 @@
         <range>31</range>
         <burstShotCount>6</burstShotCount>
         <ticksBetweenBurstShots>5</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_Razorback</soundCast>
+        <soundCast>MWP_Shot_ARStyle</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -10338,7 +10335,7 @@
 															  
   <!-- GRIM X INF -->
   		<ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_GRIMX_INF_AR</defName>
+    <defName>MWII_Gun_GRIMX_INF_AR</defName>
     <label>GRIM X INF (Grot B)</label>
     <description>A modular bullpup assault rifle combining compact form with full-length barrel performance. Its ergonomic design and configurable components allow operators to maintain control and precision in sustained engagements, offering versatility and reliability across a variety of combat scenarios.</description>
     <graphicData>
@@ -10377,7 +10374,7 @@
 <smeltable>true</smeltable>
 <costList>
 <Steel>5</Steel>
-<MW2_Gun_GRIMX_AR>1</MW2_Gun_GRIMX_AR>
+<MWII_Gun_GRIMX_AR>1</MWII_Gun_GRIMX_AR>
 <ComponentIndustrial>1</ComponentIndustrial>
   </costList>
 
@@ -10390,7 +10387,7 @@
         <range>36</range>
         <burstShotCount>6</burstShotCount>
         <ticksBetweenBurstShots>5</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_Razorback</soundCast>
+        <soundCast>MWP_Shot_ARStyle</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -10435,7 +10432,7 @@
   </ThingDef>		
   <!-- GRIM X  CQC -->
   	<ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_GRIMX_CQC_AR</defName>
+    <defName>MWII_Gun_GRIMX_CQC_AR</defName>
     <label>GRIM X CQC (Grot B)</label>
     <description>A modular bullpup assault rifle combining compact form with full-length barrel performance. Its ergonomic design and configurable components allow operators to maintain control and precision in sustained engagements, offering versatility and reliability across a variety of combat scenarios.</description>
     <graphicData>
@@ -10473,7 +10470,7 @@
 <smeltable>true</smeltable>
 <costList>
 <Steel>3</Steel>
-<MW2_Gun_GRIMX_AR>1</MW2_Gun_GRIMX_AR>
+<MWII_Gun_GRIMX_AR>1</MWII_Gun_GRIMX_AR>
 <ComponentIndustrial>1</ComponentIndustrial>
   </costList>
 
@@ -10486,7 +10483,7 @@
         <range>33</range>
         <burstShotCount>6</burstShotCount>
         <ticksBetweenBurstShots>5</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_Razorback</soundCast>
+        <soundCast>MWP_Shot_ARStyle</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -10531,7 +10528,7 @@
   </ThingDef>		
   <!-- GRIM X  SF -->
   	<ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_GRIMX_SF_AR</defName>
+    <defName>MWII_Gun_GRIMX_SF_AR</defName>
     <label>GRIM X SF (Grot B)</label>
     <description>A modular bullpup assault rifle combining compact form with full-length barrel performance. Its ergonomic design and configurable components allow operators to maintain control and precision in sustained engagements, offering versatility and reliability across a variety of combat scenarios. SF stands for Special Forces. This variant is equipped with a supressor and more quality teched gear. Perfect for anyone who needs to be stealthy and efficient.</description>
     <graphicData>
@@ -10569,7 +10566,7 @@
 <smeltable>true</smeltable>
 <costList>
 <Steel>10</Steel>
-<MW2_Gun_GRIMX_AR>1</MW2_Gun_GRIMX_AR>
+<MWII_Gun_GRIMX_AR>1</MWII_Gun_GRIMX_AR>
 <ComponentIndustrial>2</ComponentIndustrial>
   </costList>
 
@@ -10582,7 +10579,7 @@
         <range>33</range>
         <burstShotCount>6</burstShotCount>
         <ticksBetweenBurstShots>5</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_Razorback</soundCast>
+        <soundCast>MWP_Shot_ARStyle</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -10628,7 +10625,7 @@
   
   <!-- GRIM X  THM -->
 	<ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_GRIMX_THM_AR</defName>
+    <defName>MWII_Gun_GRIMX_THM_AR</defName>
     <label>GRIM X THM (Grot B)</label>
     <description>A modular bullpup assault rifle combining compact form with full-length barrel performance. Its ergonomic design and configurable components allow operators to maintain control and precision in sustained engagements, offering versatility and reliability across a variety of combat scenarios. THM stands for Thermals. This variant is equipped with a Thermal Scope. Being able to see your target lit up like a Christmas Tree makes target acquisition easier. However, when the target gets closer it becomes harder to see.</description>
     <graphicData>
@@ -10666,7 +10663,7 @@
 <smeltable>true</smeltable>
 <costList>
 <Steel>10</Steel>
-<MW2_Gun_GRIMX_AR>1</MW2_Gun_GRIMX_AR>
+<MWII_Gun_GRIMX_AR>1</MWII_Gun_GRIMX_AR>
 <ComponentIndustrial>3</ComponentIndustrial>
   </costList>
 
@@ -10679,7 +10676,7 @@
         <range>34</range>
         <burstShotCount>6</burstShotCount>
         <ticksBetweenBurstShots>5</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_Razorback</soundCast>
+        <soundCast>MWP_Shot_ARStyle</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -10725,7 +10722,7 @@
  
     <!-- GRIM X SNP -->
 <ThingDef ParentName="GOGWeaponGun">
-    <defName>MW2_Gun_GRIMX_SNP_AR</defName>
+    <defName>MWII_Gun_GRIMX_SNP_AR</defName>
     <label>GRIM X SNP (Grot B)</label>
     <description>A modular bullpup assault rifle combining compact form with full-length barrel performance. Its ergonomic design and configurable components allow operators to maintain control and precision in sustained engagements, offering versatility and reliability across a variety of combat scenarios.</description>
     <graphicData>
@@ -10763,7 +10760,7 @@
 <smeltable>true</smeltable>
 <costList>
     <Steel>10</Steel>
-    <MW2_Gun_GRIMX_AR>1</MW2_Gun_GRIMX_AR>
+    <MWII_Gun_GRIMX_AR>1</MWII_Gun_GRIMX_AR>
     <ComponentIndustrial>1</ComponentIndustrial>
   </costList>
 
@@ -10776,7 +10773,7 @@
         <range>39</range>
         <burstShotCount>3</burstShotCount>
         <ticksBetweenBurstShots>5</ticksBetweenBurstShots>
-        <soundCast>MWP_Shot_Razorback</soundCast>
+        <soundCast>MWP_Shot_ARStyle</soundCast>
         <muzzleFlashScale>8</muzzleFlashScale>
       </li>
     </verbs>
@@ -10822,7 +10819,7 @@
   
                                                                                                     <!-- MW 2019 -->
                                                             <!-- Kilo 141, HK-443 -->
-  <ThingDef ParentName="GOGWeaponGun">
+    <ThingDef ParentName="GOGWeaponGun">
     <defName>MW19_Gun_Kilo141_AR</defName>
     <label>Kilo 141 (HK-443)</label>
     <description>A robust battle rifle designed for consistent performance in demanding conditions. It offers solid accuracy at medium to long range, with a stable firing feel and flexible attachment options for different loadouts.</description>
@@ -11021,7 +11018,7 @@
     <label>Kilo 141 CQC (HK-443)</label>
     <description>A robust battle rifle designed for consistent performance in demanding conditions. It offers solid accuracy at medium to long range, with a stable firing feel and flexible attachment options for different loadouts.</description>
     <graphicData>
-      <texPath>Things/Weapons/Variants/INF/Kilo 141 INF</texPath>
+      <texPath>Things/Weapons/Variants/CQC/Kilo 141 CQC</texPath>
       <graphicClass>Graphic_Single</graphicClass>
       <drawSize>1</drawSize>
     </graphicData>
@@ -11298,6 +11295,7 @@
 
   </ThingDef>
 
+  
 
   <!-- Kilo 141 SNP -->
    <ThingDef ParentName="GOGWeaponGun">
@@ -11522,6 +11520,7 @@
     </statBases>
 <recipeMaker>
     <researchPrerequisites>
+	<li>GOG_Research_PicRails</li>
   <li>GOG_Research_ACOGs</li>
 </researchPrerequisites>
   <skillRequirements>
@@ -11622,6 +11621,7 @@
     </statBases>
 <recipeMaker>
     <researchPrerequisites>
+	<li>GOG_Research_PicRails</li>
   <li>GOG_Research_Holographics</li>
 </researchPrerequisites>
   <skillRequirements>
@@ -11721,6 +11721,7 @@
     </statBases>
 <recipeMaker>
     <researchPrerequisites>
+	<li>GOG_Research_PicRails</li>
   <li>GOG_Research_QuickSup</li>
 </researchPrerequisites>
   <skillRequirements>
@@ -11785,8 +11786,7 @@
 
   </ThingDef>
 
-  
-
+ 
   <!-- M4A1 THM -->
    <ThingDef ParentName="GOGWeaponGun">
     <defName>MW19_Gun_M4A1_THM_AR</defName>
@@ -11813,6 +11813,7 @@
     </statBases>
 <recipeMaker>
     <researchPrerequisites>
+	<li>GOG_Research_PicRails</li>
   <li>GOG_Research_THMScopes</li>
 </researchPrerequisites>
   <skillRequirements>
@@ -11886,6 +11887,8 @@
 
   </ThingDef>
 
+ 
+
   <!-- M4A1 SNP -->
    <ThingDef ParentName="GOGWeaponGun">
     <defName>MW19_Gun_M4A1_SNP_AR</defName>
@@ -11912,6 +11915,7 @@
     </statBases>
 <recipeMaker>
     <researchPrerequisites>
+	<li>GOG_Research_PicRails</li>
   <li>GOG_Research_VariScopes</li>
 </researchPrerequisites>
   <skillRequirements>
@@ -12379,6 +12383,7 @@
 
   </ThingDef>
 
+  
 <!-- Kastov 47 THM -->    
   <ThingDef ParentName="GOGWeaponGun">
     <defName>MW19_Gun_Kastov47_THM_AR</defName>
@@ -12660,7 +12665,7 @@
 				</offsets>
 			</li>
 		</modExtensions>
- 
+
     <weaponTags>
       <li>Gun</li>
       <li>IndustrialGunAdvanced</li>
@@ -12798,6 +12803,7 @@
     </statBases>
 <recipeMaker>
     <researchPrerequisites>
+	<li>GOG_Research_PicRails</li>
   <li>GOG_Research_ACOGs</li>
 </researchPrerequisites>
   <skillRequirements>
@@ -12897,6 +12903,7 @@
     </statBases>
 <recipeMaker>
     <researchPrerequisites>
+	<li>GOG_Research_PicRails</li>
   <li>GOG_Research_Holographics</li>
 </researchPrerequisites>
   <skillRequirements>
@@ -12995,6 +13002,7 @@
     </statBases>
 <recipeMaker>
     <researchPrerequisites>
+	<li>GOG_Research_PicRails</li>
   <li>GOG_Research_QuickSup</li>
 </researchPrerequisites>
   <skillRequirements>
@@ -13095,6 +13103,7 @@
     </statBases>
 <recipeMaker>
     <researchPrerequisites>
+	<li>GOG_Research_PicRails</li>
   <li>GOG_Research_THMScopes</li>
 </researchPrerequisites>
   <skillRequirements>
@@ -13195,6 +13204,7 @@
     </statBases>
 <recipeMaker>
     <researchPrerequisites>
+	<li>GOG_Research_PicRails</li>
   <li>GOG_Research_VariScopes</li>
 </researchPrerequisites>
   <skillRequirements>
@@ -13550,7 +13560,7 @@
 				</offsets>
 			</li>
 		</modExtensions>
- 
+
     <weaponTags>
       <li>Gun</li>
       <li>IndustrialGunAdvanced</li>
@@ -13945,7 +13955,7 @@
     </weaponTags>
 
   </ThingDef>
-
+    
       <!-- CR-56 AMAX THM --> 
   <ThingDef ParentName="GOGWeaponGun">
     <defName>MW19_Gun_AMAX_THM_AR</defName>
@@ -14042,7 +14052,7 @@
     </weaponTags>
 
   </ThingDef>
- 
+     
       <!-- CR-56 AMAX SNP --> 
   <ThingDef ParentName="GOGWeaponGun">
     <defName>MW19_Gun_AMAX_SNP_AR</defName>
@@ -14540,7 +14550,7 @@
     </statBases>
 <recipeMaker>
     <researchPrerequisites>
-  <li>GOG_Research_QuickSup</li>
+	<li>GOG_Research_QuickSup</li>
 </researchPrerequisites>
   <skillRequirements>
     <Crafting>8</Crafting>
@@ -14772,6 +14782,8 @@
     </weaponTags>
 
   </ThingDef>
+
+   
     
     <!-- SVA 939 Fold-->
      <ThingDef ParentName="GOGWeaponGun">
@@ -14799,7 +14811,7 @@
     </statBases>
 <recipeMaker>
     <researchPrerequisites>
-  <li>GOG_Research_QuickSup</li>
+	<li>GOG_Research_QuickSup</li>
 </researchPrerequisites>
   <skillRequirements>
     <Crafting>8</Crafting>
@@ -15237,7 +15249,7 @@
     </weaponTags>
 
   </ThingDef>
-
+ 
 
     <!-- SVA 545 THM-->
 <ThingDef ParentName="GOGWeaponGun">
@@ -15335,7 +15347,7 @@
     </weaponTags>
 
   </ThingDef>
-
+    
     <!-- SVA 545 SNP-->
      <ThingDef ParentName="GOGWeaponGun">
     <defName>MW19_Gun_SVA545_SNP_AR</defName>
@@ -15817,7 +15829,7 @@
     </weaponTags>
 
   </ThingDef> 
-    
+   
      <!-- Holger 556 THM-->
 <ThingDef ParentName="GOGWeaponGun">
     <defName>MW19_Gun_Holger556_THM_AR</defName>
@@ -16099,14 +16111,7 @@
 				</offsets>
 			</li>
 		</modExtensions>
-            <comps>
-<li Class="GameOfGuns.CompProperties_GameOfGuns_BurstFire">
-<burstsBeforeCooldown>7</burstsBeforeCooldown>
-<ticksBetweenBursts>40</ticksBetweenBursts>
-<cooldownTicks>250</cooldownTicks>
-<cooldownCompleteSound>MWP_Empty_SA80</cooldownCompleteSound>
-</li>
-</comps>
+
     <weaponTags>
       <li>Gun</li>
       <li>IndustrialGunAdvanced</li>
@@ -16388,6 +16393,7 @@
       </li>
     </tools>
 	
+
     <weaponTags>
       <li>Gun</li>
       <li>IndustrialGunAdvanced</li>
@@ -16399,7 +16405,7 @@
     </weaponTags>
 
   </ThingDef>    
- 
+    
      <!-- SA80 THM-->
 <ThingDef ParentName="GOGWeaponGun">
     <defName>MW19_Gun_SA80_THM_AR</defName>
@@ -16496,8 +16502,6 @@
     </weaponTags>
 
   </ThingDef>   
-
-
 
                                                                                                  <!-- MWIII 2023 -->
 
@@ -16623,8 +16627,8 @@
       <Mass>4.3</Mass>
       <AccuracyTouch>0.55</AccuracyTouch>
       <AccuracyShort>0.6</AccuracyShort>
-      <AccuracyMedium>0.8</AccuracyMedium>
-      <AccuracyLong>0.5</AccuracyLong>
+      <AccuracyMedium>0.6</AccuracyMedium>
+      <AccuracyLong>0.4</AccuracyLong>
       <RangedWeapon_Cooldown>0.6</RangedWeapon_Cooldown>
     </statBases>
 <recipeMaker>
@@ -16815,7 +16819,7 @@
     <statBases>
       <WorkToMake>800</WorkToMake>
       <Mass>4.4</Mass>
-      <AccuracyTouch>0.8</AccuracyTouch>
+      <AccuracyTouch>0.85</AccuracyTouch>
       <AccuracyShort>0.8</AccuracyShort>
       <AccuracyMedium>0.7</AccuracyMedium>
       <AccuracyLong>0.35</AccuracyLong>
@@ -16887,4 +16891,5 @@
     </weaponTags>
 
   </ThingDef>   
+
       </Defs>

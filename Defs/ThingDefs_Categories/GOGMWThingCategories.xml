@@ -229,6 +229,11 @@
         <label>Gold</label>
         <parent>MWP_ThingCategory_SMG</parent>
       </ThingCategoryDef>
+       <ThingCategoryDef>
+        <defName>MWP_ThingCategory_SMG_SPL</defName>
+        <label>Special</label>
+        <parent>MWP_ThingCategory_SMG</parent>
+      </ThingCategoryDef>
 
 <ThingCategoryDef>
         <defName>MWP_ThingCategory_SG_STK</defName>
